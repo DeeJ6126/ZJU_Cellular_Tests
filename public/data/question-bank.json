@@ -1,0 +1,3129 @@
+{
+  "generatedAt": "2026-12-19T14:24:54.392491+00:00",
+  "courseTitle": "细胞生物学及实验（甲）",
+  "totalQuestions": 100,
+  "objectiveCount": 55,
+  "singleCount": 32,
+  "multipleCount": 15,
+  "trueFalseCount": 8,
+  "essayCount": 45,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "绪论与细胞简介",
+      "shortTitle": "绪论与简介",
+      "questionCount": 8,
+      "objectiveCount": 7,
+      "essayCount": 1,
+      "termCount": 1
+    },
+    {
+      "id": 2,
+      "title": "细胞生物学研究技术",
+      "shortTitle": "研究技术",
+      "questionCount": 2,
+      "objectiveCount": 1,
+      "essayCount": 1,
+      "termCount": 4
+    },
+    {
+      "id": 3,
+      "title": "生物膜、跨膜运输与细胞连接",
+      "shortTitle": "膜与细胞连接",
+      "questionCount": 14,
+      "objectiveCount": 8,
+      "essayCount": 6,
+      "termCount": 14
+    },
+    {
+      "id": 4,
+      "title": "细胞质基质与内膜系统",
+      "shortTitle": "基质与内膜",
+      "questionCount": 13,
+      "objectiveCount": 6,
+      "essayCount": 7,
+      "termCount": 12
+    },
+    {
+      "id": 5,
+      "title": "能量转换系统",
+      "shortTitle": "能量转换",
+      "questionCount": 4,
+      "objectiveCount": 1,
+      "essayCount": 3,
+      "termCount": 2
+    },
+    {
+      "id": 6,
+      "title": "遗传信息表达系统",
+      "shortTitle": "遗传表达",
+      "questionCount": 11,
+      "objectiveCount": 4,
+      "essayCount": 7,
+      "termCount": 9
+    },
+    {
+      "id": 7,
+      "title": "细胞骨架",
+      "shortTitle": "细胞骨架",
+      "questionCount": 2,
+      "objectiveCount": 1,
+      "essayCount": 1,
+      "termCount": 4
+    },
+    {
+      "id": 8,
+      "title": "信号转导与代谢调节",
+      "shortTitle": "信号转导",
+      "questionCount": 16,
+      "objectiveCount": 8,
+      "essayCount": 8,
+      "termCount": 11
+    },
+    {
+      "id": 9,
+      "title": "细胞周期与减数分裂",
+      "shortTitle": "细胞周期",
+      "questionCount": 10,
+      "objectiveCount": 5,
+      "essayCount": 5,
+      "termCount": 6
+    },
+    {
+      "id": 10,
+      "title": "分化、癌变、衰老、死亡与干细胞",
+      "shortTitle": "分化癌衰死",
+      "questionCount": 20,
+      "objectiveCount": 14,
+      "essayCount": 6,
+      "termCount": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": "obj-001",
+      "originalNumber": 1,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "multiple",
+      "prompt": "下列选项中，属于原癌基因编码产物类型的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "生长因子与生长因子受体"
+        },
+        {
+          "key": "B",
+          "text": "细胞内信号转导蛋白与转录因子"
+        },
+        {
+          "key": "C",
+          "text": "细胞周期调控蛋白与抗凋亡蛋白"
+        },
+        {
+          "key": "D",
+          "text": "溶酶体酸性水解酶与经典抑癌基因产物"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "C"
+      ],
+      "examYears": [
+        "19-20",
+        "24-25",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "原癌基因正常情况下编码促进细胞生长、增殖或抑制凋亡的正调控因子，主要包括生长因子（如 sis 编码 PDGF 链）、生长因子受体（如 erbB/fms）、胞内信号转导分子（如 src、mos、ras）、核内转录因子（如 fos、myc）、周期蛋白（如 Cyclin D）及抗凋亡蛋白（如 Bcl-2）。",
+        "options": {
+          "A": "正确，生长因子及其受体可启动细胞表面促增殖信号通路。",
+          "B": "正确，胞内信号转导蛋白与核内转录因子负责级联传递并执行增殖指令。",
+          "C": "正确，如 Cyclin D 推动 G1/S 期转换，Bcl-2 抑制细胞凋亡以维持细胞存活。",
+          "D": "错误，溶酶体酸性水解酶承担细胞内消化任务，经典抑癌基因产物（如 p53、Rb）主要抑制细胞周期或促凋亡，均不属于原癌基因产物。"
+        }
+      }
+    },
+    {
+      "id": "obj-002",
+      "originalNumber": 2,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "single",
+      "prompt": "关于成年人体内细胞的总数量级与分化形成的不同细胞种类数，下列表述最符合经典细胞生物学教材描述的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "细胞总数约 10¹⁰ 个，细胞种类约 50 种"
+        },
+        {
+          "key": "B",
+          "text": "细胞总数约 10¹⁴（或 3×10¹⁴）个，细胞种类在 200 种以上"
+        },
+        {
+          "key": "C",
+          "text": "细胞总数约 10¹⁸ 个，细胞种类约 5000 种"
+        },
+        {
+          "key": "D",
+          "text": "细胞总数约 10⁸ 个，细胞种类仅 10 余种"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "examYears": [
+        "18-19",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "成年人体由受精卵经反复分裂与分化发育而来，体内细胞总数约为 10¹⁴（教材常举约 3×10¹⁴）个，经形态与功能特化形成 200 多种（约 200~500 种）不同类型的细胞。",
+        "options": {
+          "A": "错误，细胞数量级和种类数均显著低估。",
+          "B": "正确，符合经典教材中成年人体细胞总数约 10¹⁴ 个、细胞种类超过 200 种的表述。",
+          "C": "错误，细胞总数和种类数均明显高估。",
+          "D": "错误，10⁸ 个和 10 余种远低于人体多细胞复杂程度。"
+        }
+      }
+    },
+    {
+      "id": "obj-003",
+      "originalNumber": 3,
+      "chapterId": 2,
+      "chapterTitle": "细胞生物学研究技术",
+      "type": "single",
+      "prompt": "关于光学显微镜与电子显微镜的分辨极限及决定显微镜分辨率的核心物理因素，下列说法正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "光学显微镜分辨极限约为 0.2 nm，电子显微镜分辨极限约为 0.2 μm"
+        },
+        {
+          "key": "B",
+          "text": "显微镜的分辨率仅取决于目镜和物镜的乘积放大倍数，与照明波波长无关"
+        },
+        {
+          "key": "C",
+          "text": "光学显微镜分辨极限约为 0.2 μm，电子显微镜约为 0.2 nm，分辨率主要取决于波长 λ、介质折射率 n 与镜口角半角 θ"
+        },
+        {
+          "key": "D",
+          "text": "光学显微镜分辨极限约为 20 μm，提高分辨率的关键在于无限增加光源亮度"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "examYears": [
+        "19-20",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "根据阿贝分辨率公式 d = 0.61λ / (n·sinθ)，显微镜的最小分辨距离 d 由照明波长 λ、物镜与标本间介质的折射率 n 以及镜口角半角 θ 决定。普通光学显微镜分辨极限约为 0.2 μm，电子显微镜因电子束波长极短，分辨极限可达约 0.2 nm。",
+        "options": {
+          "A": "错误，将光学显微镜与电子显微镜的分辨率单位相互颠倒。",
+          "B": "错误，超过有效分辨极限的放大属于无效放大，放大倍数本身不能提高分辨率。",
+          "C": "正确，光学显微镜约 0.2 μm、电子显微镜约 0.2 nm，决定因素为 λ、n 和 θ。",
+          "D": "错误，光学显微镜分辨极限远优于 20 μm，且单纯增强光源亮度无法突破衍射极限。"
+        }
+      }
+    },
+    {
+      "id": "obj-004",
+      "originalNumber": 4,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "multiple",
+      "prompt": "按通道开关的激活方式划分，细胞膜上的离子门控通道主要包括下列哪些类型（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "电压门控离子通道"
+        },
+        {
+          "key": "B",
+          "text": "ATP 驱动离子泵通道"
+        },
+        {
+          "key": "C",
+          "text": "配体门控离子通道（含胞外或胞内配体激活）"
+        },
+        {
+          "key": "D",
+          "text": "机械（压力/应力）门控离子通道"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "C",
+        "D"
+      ],
+      "examYears": [
+        "17-18",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "离子通道介导顺电化学梯度的被动协助扩散，按开启的门控信号主要分为三类：电压门控通道、配体门控通道（包括胞外神经递质或胞内第二信使结合激活）和压力（机械/应力）门控通道。",
+        "options": {
+          "A": "正确，膜电位变化可触发电压敏感结构域改变构象而开放通道。",
+          "B": "错误，ATP 驱动离子泵属于消耗 ATP 逆梯度转运的主动运输载体（泵），并非门控离子通道。",
+          "C": "正确，特定配体与通道结合后诱导构象变化并开启离子通路。",
+          "D": "正确，膜张力或机械应力变化可激活机械门控离子通道。"
+        }
+      }
+    },
+    {
+      "id": "obj-005",
+      "originalNumber": 5,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "single",
+      "prompt": "在磷脂酰肌醇双信使信号通路中，活化的磷脂酶 C（PLC）水解膜上的 PIP₂ 后，直接产生的两个第二信使分子分别是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "cAMP 和 cGMP"
+        },
+        {
+          "key": "B",
+          "text": "PIP₃ 和磷脂酸（PA）"
+        },
+        {
+          "key": "C",
+          "text": "Ca²⁺ 和钙调蛋白（CaM）"
+        },
+        {
+          "key": "D",
+          "text": "1,4,5-三磷酸肌醇（IP₃）和二酰甘油（DAG）"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "examYears": [
+        "18-19",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "GPCR（Gq 偶联）或 RTK 激活 PLC 后，PLC 催化质膜内小叶上的磷脂酰肌醇-4,5-二磷酸（PIP₂）水解，生成水溶性 IP₃ 与脂溶性 DAG 两个第二信使，分别介导内质网 Ca²⁺ 释放和 PKC 激活。",
+        "options": {
+          "A": "错误，cAMP 和 cGMP 分别由腺苷酸环化酶和鸟苷酸环化酶催化产生。",
+          "B": "错误，PIP₃ 由 PI3K 磷酸化 PIP₂ 生成，而非 PLC 水解产物。",
+          "C": "错误，Ca²⁺ 是 IP₃ 诱导释放的下游信使，CaM 是胞内 Ca²⁺ 结合调节蛋白，并非 PIP₂ 直接水解产物。",
+          "D": "正确，IP₃ 和 DAG 是磷脂酰肌醇双信使系统的两个直接第二信使。"
+        }
+      }
+    },
+    {
+      "id": "obj-006",
+      "originalNumber": 6,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "multiple",
+      "prompt": "在现代细胞生物学研究中，下列属于公认的细胞死亡方式（含调节性细胞死亡形式）的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "细胞接触抑制（Contact inhibition）与 G₀ 期可逆停滞"
+        },
+        {
+          "key": "B",
+          "text": "细胞凋亡（Apoptosis）与细胞坏死（Necrosis）"
+        },
+        {
+          "key": "C",
+          "text": "细胞焦亡（Pyroptosis）与坏死性凋亡（Necroptosis）"
+        },
+        {
+          "key": "D",
+          "text": "铁死亡（Ferroptosis）与自噬性细胞死亡"
+        }
+      ],
+      "answerKeys": [
+        "B",
+        "C",
+        "D"
+      ],
+      "examYears": [
+        "17-18",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "细胞死亡主要涵盖意外性细胞坏死及多种调节性细胞死亡方式，常见的包括坏死、凋亡、焦亡、坏死性凋亡，以及自噬性细胞死亡、铁死亡、胀亡、类凋亡和细胞内吞死亡（Entosis/Emperitosis）等。",
+        "options": {
+          "A": "错误，接触抑制和进入 G₀ 期属于细胞增殖周期的暂停或静息状态，细胞仍保持存活且可被重新激活。",
+          "B": "正确，凋亡和坏死是最经典的两类细胞死亡形式。",
+          "C": "正确，焦亡（Gasdermin 介导）和坏死性凋亡（RIPK1/RIPK3/MLKL 介导）均为典型的调节性炎性细胞死亡。",
+          "D": "正确，铁依赖性脂质过氧化驱动的铁死亡与过度自噬导致的自噬性死亡均属公认的细胞死亡方式。"
+        }
+      }
+    },
+    {
+      "id": "obj-007",
+      "originalNumber": 7,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "single",
+      "prompt": "真核细胞与原核细胞在细胞结构上最本质的区别在于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "是否具有由核膜包被的细胞核"
+        },
+        {
+          "key": "B",
+          "text": "细胞外周是否包裹有细胞壁"
+        },
+        {
+          "key": "C",
+          "text": "细胞质中是否含有核糖体"
+        },
+        {
+          "key": "D",
+          "text": "是否以 DNA 作为遗传物质"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "原核细胞没有核膜包被的成形细胞核（遗传物质分布于拟核区），而真核细胞具有双层核膜包被的细胞核，这是二者最本质的结构分界。",
+        "options": {
+          "A": "正确，有无核膜包被细胞核是区分原核与真核细胞的根本标志。",
+          "B": "错误，多数细菌和植物、真菌均有细胞壁，而支原体和动物细胞无细胞壁，不能作为二者本质区别。",
+          "C": "错误，原核细胞和真核细胞都含有核糖体（仅沉降系数等存在 70S 与 80S 的差异）。",
+          "D": "错误，所有细胞生物（包括原核和真核细胞）均以 DNA 作为遗传物质。"
+        }
+      }
+    },
+    {
+      "id": "obj-008",
+      "originalNumber": 8,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "multiple",
+      "prompt": "在现代细胞与发育生物学研究中，下列常被选作标准实验模式生物的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "大肠杆菌与酿酒酵母"
+        },
+        {
+          "key": "B",
+          "text": "秀丽隐杆线虫与黑腹果蝇"
+        },
+        {
+          "key": "C",
+          "text": "蓝鲸与大熊猫"
+        },
+        {
+          "key": "D",
+          "text": "拟南芥与小鼠"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "D"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "细胞生物学常用的经典模式生物具有世代周期短、易于培养与遗传操作等特点，代表物种包括大肠杆菌（原核）、酵母（单细胞真核）、拟南芥（植物）、秀丽隐杆线虫、黑腹果蝇以及小鼠（哺乳动物）。",
+        "options": {
+          "A": "正确，大肠杆菌和酵母是原核与单细胞真核研究中最经典的模式生物。",
+          "B": "正确，线虫和果蝇在细胞凋亡与胚胎发育遗传学研究中具有里程碑意义。",
+          "C": "错误，大型珍稀哺乳动物世代周期极长且受严格保护，不适合作为常规实验模式生物。",
+          "D": "正确，拟南芥和小鼠分别是高等植物和哺乳动物研究的核心模式生物。"
+        }
+      }
+    },
+    {
+      "id": "obj-009",
+      "originalNumber": 9,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "single",
+      "prompt": "关于已知最小细胞（支原体）及典型高等动植物真核细胞直径的大致范围，下列匹配正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "支原体 1~3 nm；高等动植物细胞 0.5~1 μm"
+        },
+        {
+          "key": "B",
+          "text": "支原体 0.1~0.3 μm；高等动植物细胞 5~100 μm"
+        },
+        {
+          "key": "C",
+          "text": "支原体 5~10 μm；高等动植物细胞 1~10 mm"
+        },
+        {
+          "key": "D",
+          "text": "支原体 10~30 μm；高等动植物细胞 0.1~0.5 nm"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "支原体是目前已知能够独立生活的最小原核细胞，直径约 0.1~0.3 μm；而绝大多数高等动植物真核细胞的直径通常在 5~100 μm 之间（少数特化细胞如卵细胞或神经元突起可更长）。",
+        "options": {
+          "A": "错误，1~3 nm 仅相当于单个蛋白质或核酸分子直径尺度。",
+          "B": "正确，支原体为 0.1~0.3 μm，典型真核细胞为 5~100 μm。",
+          "C": "错误，数值明显偏大，大多数真核体细胞远小于毫米级。",
+          "D": "错误，尺寸与比例均与实际细胞大小不符。"
+        }
+      }
+    },
+    {
+      "id": "obj-010",
+      "originalNumber": 10,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "multiple",
+      "prompt": "在亚细胞结构水平上，真核细胞普遍包含的三大基本结构系统是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "纤维素细胞壁胞外支撑系统"
+        },
+        {
+          "key": "B",
+          "text": "以脂双层为基础的生物膜结构系统"
+        },
+        {
+          "key": "C",
+          "text": "以核酸和蛋白质为主体的遗传信息表达系统"
+        },
+        {
+          "key": "D",
+          "text": "由微管、微丝与中间纤维构成的细胞骨架系统"
+        }
+      ],
+      "answerKeys": [
+        "B",
+        "C",
+        "D"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "从亚细胞水平划分，细胞由三大基本结构体系组成：生物膜系统（质膜与细胞器膜）、遗传信息表达系统（染色质、核糖体等）以及细胞骨架系统（微管、微丝和中间纤维）。",
+        "options": {
+          "A": "错误，动物细胞无细胞壁，细胞壁并非所有真核细胞普遍具有的三大基本结构系统之一。",
+          "B": "正确，生物膜系统负责区室化与跨膜物质信息交换。",
+          "C": "正确，遗传信息表达系统负责遗传信息的储存、复制、转录与翻译。",
+          "D": "正确，细胞骨架系统维持细胞形态并介导胞内运输与运动。"
+        }
+      }
+    },
+    {
+      "id": "obj-011",
+      "originalNumber": 11,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "single",
+      "prompt": "关于细胞内生物大分子及超分子复合体组装形成高级结构的基本装配方式，下列说法正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "只能通过核糖体逐个共价连接完成全部超分子结构装配"
+        },
+        {
+          "key": "B",
+          "text": "仅依赖高温环境下的自发物理沉降实现装配"
+        },
+        {
+          "key": "C",
+          "text": "主要包括自我装配、直接装配和协助装配三种方式"
+        },
+        {
+          "key": "D",
+          "text": "完全随机碰撞装配，不需要分子间特异性识别或辅助因子参与"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "细胞内生物大分子向超分子复合体或细胞器结构组装时，主要遵循三种装配模式：自我装配（如部分病毒颗粒、胶原原纤维等依据自身非共价相互作用自发组装）、直接装配（在已有模板结构上直接添加组分）以及协助装配（需要分子伴侣或其他非终产物辅助因子参与）。",
+        "options": {
+          "A": "错误，许多超分子复合物由非共价键动态组装，并非仅靠核糖体共价合成完成。",
+          "B": "错误，高温通常破坏非共价键导致蛋白质变性解聚。",
+          "C": "正确，自我装配、直接装配和协助装配是生物大分子装配的三类基本方式。",
+          "D": "错误，生物大分子装配高度依赖亚基间的立体化学互补与分子伴侣等调控。"
+        }
+      }
+    },
+    {
+      "id": "obj-012",
+      "originalNumber": 12,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "single",
+      "prompt": "生物膜脂质中的膜磷脂（Membrane phospholipids）按分子骨架主要分为两大类，它们分别是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "甘油磷脂与胆固醇酯"
+        },
+        {
+          "key": "B",
+          "text": "鞘磷脂与三酰甘油"
+        },
+        {
+          "key": "C",
+          "text": "糖脂与固醇类"
+        },
+        {
+          "key": "D",
+          "text": "甘油磷脂与鞘磷脂"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "生物膜脂主要包含磷脂、糖脂和胆固醇三大类，其中膜磷脂按其所含醇骨架的不同主要分为甘油磷脂（以甘油为骨架，如 PC、PE、PS、PI）和鞘磷脂（以鞘氨醇为骨架）两大类。",
+        "options": {
+          "A": "错误，胆固醇酯为疏水性中性脂质，主要储存于脂滴，不是膜磷脂的主要类型。",
+          "B": "错误，三酰甘油为储能中性脂肪，几乎不参与构成生物膜脂双层。",
+          "C": "错误，糖脂和胆固醇属于膜脂的其他主要类别，但不属于膜磷脂。",
+          "D": "正确，膜磷脂主要由甘油磷脂和鞘磷脂构成。"
+        }
+      }
+    },
+    {
+      "id": "obj-013",
+      "originalNumber": 13,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "single",
+      "prompt": "关于细胞膜“脂筏（Lipid raft）”模型的结构与功能特征，下列表述正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "胆固醇与鞘磷脂在膜上富集形成高度有序的脂相微域，并携带特定膜蛋白参与信号转导等过程"
+        },
+        {
+          "key": "B",
+          "text": "脂筏是由纯多聚不饱和脂肪酸组成的极度松散无序膜区域，完全排斥胆固醇"
+        },
+        {
+          "key": "C",
+          "text": "脂筏是位于细胞核核仁内部、不含脂质分子的核酸蛋白质颗粒"
+        },
+        {
+          "key": "D",
+          "text": "脂筏是跨细胞膜贯穿两层脂分子的刚性纯纤维素支架"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "脂筏是生物膜上富含胆固醇和鞘磷脂（通常含较长饱和酰基链）的动态微结构域，流动性较周围膜区略低而呈液态有序相，能选择性富集糖基磷脂酰肌醇锚定蛋白（GPI-AP）及部分受体与信号分子。",
+        "options": {
+          "A": "正确，准确概括了脂筏的脂质组成（胆固醇与鞘磷脂）、有序微域特征及富集特定膜蛋白的功能。",
+          "B": "错误，脂筏反而富集胆固醇与饱和链鞘磷脂，呈有序脂相。",
+          "C": "错误，脂筏位于质膜或细胞器膜上，属于脂蛋白微区。",
+          "D": "错误，动物细胞膜不含纤维素支架。"
+        }
+      }
+    },
+    {
+      "id": "obj-014",
+      "originalNumber": 14,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "multiple",
+      "prompt": "溶酶体在细胞内发挥消化降解作用时，其待消化底物主要经由下列哪些生理途径送入溶酶体（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "内吞作用（Endocytosis）"
+        },
+        {
+          "key": "B",
+          "text": "吞噬作用（Phagocytosis，即异噬）"
+        },
+        {
+          "key": "C",
+          "text": "细胞自噬（Autophagy）"
+        },
+        {
+          "key": "D",
+          "text": "核孔主动输出（Nuclear export）"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "C"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "待溶酶体消化的物质主要来自三条途径：胞外大分子经内吞作用形成胞内体并逐渐成熟融合、大型颗粒或病原体经吞噬作用形成吞噬体与溶酶体融合（异噬），以及细胞内衰老细胞器或异常蛋白经自噬途径送入溶酶体降解。",
+        "options": {
+          "A": "正确，内吞途径将胞外可溶性物质或膜受体送入晚期胞内体/溶酶体降解。",
+          "B": "正确，吞噬体与溶酶体融合形成吞噬溶酶体以清除细菌或细胞碎片。",
+          "C": "正确，自噬体与溶酶体融合降解细胞自身受损细胞器或长寿命蛋白。",
+          "D": "错误，核孔复合体负责细胞核与细胞质间的 RNA 和蛋白质核质转运，不属于溶酶体消化途径。"
+        }
+      }
+    },
+    {
+      "id": "obj-015",
+      "originalNumber": 15,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "single",
+      "prompt": "溶酶体是真核细胞内膜系统中富含____的膜性囊泡，在细胞内主要承担____功能。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "酸性水解酶；消化降解"
+        },
+        {
+          "key": "B",
+          "text": "过氧化氢酶；脂质 β-氧化"
+        },
+        {
+          "key": "C",
+          "text": "碱性磷酸酶；ATP 氧化合成"
+        },
+        {
+          "key": "D",
+          "text": "RNA 聚合酶；前体 mRNA 剪接"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "溶酶体由单层膜包被，膜上具有 V-型质子泵维持腔内酸性环境（pH 约 4.5~5.0），腔内含数十种酸性水解酶（如蛋白酶、核酸酶、脂肪酶等），是细胞的消化中心。",
+        "options": {
+          "A": "正确，溶酶体含酸性水解酶，主要发挥胞内消化作用。",
+          "B": "错误，过氧化氢酶是过氧化物酶体的标志酶。",
+          "C": "错误，溶酶体内部呈酸性而非碱性，且不负责 ATP 合成。",
+          "D": "错误，转录与剪接发生在细胞核内，与溶酶体无关。"
+        }
+      }
+    },
+    {
+      "id": "obj-016",
+      "originalNumber": 16,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "multiple",
+      "prompt": "在解释分泌蛋白共翻译转运入粗面内质网的“信号假说（Signal hypothesis）”中，直接参与新生肽链识别、靶向停靠与跨膜移位过程的关键分子或复合物包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "新生肽链 N 端的信号肽（Signal peptide）"
+        },
+        {
+          "key": "B",
+          "text": "信号识别颗粒（SRP）及其内质网膜上的 SRP 受体"
+        },
+        {
+          "key": "C",
+          "text": "网格蛋白（Clathrin）与发动蛋白（Dynamin）"
+        },
+        {
+          "key": "D",
+          "text": "内质网膜上的移位子（Translocon）与信号肽酶"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "D"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "信号假说阐明了分泌蛋白共翻译进入内质网腔的机制：核糖体合成的 N 端信号肽被胞质中的 SRP 识别并暂停延伸，随后 SRP 与内质网膜上的 SRP 受体结合，核糖体对接至移位子（如 Sec61 通道），肽链穿膜进入腔内并由信号肽酶切除信号肽。",
+        "options": {
+          "A": "正确，信号肽是引导核糖体靶向内质网的“邮政编码”。",
+          "B": "正确，SRP 与 SRP 受体以 GTP 依赖方式完成靶向停靠与交接。",
+          "C": "错误，网格蛋白与发动蛋白参与高尔基体反面管网（TGN）和质膜处的囊泡出芽与剪断，不参与内质网共翻译跨膜移位。",
+          "D": "正确，移位子构成蛋白跨膜通道，信号肽酶负责切除信号肽。"
+        }
+      }
+    },
+    {
+      "id": "obj-017",
+      "originalNumber": 17,
+      "chapterId": 5,
+      "chapterTitle": "能量转换系统",
+      "type": "single",
+      "prompt": "关于线粒体氧化磷酸化过程中能量逐级转换的正确路径，下列表述正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "光能 → 线粒体外膜 Na⁺ 浓度梯度 → 己糖激酶合成 ATP"
+        },
+        {
+          "key": "B",
+          "text": "ATP 水解能 → 线粒体基质 Ca²⁺ 浓度梯度 → 呼吸链还原 NAD⁺"
+        },
+        {
+          "key": "C",
+          "text": "葡萄糖糖酵解能 → 内质网腔 Cl⁻ 浓度梯度 → 核糖体合成 ATP"
+        },
+        {
+          "key": "D",
+          "text": "氧化呼吸链释放的化学能 → 线粒体内膜两侧 H⁺ 电化学梯度 → FₒF₁-ATP 合酶利用质子动力势合成 ATP"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "根据化学渗透假说，线粒体氧化磷酸化分为两步偶联的能量转化：首先呼吸链电子传递释放自由能，将质子（H⁺）泵入膜间隙形成跨线粒体内膜的 H⁺ 电化学梯度（质子动力势）；随后 H⁺ 顺梯度通过 FₒF₁-ATP 合酶回流，驱动酶构象变化催化 ADP 与 Pi 合成 ATP。",
+        "options": {
+          "A": "错误，线粒体不利用光能，且外膜含孔蛋白对离子通透，无法建立能量偶联梯度。",
+          "B": "错误，能量流向倒置，呼吸链是将底物氧化能转化为 ATP。",
+          "C": "错误，场所与能量偶联机制均不成立。",
+          "D": "正确，完整符合氧化化学能 → 内膜 H⁺ 梯度 → FₒF₁-ATP 合酶合成 ATP 的化学渗透偶联过程。"
+        }
+      }
+    },
+    {
+      "id": "obj-018",
+      "originalNumber": 18,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "multiple",
+      "prompt": "在真核与原核细胞的蛋白质翻译过程当中，核糖体 RNA（rRNA）所承担的核心生物学功能包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "作为核糖体的结构支架与多种核糖体蛋白组装形成核糖体亚基"
+        },
+        {
+          "key": "B",
+          "text": "直接作为遗传密码编码序列模板决定多肽链氨基酸排列顺序"
+        },
+        {
+          "key": "C",
+          "text": "大亚基 rRNA 具有肽酰转移酶（核酶）活性，催化肽键形成"
+        },
+        {
+          "key": "D",
+          "text": "参与识别并结合 mRNA、tRNA 及多种翻译辅助因子"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "C",
+        "D"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "rRNA 不仅是核糖体的结构骨架，而且构成了核糖体的催化中心与功能位点：大亚基 rRNA 本身即是催化肽键形成的核酶（肽酰转移酶），同时 rRNA 还参与与 mRNA、tRNA 及起始/延伸因子的精确相互作用。",
+        "options": {
+          "A": "正确，rRNA 构成核糖体大小亚基的核心骨架。",
+          "B": "错误，携带密码子并作为氨基酸序列模板的是信使 RNA（mRNA），而非 rRNA。",
+          "C": "正确，肽酰转移酶活性位于核糖体大亚基 rRNA 上，属于核酶（Ribozyme）。",
+          "D": "正确，如原核 16S rRNA 识别 mRNA 上的 SD 序列，且 rRNA 构成 A/P/E 位点参与结合 tRNA 及翻译因子。"
+        }
+      }
+    },
+    {
+      "id": "obj-019",
+      "originalNumber": 19,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "single",
+      "prompt": "在真核细胞核内，____是遗传物质的主要载体，而____则是构成该载体的最基本结构单位。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "核仁；剪接体"
+        },
+        {
+          "key": "B",
+          "text": "核纤层；核孔复合体"
+        },
+        {
+          "key": "C",
+          "text": "染色质（染色体）；核小体"
+        },
+        {
+          "key": "D",
+          "text": "中心体；微管三联体"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "真核细胞核内的遗传物质 DNA 与组蛋白及非组蛋白结合形成染色质（分裂期高度螺旋凝缩为染色体），因此染色质/染色体是遗传物质载体；其一级结构基本单位是由约 146 bp DNA 缠绕组蛋白八聚体核心构成的核小体。",
+        "options": {
+          "A": "错误，核仁是 rRNA 转录和核糖体亚基组装场所，剪接体负责切除内含子。",
+          "B": "错误，核纤层和核孔复合体分别参与维持核膜形态和核质运输。",
+          "C": "正确，染色质（染色体）是遗传物质载体，核小体是其基本结构单位。",
+          "D": "错误，中心体是动物细胞主要的微管组织中心，与遗传物质基本包装单位无关。"
+        }
+      }
+    },
+    {
+      "id": "obj-020",
+      "originalNumber": 20,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "single",
+      "prompt": "在 TGF-β 超家族信号转导通路中，下游转录调节因子 Smad 家族按功能可分为哪三类（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "受体调节型 R-Smad（Smad1/2/3/5/8）、共用型 Co-Smad（Smad4）、抑制型 I-Smad（Smad6/7）"
+        },
+        {
+          "key": "B",
+          "text": "激酶型 K-Smad、磷酸酶型 P-Smad、泛素连接酶型 E-Smad"
+        },
+        {
+          "key": "C",
+          "text": "膜定位型 M-Smad、胞质滞留型 C-Smad、核外排型 X-Smad"
+        },
+        {
+          "key": "D",
+          "text": "α-Smad、β-Smad 与 γ-Smad 三聚体亚基"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "TGF-β 配体结合并激活Ⅰ/Ⅱ型丝氨酸/苏氨酸激酶受体后，直接磷酸化受体调节型 R-Smad（Smad1/2/3/5/8），活化的 R-Smad 与共用型 Co-Smad（Smad4）结合成复合体入核调控基因转录；抑制型 I-Smad（Smad6/7）则起负反馈抑制作用。",
+        "options": {
+          "A": "正确，R-Smad、Co-Smad 与 I-Smad 是 Smad 蛋白家族的标准三类功能划分。",
+          "B": "错误，Smad 本身不具有激酶、磷酸酶或 E3 泛素连接酶的分类命名。",
+          "C": "错误，非规范 Smad 分类。",
+          "D": "错误，混淆了异源三聚体 G 蛋白亚基的命名方式。"
+        }
+      }
+    },
+    {
+      "id": "obj-021",
+      "originalNumber": 21,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "single",
+      "prompt": "关于原癌基因 ras 所编码的 Ras 蛋白的结构与信号转导特性，下列叙述正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ras 是由 α、β、γ 三条多肽链构成的异源三聚体 G 蛋白"
+        },
+        {
+          "key": "B",
+          "text": "Ras 属小 G 蛋白（约 190 个氨基酸），结合 GTP 处于活化态、结合 GDP 处于失活态，主要参与转导 RTK 下游信号"
+        },
+        {
+          "key": "C",
+          "text": "Ras 定位在细胞核内，直接作为转录因子结合 DNA 启动子序列"
+        },
+        {
+          "key": "D",
+          "text": "Ras 蛋白通过水解 ATP 获得磷酸基团并将自身二聚化激活"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "ras 基因编码的 Ras 蛋白是典型的小 G 蛋白（单体 GTP 酶，约 189~190 个氨基酸），通过脂质修饰锚定于质膜胞质面。它在 GEF（如 Sos）催化下结合 GTP 而活化，进而激活下游 Raf-MEK-ERK 级联；自身 GTP 酶活性（在 GAP 辅助下）将 GTP 水解为 GDP 后恢复失活态。",
+        "options": {
+          "A": "错误，异源三聚体 G 蛋白偶联于 GPCR，而 Ras 是单体小 G 蛋白。",
+          "B": "正确，准确描述了 Ras 的分子特性、GTP/GDP 分子开关机制及在 RTK 通路中的作用。",
+          "C": "错误，Ras 锚定于质膜内侧，并不直接进入核内结合启动子。",
+          "D": "错误，Ras 结合并水解 GTP 而非 ATP，且通过 GTP 结合变构激活下游效应蛋白。"
+        }
+      }
+    },
+    {
+      "id": "obj-022",
+      "originalNumber": 22,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "single",
+      "prompt": "气体信号分子一氧化氮（NO）自由扩散进入靶细胞后，可直接结合并活化胞质中游离的可溶性____，催化生成第二信使____。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "腺苷酸环化酶（AC）；cAMP"
+        },
+        {
+          "key": "B",
+          "text": "磷脂酶 C（PLC）；IP₃"
+        },
+        {
+          "key": "C",
+          "text": "鸟苷酸环化酶（GC）；cGMP"
+        },
+        {
+          "key": "D",
+          "text": "蛋白激酶 A（PKA）；DAG"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "NO 是脂溶性小分子气体信号，无需膜表面受体即可扩散穿过靶细胞质膜，与胞质内可溶性鸟苷酸环化酶（sGC）的血红素辅基结合并激活该酶，使 GTP 环化生成第二信使 cGMP，进而激活 PKG 引起平滑肌舒张等生理效应。",
+        "options": {
+          "A": "错误，AC 催化 ATP 生成 cAMP，主要受 GPCR 下游 Gαs/Gαi 调控。",
+          "B": "错误，PLC 水解 PIP₂ 生成 IP₃ 和 DAG。",
+          "C": "正确，NO 激活游离鸟苷酸环化酶（GC），产生第二信使 cGMP。",
+          "D": "错误，PKA 是 cAMP 激活的下游激酶，DAG 由 PLC 水解磷脂产生。"
+        }
+      }
+    },
+    {
+      "id": "obj-023",
+      "originalNumber": 23,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "single",
+      "prompt": "在真核生物减数分裂过程中，同源染色体非姐妹染色单体之间发生遗传物质交叉互换（重组）的典型时期是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "减数分裂Ⅰ前期的细线期"
+        },
+        {
+          "key": "B",
+          "text": "减数分裂Ⅰ前期的偶线期"
+        },
+        {
+          "key": "C",
+          "text": "减数分裂Ⅰ前期的双线期"
+        },
+        {
+          "key": "D",
+          "text": "减数分裂Ⅰ前期的粗线期"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "减数分裂Ⅰ前期依次经历细线期、偶线期、粗线期、双线期和终变期。其中偶线期同源染色体发生联会形成联会复合体；粗线期染色体变粗变短，同源染色体非姐妹染色单体发生片段交叉互换；至双线期联会复合体解体，可观察到交叉（Chiasma）结构。",
+        "options": {
+          "A": "错误，细线期染色质开始凝缩成细线状，并出现程序性 DNA 双链断裂起始，尚未完成同源配对与交换。",
+          "B": "错误，偶线期主要是同源染色体配对联会并组装联会复合体。",
+          "C": "错误，双线期联会复合体解体、交叉形态显露，但交叉互换的分子重组事件在粗线期完成。",
+          "D": "正确，减数分裂交叉互换主要发生在减数分裂Ⅰ前期的粗线期。"
+        }
+      }
+    },
+    {
+      "id": "obj-024",
+      "originalNumber": 24,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "multiple",
+      "prompt": "下列关于干细胞（Stem cells）基本生物学特征的叙述，正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "已终末分化且染色体核型固定为单倍体"
+        },
+        {
+          "key": "B",
+          "text": "具有自我更新（Self-renewal）能力"
+        },
+        {
+          "key": "C",
+          "text": "具有分化为一种或多种特化细胞类型的潜能"
+        },
+        {
+          "key": "D",
+          "text": "通常具有慢周期（多处于 G₀ 期）特性，并可通过不对称分裂维持干细胞池"
+        }
+      ],
+      "answerKeys": [
+        "B",
+        "C",
+        "D"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "干细胞是未充分分化但具有发育潜能的细胞群体，其核心特征包括自我更新能力、多向或单向分化潜能、较低的增殖速率（慢周期，平时多停留在 G₀ 期减少突变累积）以及不对称分裂（产生一个干细胞和一个祖细胞/分化细胞）。",
+        "options": {
+          "A": "错误，干细胞处于未分化或低分化状态，哺乳动物干细胞均为二倍体（非单倍体）。",
+          "B": "正确，自我更新是维持干细胞库长期存在的基础。",
+          "C": "正确，干细胞在特定微环境诱导下能分化形成功能细胞。",
+          "D": "正确，慢周期与不对称分裂是成体干细胞保护基因组稳定性与实现稳态更新的重要机制。"
+        }
+      }
+    },
+    {
+      "id": "obj-025",
+      "originalNumber": 25,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "根据分化潜能的大小，通常将干细胞由高到低依次划分为哪四种类型（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "全能干细胞、多能干细胞、多潜能干细胞、单能（专能）干细胞"
+        },
+        {
+          "key": "B",
+          "text": "胚胎干细胞、成体干细胞、生殖干细胞、肿瘤干细胞"
+        },
+        {
+          "key": "C",
+          "text": "对称分裂干细胞、不对称分裂干细胞、静息干细胞、快速增殖干细胞"
+        },
+        {
+          "key": "D",
+          "text": "外胚层干细胞、中胚层干细胞、内胚层干细胞、间充质干细胞"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "按分化潜能等级，干细胞分为四级：全能干细胞（Totipotent，可发育为完整个体及胎盘等胚外组织，如受精卵）、多能干细胞（Pluripotent，可分化为三胚层所有体细胞类型，如胚胎干细胞）、多潜能干细胞（Multipotent，可分化为特定谱系的多种细胞，如造血干细胞）及单能/专能干细胞（Unipotent，只能向单一细胞类型分化）。",
+        "options": {
+          "A": "正确，严格对应分化潜能从高到低的四级分类体系。",
+          "B": "错误，这是按细胞发育来源或病理属性划分，而非按分化潜能高低分级。",
+          "C": "错误，这是按分裂模式与细胞周期状态进行的描述。",
+          "D": "错误，这是按胚层起源或组织来源列举的特定类群，未涵盖全能与单能等潜能谱系。"
+        }
+      }
+    },
+    {
+      "id": "obj-026",
+      "originalNumber": 26,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "在组织再生（如植物离体组织培养或有尾两栖类附肢再生）的经典过程中，已分化成熟的体细胞往往需先经历____过程以重获分裂和分化潜能，然后再进行再分化。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "细胞衰老（Senescence）"
+        },
+        {
+          "key": "B",
+          "text": "逆分化（去分化/脱分化）"
+        },
+        {
+          "key": "C",
+          "text": "细胞焦亡（Pyroptosis）"
+        },
+        {
+          "key": "D",
+          "text": "终端凋亡（Terminal apoptosis）"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "组织再生常常包含两个相互衔接的细胞状态重编程阶段：首先是已分化细胞失去原有特化结构与功能、回到未分化或低分化状态的逆分化（亦称去分化或脱分化），随后这些细胞增殖并在诱导条件下再分化形成新的组织结构。",
+        "options": {
+          "A": "错误，细胞衰老表现为不可逆的增殖阻滞，不利于组织再生。",
+          "B": "正确，组织再生通常包括逆分化（去/脱分化）和再分化两个关键阶段。",
+          "C": "错误，焦亡属于炎性裂解性细胞死亡，并非特化细胞转化为再生前体细胞的过程。",
+          "D": "错误，细胞凋亡导致细胞程序性清除而非重获分化潜能。"
+        }
+      }
+    },
+    {
+      "id": "obj-027",
+      "originalNumber": 27,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "在经典细胞焦亡（Pyroptosis）信号通路中，炎症小体活化的 Caspase-1 直接切割的两类关键底物分别是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "细胞色素 c 与 Apaf-1"
+        },
+        {
+          "key": "B",
+          "text": "LC3-Ⅰ 与 Beclin-1"
+        },
+        {
+          "key": "C",
+          "text": "pro-IL-1β（及 pro-IL-18）与 Gasdermin D（GSDMD）"
+        },
+        {
+          "key": "D",
+          "text": "RIPK1 与 MLKL"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "在经典焦亡通路中，病原或损伤相关信号组装炎症小体并激活 Caspase-1。活化的 Caspase-1 一方面切割炎症因子前体 pro-IL-1β（及 pro-IL-18/33）使其成熟，另一方面切割执行蛋白 GSDMD，释放的 GSDMD-N 端结构域在质膜上打孔诱发细胞肿胀裂解并释放成熟炎症因子。",
+        "options": {
+          "A": "错误，细胞色素 c 与 Apaf-1 参与内源性细胞凋亡途径中凋亡小体的组装激活 Caspase-9。",
+          "B": "错误，LC3 和 Beclin-1 是细胞自噬调控与膜形成的关键蛋白。",
+          "C": "正确，Caspase-1 切割 pro-IL-1β（及 IL-18）和 GSDMD 是经典细胞焦亡的核心生化事件。",
+          "D": "错误，RIPK1 与 MLKL 介导的是坏死性凋亡通路。"
+        }
+      }
+    },
+    {
+      "id": "obj-028",
+      "originalNumber": 28,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "multiple",
+      "prompt": "在肿瘤免疫逃逸与免疫检查点调控中，下列属于重要免疫共抑制分子（免疫检查点分子）的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "PD-L1"
+        },
+        {
+          "key": "B",
+          "text": "CTLA-4"
+        },
+        {
+          "key": "C",
+          "text": "FₒF₁-ATP 合酶"
+        },
+        {
+          "key": "D",
+          "text": "BTLA"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "D"
+      ],
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "肿瘤细胞常高表达或诱导 T 细胞表达免疫共抑制分子（如 PD-L1、CTLA-4、BTLA 等），通过向效应 T 细胞传递抑制信号使其耗竭或失活，从而实现免疫逃逸。针对 PD-1/PD-L1 与 CTLA-4 的免疫检查点阻断疗法已成为肿瘤免疫治疗的核心策略。",
+        "options": {
+          "A": "正确，肿瘤细胞表面高表达 PD-L1 与 T 细胞 PD-1 结合，抑制 T 细胞杀伤功能。",
+          "B": "正确，CTLA-4 竞争性结合抗原呈递细胞上的 B7 分子，向 T 细胞传递负性共刺激信号。",
+          "C": "错误，FₒF₁-ATP 合酶是位于线粒体内膜的能量合成酶，与免疫共抑制调控无关。",
+          "D": "正确，BTLA（B 和 T 淋巴细胞弱化因子）属于免疫球蛋白超家族共抑制受体。"
+        }
+      }
+    },
+    {
+      "id": "obj-029",
+      "originalNumber": 29,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "multiple",
+      "prompt": "在线粒体介导的内源性细胞凋亡通路中，下列属于 Bcl-2 家族促凋亡（Pro-apoptotic）成员的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bax 与 Bak"
+        },
+        {
+          "key": "B",
+          "text": "Bcl-2 与 Bcl-xL"
+        },
+        {
+          "key": "C",
+          "text": "Bad、Bid 与 Bim"
+        },
+        {
+          "key": "D",
+          "text": "Puma 与 Noxa"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "C",
+        "D"
+      ],
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "Bcl-2 蛋白家族通过调控线粒体外膜通透性（MOMP）控制凋亡：抑凋亡成员包括 Bcl-2、Bcl-xL、Bcl-w、Mcl-1、A1；促凋亡成员包括多结构域效应蛋白（Bax、Bak、Bok）以及仅含 BH3 结构域的促凋亡蛋白（Bad、Bid、Bik、Bim、Puma、Noxa、Bcl-xS 等）。",
+        "options": {
+          "A": "正确，Bax 和 Bak 寡聚化并在外膜成孔，直接介导细胞色素 c 释放，属促凋亡效应成员。",
+          "B": "错误，Bcl-2 和 Bcl-xL 属于典型的抑制凋亡成员，负责稳定线粒体外膜。",
+          "C": "正确，Bad、Bid、Bim 均属 BH3-only 促凋亡调控因子。",
+          "D": "正确，Puma 和 Noxa 是受 p53 等转录激活的 BH3-only 促凋亡蛋白。"
+        }
+      }
+    },
+    {
+      "id": "obj-030",
+      "originalNumber": 30,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "关于细胞巨自噬（Macroautophagy）发生与降解回收依次经历的主要连续过程，下列排序最准确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "核膜崩解 → 染色质断裂 → 凋亡小体形成 → 巨噬细胞异噬清除"
+        },
+        {
+          "key": "B",
+          "text": "自噬起始 → 吞噬泡成核 → 自噬体膜延伸与闭合（成熟） → 与溶酶体融合并降解再利用"
+        },
+        {
+          "key": "C",
+          "text": "粗面内质网出芽 → 高尔基体分选 → 胞吐分泌 → 细胞外基质金属蛋白酶降解"
+        },
+        {
+          "key": "D",
+          "text": "细胞膜内陷 → 胞内体酸化 → 信号肽切除 → 核糖体解聚"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "经典巨自噬是一套高度保守的胞内降解与物质循环过程，在营养缺乏或应激下依次经历：自噬起始（ULK1 复合物激活）、隔离膜成核（PI3K 复合物募集）、自噬体膜延伸与闭合成熟（ATG 泛素样偶联系统及 LC3-Ⅱ 参与），最后双层膜自噬体与溶酶体融合形成自噬溶酶体，内容物被酸性水解酶降解为氨基酸等小分子供细胞再利用。",
+        "options": {
+          "A": "错误，所描述为细胞凋亡晚期的形态学特征。",
+          "B": "正确，完整准确概括了细胞自噬的起始、成核、延伸、成熟及融合降解再利用五个核心阶段。",
+          "C": "错误，所描述为经典分泌途径及胞外基质重塑过程。",
+          "D": "错误，将内吞与分泌蛋白共翻译修饰过程混杂在一起，不属于自噬流程。"
+        }
+      }
+    },
+    {
+      "id": "obj-031",
+      "originalNumber": 31,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "在细胞凋亡的 Caspase 蛋白酶级联激活网络中，下列关于起始（Initiator）Caspase 与效应（Executioner）Caspase 成员的对应关系，完全正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "起始 Caspase 为 Caspase-3、6、7；效应 Caspase 为 Caspase-2、8、9、10"
+        },
+        {
+          "key": "B",
+          "text": "起始 Caspase 为 Caspase-1、4、5；效应 Caspase 为 Caspase-8、9"
+        },
+        {
+          "key": "C",
+          "text": "起始 Caspase 为 Caspase-11、12；效应 Caspase 为 Caspase-1、2"
+        },
+        {
+          "key": "D",
+          "text": "起始 Caspase 为 Caspase-2、8、9、10；效应 Caspase 为 Caspase-3、6、7（及 14）"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年填空真题联想补全选项",
+      "explanation": {
+        "summary": "哺乳动物凋亡相关的 Caspase 蛋白酶按级联上游与下游分工分为两类：具有长前结构域（如 DED 或 CARD）、在上游复合体中自我活化并激活下游成员的是起始 Caspase（Caspase-2、8、9、10）；而被起始 Caspase 切割激活、直接裂解细胞内底物（如 ICAD、核纤层蛋白等）执行凋亡的是效应 Caspase（Caspase-3、6、7 等，部分分类将参与角质形成细胞分化的 Caspase-14 也归入效应组）。",
+        "options": {
+          "A": "错误，将起始 Caspase 与效应 Caspase 的成员完全颠倒。",
+          "B": "错误，Caspase-1、4、5 主要归类为参与炎症与细胞焦亡的炎症型 Caspase，而 Caspase-8、9 属于起始 Caspase。",
+          "C": "错误，成员功能分类与事实不符。",
+          "D": "正确，起始 Caspase 包括 Caspase-2/8/9/10，效应 Caspase 包括 Caspase-3/6/7（及 14）。"
+        }
+      }
+    },
+    {
+      "id": "obj-032",
+      "originalNumber": 32,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "single",
+      "prompt": "下列关于原核细胞、真核细胞及常见模式生物的叙述，正确的是",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "支原体具有坚韧的肽聚糖细胞壁，是目前已知体积最小的原核细胞"
+        },
+        {
+          "key": "B",
+          "text": "真核细胞具有双层核膜包被的细胞核、内膜系统及 80S 核糖体，原核细胞无核膜且核糖体为 70S"
+        },
+        {
+          "key": "C",
+          "text": "原核细胞与真核细胞的遗传物质均由组蛋白包装形成典型的线状染色质结构"
+        },
+        {
+          "key": "D",
+          "text": "病毒与大肠杆菌同属经典的原核模式生物，均可脱离宿主独立完成代谢与增殖"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "真核细胞与原核细胞的本质区别在于有无核膜包被的细胞核；此外真核细胞具有内膜系统、细胞骨架、组蛋白包装的线状染色质及 80S 胞质核糖体，而原核细胞通常为环状裸露 DNA 与 70S 核糖体。",
+        "options": {
+          "A": "支原体是目前已知最小最简单的原核细胞，但其无细胞壁。",
+          "B": "准确概括了真核细胞与原核细胞在核膜、内膜系统及核糖体沉降系数上的核心差异。",
+          "C": "细菌等原核细胞的遗传物质为环状 DNA，无典型组蛋白包装形成的真核染色质结构。",
+          "D": "病毒属于非细胞形态生命体，必须依赖宿主细胞才能增殖；大肠杆菌、酵母、拟南芥、线虫、果蝇和小鼠才是常见的细胞与发育模式生物。"
+        }
+      }
+    },
+    {
+      "id": "obj-033",
+      "originalNumber": 33,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "multiple",
+      "prompt": "下列细胞连接方式中，属于通讯连接（通信连接）的是",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "间隙连接"
+        },
+        {
+          "key": "B",
+          "text": "紧密连接"
+        },
+        {
+          "key": "C",
+          "text": "化学突触"
+        },
+        {
+          "key": "D",
+          "text": "胞间连丝"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": {
+        "summary": "细胞间的通讯连接主要介导相邻细胞间小分子、离子或化学信号的直接传递，主要包括动物细胞的间隙连接、神经细胞间的化学突触以及植物细胞的胞间连丝。",
+        "options": {
+          "A": "间隙连接由连接子构成亲水通道，允许小分子代谢物与离子直接穿行，属于动物细胞的通讯连接。",
+          "B": "紧密连接通过封闭相邻细胞间隙阻止大分子旁细胞渗漏，属于封闭连接，而非通讯连接。",
+          "C": "化学突触通过突触前膜释放神经递质作用于突触后膜受体，属于细胞间特化的通讯连接。",
+          "D": "胞间连丝是贯穿相邻植物细胞壁并含连丝微管的胞质通道，属于植物细胞的通讯连接。"
+        }
+      }
+    },
+    {
+      "id": "obj-034",
+      "originalNumber": 34,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "single",
+      "prompt": "在动物细胞外基质（ECM）中，含量最为丰富的蛋白质是",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "胶原蛋白"
+        },
+        {
+          "key": "B",
+          "text": "纤连蛋白"
+        },
+        {
+          "key": "C",
+          "text": "层粘连蛋白"
+        },
+        {
+          "key": "D",
+          "text": "弹性蛋白"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "胶原蛋白是动物细胞外基质中最主要的结构蛋白，也是动物体内含量最丰富的蛋白质，约占哺乳动物总蛋白质量的 25%，赋予组织抗张强度。",
+        "options": {
+          "A": "正确，胶原蛋白以三股螺旋形式组装成纤维或网状结构，是细胞外基质中含量最多的蛋白组分。",
+          "B": "纤连蛋白是重要的黏附性糖蛋白，负责桥接细胞表面整合素与胶原等基质成分，但总量远低于胶原蛋白。",
+          "C": "层粘连蛋白是基膜中的主要非胶原糖蛋白，负责介导上皮细胞与基膜结合，含量不及胶原蛋白。",
+          "D": "弹性蛋白主要赋予血管、肺等组织弹性回缩能力，分布较为局限，总量少于胶原蛋白。"
+        }
+      }
+    },
+    {
+      "id": "obj-035",
+      "originalNumber": 35,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "single",
+      "prompt": "关于生物膜主要脂质成分甘油磷脂的结构与合成，下列叙述正确的是",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "属于鞘氨醇的衍生物，主要在高尔基体腔面合成"
+        },
+        {
+          "key": "B",
+          "text": "仅占细胞膜脂总量的 10% 以下，且对称分布于脂双层内外两叶"
+        },
+        {
+          "key": "C",
+          "text": "为 3-磷酸甘油衍生物（如 PC、PS、PE、PI），主要在内质网合成，占膜脂总量 50% 以上"
+        },
+        {
+          "key": "D",
+          "text": "两条疏水尾链均为全饱和脂肪酸，可增强脂双层的刚性"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "explanation": {
+        "summary": "甘油磷脂以 3-磷酸甘油为骨架，是生物膜中含量最高（占膜脂 50% 以上）的磷脂类群，主要包括磷脂酰胆碱（PC）、磷脂酰丝氨酸（PS）、磷脂酰乙醇胺（PE）和磷脂酰肌醇（PI），主要在滑面内质网胞质面合成。",
+        "options": {
+          "A": "鞘磷脂才是以鞘氨醇为骨架的膜脂且主要在高尔基体合成。",
+          "B": "甘油磷脂占膜脂总量超过 50%，且在质膜内外两叶呈显著不对称分布（如 PS 主要位于内叶）。",
+          "C": "准确描述了甘油磷脂的化学骨架、典型代表分子、主要合成部位及占比。",
+          "D": "天然膜甘油磷脂通常在 sn-1 位连接饱和脂肪酸，sn-2 位连接含顺式双键的不饱和脂肪酸，以维持适当的膜流动性。"
+        }
+      }
+    },
+    {
+      "id": "obj-036",
+      "originalNumber": 36,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "single",
+      "prompt": "下列膜脂结构变化中，能够显著增强生物膜流动性的是",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "增加长链饱和脂肪酸的比例"
+        },
+        {
+          "key": "B",
+          "text": "降低环境温度使脂双层趋近凝胶态"
+        },
+        {
+          "key": "C",
+          "text": "提高磷脂酰丝氨酸极性头部之间的交联程度"
+        },
+        {
+          "key": "D",
+          "text": "增加短链及顺式不饱和脂肪酸的比例"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "explanation": {
+        "summary": "脂肪酸链越短、顺式双键（不饱和脂肪酸）越多，脂分子疏水尾链越难以紧密有序排列，分子间范德华力越弱，生物膜流动性越高。",
+        "options": {
+          "A": "长链饱和脂肪酸呈直链排列，分子间范德华力强，紧密堆积会降低膜流动性。",
+          "B": "温度降低会减弱脂分子热运动，促使膜脂由液晶态向凝胶态转变，流动性下降。",
+          "C": "极性头部相互作用增强会限制磷脂分子侧向扩散，降低膜流动性。",
+          "D": "正确，顺式双键会在烃链中引入折角，阻碍分子紧密堆积，短链亦减少疏水相互作用，从而提高流动性。"
+        }
+      }
+    },
+    {
+      "id": "obj-037",
+      "originalNumber": 37,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "single",
+      "prompt": "下列细胞器中，不属于细胞内膜系统的是",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "线粒体"
+        },
+        {
+          "key": "B",
+          "text": "溶酶体"
+        },
+        {
+          "key": "C",
+          "text": "内质网"
+        },
+        {
+          "key": "D",
+          "text": "高尔基体"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "细胞内膜系统是指细胞质中在结构、功能及发生上通过膜泡运输相互联系的单层膜细胞器（包括内质网、高尔基体、溶酶体、胞内体、分泌泡及核膜相关网络等）；线粒体为半自主性双层膜细胞器，不属于内膜系统。",
+        "options": {
+          "A": "正确，线粒体与叶绿体、过氧化物酶体等均不属于经典定义的细胞内膜系统。",
+          "B": "溶酶体源自高尔基体与胞内体的成熟分选，属于细胞内膜系统。",
+          "C": "内质网是内膜系统的核心发生与合成场所。",
+          "D": "高尔基体位于内膜系统分选与加工通路的中枢，属于内膜系统。"
+        }
+      }
+    },
+    {
+      "id": "obj-038",
+      "originalNumber": 38,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "single",
+      "prompt": "在真核与原核生物的蛋白质合成过程中，催化肽键形成的肽酰转移酶活性位于",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "核糖体小亚基的 18S 或 16S rRNA 上"
+        },
+        {
+          "key": "B",
+          "text": "核糖体大亚基的 rRNA 上（属于核酶）"
+        },
+        {
+          "key": "C",
+          "text": "延伸因子 EF-Tu 或 eEF1A 的蛋白质催化中心上"
+        },
+        {
+          "key": "D",
+          "text": "氨基酰-tRNA 合成酶的 ATP 结合域上"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "肽酰转移酶的催化中心位于核糖体大亚基（原核生物 50S 大亚基的 23S rRNA、真核生物 60S 大亚基的 28S rRNA）中，该反应由 rRNA 直接催化，证明核糖体本质上是一种核酶。",
+        "options": {
+          "A": "核糖体小亚基主要负责结合 mRNA 并提供解码中心保证密码子与反密码子精确配对，不催化肽键形成。",
+          "B": "正确，肽酰转移酶活性中心完全由大亚基 rRNA 构成，属于核酶。",
+          "C": "延伸因子主要通过水解 GTP 介导氨基酰-tRNA 入位与核糖体移位，不直接催化肽键生成。",
+          "D": "氨基酰-tRNA 合成酶负责在胞质中将特定氨基酸共价连接到对应的 tRNA 上，与核糖体上的肽键缩合不同。"
+        }
+      }
+    },
+    {
+      "id": "obj-039",
+      "originalNumber": 39,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "single",
+      "prompt": "细胞遗传学中，染色体核型（Karyotype）主要是依据下列哪项指标进行分类和配对排列的",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "分裂间期核仁组织区与异染色质的分布面积"
+        },
+        {
+          "key": "B",
+          "text": "S 期 DNA 复制起始点激活的先后顺序"
+        },
+        {
+          "key": "C",
+          "text": "有丝分裂中期染色体的数目、大小和形态特征（如着丝粒位置与带型）"
+        },
+        {
+          "key": "D",
+          "text": "G1 期染色质纤丝的乙酰化修饰水平"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "explanation": {
+        "summary": "核型分析通常选取染色体螺旋化程度最高、形态最稳定的有丝分裂中期分裂相，按照染色体的数目、相对大小、臂比（着丝粒位置）及显带特征进行同源配对与分组排列。",
+        "options": {
+          "A": "间期染色质弥散分布于细胞核内，无法在光学显微镜下分辨单条染色体的精确形态。",
+          "B": "复制时序属于分子复制动力学特征，并非经典核型分类标准。",
+          "C": "正确，中期染色体的数目、大小、着丝粒位置及带型是核型构建的核心依据。",
+          "D": "表观遗传修饰水平不能作为光学显微镜下核型排列的形态学依据。"
+        }
+      }
+    },
+    {
+      "id": "obj-040",
+      "originalNumber": 40,
+      "chapterId": 7,
+      "chapterTitle": "细胞骨架",
+      "type": "single",
+      "prompt": "关于依赖微管轨道进行的胞内定向运输，下列叙述正确的是",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "肌球蛋白沿微管轨道从核周向细胞边缘运输囊泡"
+        },
+        {
+          "key": "B",
+          "text": "驱动蛋白和动力蛋白均通过水解 GTP 供能，且共同向微管正端移动"
+        },
+        {
+          "key": "C",
+          "text": "中间纤维借自身极性直接取代微管马达蛋白驱动囊泡长程运输"
+        },
+        {
+          "key": "D",
+          "text": "大多数驱动蛋白（Kinesin）向微管正端运动，胞质动力蛋白（Dynein）向微管负端运动，两者均消耗 ATP"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "explanation": {
+        "summary": "微管具有极性，其负端通常锚定在中心体（MTOC），正端指向细胞边缘。绝大多数驱动蛋白沿微管向正端运输，胞质动力蛋白向负端运输，两者均为依赖 ATP 水解的分子马达。",
+        "options": {
+          "A": "肌球蛋白（Myosin）是微丝（肌动蛋白丝）的马达蛋白，不沿微管轨道移动。",
+          "B": "微管马达蛋白消耗的能量来自 ATP 水解（而非 GTP），且二者移动方向相反。",
+          "C": "中间纤维无结构极性且不结合专属马达蛋白，主要承担抗拉力学支撑功能。",
+          "D": "正确概括了微管的两类主要分子马达蛋白的运动极性与供能方式。"
+        }
+      }
+    },
+    {
+      "id": "obj-041",
+      "originalNumber": 41,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "multiple",
+      "prompt": "下列分子中，参与促红细胞生成素（EPO）信号转导及其负反馈调节通路的有",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "红细胞生成素受体（EpoR）"
+        },
+        {
+          "key": "B",
+          "text": "非受体型酪氨酸激酶 JAK2"
+        },
+        {
+          "key": "C",
+          "text": "转录因子 STAT5 与磷酸酶 SHP1"
+        },
+        {
+          "key": "D",
+          "text": "腺苷酸环化酶（AC）与蛋白激酶 A（PKA）"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": {
+        "summary": "EPO 与细胞膜上的二聚体受体 EpoR 结合后，使胞内偶联的 JAK2 相互磷酸化激活；活化的 JAK2 进而磷酸化 EpoR 并招募激活 STAT5 入核调控靶基因表达；磷酸酶 SHP1 则通过去磷酸化 JAK2 终止该信号。",
+        "options": {
+          "A": "EpoR 是介导 EPO 跨膜信号接收的细胞因子受体。",
+          "B": "JAK2 紧邻 EpoR 胞内段，受配体诱导二聚化后交互磷酸化而活化。",
+          "C": "STAT5 是该通路的核心下游转录因子，SHP1 则负责去磷酸化失活 JAK2 实现信号下调。",
+          "D": "AC 与 PKA 属于 GPCR 激活的 cAMP 信号通路分子，非 EPO 通路的核心组分。"
+        }
+      }
+    },
+    {
+      "id": "obj-042",
+      "originalNumber": 42,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "multiple",
+      "prompt": "后期促进复合物（APC/C）在有丝分裂后期与末期发挥 E3 泛素连接酶活性时，需要结合的激活调节亚基是",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mad2"
+        },
+        {
+          "key": "B",
+          "text": "Cdc20"
+        },
+        {
+          "key": "C",
+          "text": "Cdh1"
+        },
+        {
+          "key": "D",
+          "text": "Rb"
+        }
+      ],
+      "answerKeys": [
+        "B",
+        "C"
+      ],
+      "explanation": {
+        "summary": "APC/C 必须结合特异性激活调节亚基 Cdc20 或 Cdh1 才能识别底物：中期向后期转换时 APC/C-Cdc20 降解 Securin 触发姐妹染色单体分离，随后 APC/C-Cdh1 降解 M-cyclin 推动细胞退出有丝分裂并维持 G1 期。",
+        "options": {
+          "A": "Mad2 属于纺锤体组装检验点蛋白，通过扣留并抑制 Cdc20 来阻断 APC/C 活性。",
+          "B": "正确，Cdc20 在中期至后期激活 APC/C，介导 Securin 与部分周期蛋白降解。",
+          "C": "正确，Cdh1 在后期至末期及 G1 期接替结合并激活 APC/C，促进退出有丝分裂。",
+          "D": "Rb 是 G1/S 期转换的转录阻遏蛋白，通过结合 E2F 调控基因转录，不作为 APC/C 的调节亚基。"
+        }
+      }
+    },
+    {
+      "id": "obj-043",
+      "originalNumber": 43,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "single",
+      "prompt": "关于后期促进复合物（APC/C）的分子功能及其细胞周期调控机制，下列说法正确的是",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "APC/C 是一种蛋白激酶，通过直接磷酸化组蛋白 H1 促发染色质凝缩"
+        },
+        {
+          "key": "B",
+          "text": "APC/C 是 M 期核心 E3 泛素连接酶，经 Cdc20/Cdh1 激活后泛素化降解靶蛋白，且受 Mad2 负向调控"
+        },
+        {
+          "key": "C",
+          "text": "APC/C 主要负责 G1 期向 S 期转换，通过降解 p27 激活 S-Cdk"
+        },
+        {
+          "key": "D",
+          "text": "当动粒尚未正确连接纺锤体微管时，Mad2 会增强 APC/C-Cdc20 活性以加速细胞进入后期"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "APC/C 是调控有丝分裂后期启动和退出的多亚基 E3 泛素连接酶；在动粒全部正确附着纺锤丝前，纺锤体检验点蛋白 Mad2 抑制 Cdc20 从而阻滞 APC/C 活化，确保染色体均等分配。",
+        "options": {
+          "A": "APC/C 是 E3 泛素连接酶而非蛋白激酶，染色质凝缩主要由 M-Cdk 和凝缩蛋白驱动。",
+          "B": "准确概括了 APC/C 的酶学本质、调节亚基及纺锤体检验点抑制机制。",
+          "C": "G1/S 期降解 p27 等 CKI 蛋白主要由 SCF 泛素连接酶复合体负责，而非 APC/C。",
+          "D": "未附着纺锤丝的动粒会促使 Mad2 形成有丝分裂检验点复合体（MCC）抑制 APC/C-Cdc20，而非加速进入后期。"
+        }
+      }
+    },
+    {
+      "id": "obj-044",
+      "originalNumber": 44,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "multiple",
+      "prompt": "与体细胞有丝分裂相比，减数分裂具有的典型生物学特征包括",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "染色体 DNA 仅复制一次，细胞连续分裂两次，最终产生四个单倍体子细胞"
+        },
+        {
+          "key": "B",
+          "text": "减数分裂Ⅰ前期粗线期同源染色体联会并发生非姐妹染色单体间的交叉互换"
+        },
+        {
+          "key": "C",
+          "text": "减数分裂Ⅰ后期发生姐妹染色单体分离，减数分裂Ⅱ后期发生同源染色体分离"
+        },
+        {
+          "key": "D",
+          "text": "减数分裂Ⅰ和减数分裂Ⅱ之间不进行染色体 DNA 的再次复制"
+        }
+      ],
+      "answerKeys": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": {
+        "summary": "减数分裂包含一次 DNA 复制和两次连续细胞分裂，最终形成单倍体配子；期间在前期Ⅰ粗线期完成同源重组，后期Ⅰ分离同源染色体，后期Ⅱ分离姐妹染色单体。",
+        "options": {
+          "A": "正确，DNA 复制一次而分裂两次是导致染色体数目减半形成单倍体的根本原因。",
+          "B": "正确，同源染色体配对联会及非姐妹染色单体交叉互换显著增加遗传多样性。",
+          "C": "顺序颠倒：减数分裂Ⅰ后期分离的是同源染色体，减数分裂Ⅱ后期分离的才是姐妹染色单体。",
+          "D": "正确，两次减数分裂之间的短暂间期（分裂间期）不发生 S 期 DNA 复制。"
+        }
+      }
+    },
+    {
+      "id": "obj-045",
+      "originalNumber": 45,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "single",
+      "prompt": "正常真核细胞有丝分裂过程中，下列细胞学事件按先后顺序排列正确的是",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "核膜崩解 → 染色质凝缩 → 纺锤体形成 → 赤道面排列 → 姐妹染色单体分离 → 胞质分裂"
+        },
+        {
+          "key": "B",
+          "text": "染色质凝缩 → 姐妹染色单体分离 → 核膜崩解 → 赤道面排列 → 核膜重建与胞质分裂"
+        },
+        {
+          "key": "C",
+          "text": "染色质凝缩 → 纺锤体形成 → 核膜崩解 → 赤道面排列 → 姐妹染色单体分离 → 核膜重建与胞质分裂"
+        },
+        {
+          "key": "D",
+          "text": "染色质凝缩 → 赤道面排列 → 核膜崩解 → 核膜重建 → 姐妹染色单体分离与胞质分裂"
+        }
+      ],
+      "answerKeys": [
+        "C"
+      ],
+      "explanation": {
+        "summary": "有丝分裂依次经历前期（染色质凝缩、纺锤体组装）、前中期（核膜崩解、动粒捕获微管）、中期（染色体排列于赤道面）、后期（姐妹染色单体分离）以及末期与胞质分裂（核膜重建与收缩环缢缩）。",
+        "options": {
+          "A": "前期染色质已开始凝缩、中心体分离并组装星体微管，随后才进入前中期的核膜崩解。",
+          "B": "姐妹染色单体分离发生在后期，必须在核膜崩解及中期赤道面排列完成之后。",
+          "C": "完整且准确地反映了前期、前中期、中期、后期至末期及胞质分裂的时序。",
+          "D": "核膜须在中期赤道面排列前崩解以便微管连接动粒，且染色体分离早于核膜重建。"
+        }
+      }
+    },
+    {
+      "id": "obj-046",
+      "originalNumber": 46,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "在经典的细胞凋亡信号级联中，外源性死亡受体途径和内源性线粒体途径分别最先被激活的起始 Caspase 是",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "Caspase-8/10 和 Caspase-9"
+        },
+        {
+          "key": "B",
+          "text": "Caspase-3 和 Caspase-7"
+        },
+        {
+          "key": "C",
+          "text": "Caspase-1 和 Caspase-11"
+        },
+        {
+          "key": "D",
+          "text": "Caspase-6 和 Caspase-14"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "细胞凋亡中，起始型 Caspase（如 Caspase-2、8、9、10）最先借接头蛋白形成多聚体复合物而被激活：外源性途径经 DISC 激活 Caspase-8/10，内源性线粒体途径经凋亡小体激活 Caspase-9，随后再切割激活效应型 Caspase-3/6/7。",
+        "options": {
+          "A": "正确，Caspase-8/10 对应外源性凋亡通路起始，Caspase-9 对应内源性线粒体通路起始。",
+          "B": "Caspase-3 和 Caspase-7 均为下游效应型 Caspase，需被起始型 Caspase 切割激活。",
+          "C": "Caspase-1 和 Caspase-11 主要参与炎症小体激活及细胞焦亡过程。",
+          "D": "Caspase-6 与 Caspase-14 均属于执行底物裂解的效应型蛋白酶，非最先激活的起始酶。"
+        }
+      }
+    },
+    {
+      "id": "obj-047",
+      "originalNumber": 47,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "single",
+      "prompt": "关于坏死性凋亡（Necroptosis）的发生条件与分子执行机制，下列叙述正确的是",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年选择回忆考点联想补全选项",
+      "options": [
+        {
+          "key": "A",
+          "text": "高度依赖 Caspase-8 与 Caspase-3 的级联活化，细胞膜始终保持完整而不引发炎症"
+        },
+        {
+          "key": "B",
+          "text": "属于不受基因和信号通路调控的被动物理损伤性细胞崩解"
+        },
+        {
+          "key": "C",
+          "text": "主要由细胞内铁离子蓄积和谷胱甘肽过氧化物酶 4 失活引起的脂质过氧化驱动"
+        },
+        {
+          "key": "D",
+          "text": "常在凋亡受阻（如 Caspase-8 被抑制）时启动，由 RIPK1/RIPK3 激活并磷酸化 MLKL 在质膜打孔"
+        }
+      ],
+      "answerKeys": [
+        "D"
+      ],
+      "explanation": {
+        "summary": "坏死性凋亡是一种受调控的程序性坏死方式。当死亡受体信号下 Caspase-8 活性受到抑制时，RIPK1 与 RIPK3 结合形成坏死小体并磷酸化效应蛋白 MLKL，后者寡聚转位至质膜打孔引发细胞肿胀破裂与炎症反应。",
+        "options": {
+          "A": "坏死性凋亡发生时 Caspase-8 往往处于受抑制状态，且质膜破裂释放内容物会诱发显著炎症。",
+          "B": "非程序性坏死才是被动物理损伤崩解；坏死性凋亡具有精确的信号转导通路。",
+          "C": "铁离子依赖的脂质过氧化反应属于铁死亡（Ferroptosis）的标志性机制。",
+          "D": "准确描述了坏死性凋亡的触发条件及 RIPK1、RIPK3、MLKL 核心执行轴。"
+        }
+      }
+    },
+    {
+      "id": "obj-048",
+      "originalNumber": 48,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "true-false",
+      "prompt": "主动运输是 ATP 直接供能的。",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "主动运输并非全都由 ATP 直接水解供能。根据能量来源的不同，主动运输包括 ATP 驱动泵（直接耗 ATP）、协同转运蛋白（利用离子电化学梯度间接供能）以及光驱动泵三类。",
+        "options": {
+          "A": "该说法忽略了利用离子浓度梯度供能的协同转运（次级主动运输）以及光驱动泵，故不能选正确。",
+          "B": "正确判断，主动运输包含 ATP 直接驱动、电化学梯度协同转运和光驱动三种方式。"
+        }
+      }
+    },
+    {
+      "id": "obj-049",
+      "originalNumber": 49,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "true-false",
+      "prompt": "网格蛋白是自组装的内质网分泌的膜泡外被。",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "网格蛋白虽具备在体外自组装成笼状外被的能力，但它主要介导自高尔基体反面管网（TGN）和质膜出芽的膜泡运输；内质网出芽向高尔基体转运的膜泡外被是 COPⅡ。",
+        "options": {
+          "A": "网格蛋白不负责内质网出芽分泌膜泡，内质网出芽依靠的是 COPⅡ 包被蛋白。",
+          "B": "正确判断，内质网出芽小泡为 COPⅡ 外被，网格蛋白小泡起源于质膜及高尔基体 TGN。"
+        }
+      }
+    },
+    {
+      "id": "obj-050",
+      "originalNumber": 50,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "true-false",
+      "prompt": "Caspase 家族又称 ICE/CED3 家族。",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "哺乳动物的白细胞介素-1β 转换酶（ICE，即 Caspase-1）被发现与秀丽隐杆线虫程序性死亡基因 ced-3 编码的蛋白高度同源，此后这一类半胱氨酸天冬氨酸蛋白酶统称为 Caspase 家族（又称 ICE/CED-3 家族）。",
+        "options": {
+          "A": "正确判断，ICE 与 CED-3 均为 Caspase 家族在命名统一前的经典称谓。",
+          "B": "题干陈述符合生物学命名史与教材定义，判断为错误不成立。"
+        }
+      }
+    },
+    {
+      "id": "obj-051",
+      "originalNumber": 51,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "true-false",
+      "prompt": "自噬过程中 LC3-Ⅱ 的表达量增加。",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "细胞自噬激活后，胞质游离型 LC3-Ⅰ 经修饰与磷脂酰乙醇胺（PE）共价结合生成膜结合型 LC3-Ⅱ 并锚定在自噬体膜上，使得细胞内 LC3-Ⅱ 含量（及 LC3-Ⅱ/LC3-Ⅰ 比值）显著升高。",
+        "options": {
+          "A": "正确判断，LC3-Ⅱ 水平升高是检测自噬启动与自噬体形成的核心分子指标之一。",
+          "B": "自噬发生过程中 LC3-Ⅰ 向 LC3-Ⅱ 转化增多，故 LC3-Ⅱ 水平是上升而非下降或不变。"
+        }
+      }
+    },
+    {
+      "id": "obj-052",
+      "originalNumber": 52,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "true-false",
+      "prompt": "视黄类受体属于 G 蛋白偶联受体（GPCR）。",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "视黄酸等视黄类配体为脂溶性小分子，其受体属于定位于细胞内的核受体超家族，结合配体后直接调控靶基因转录；而负责视觉光信号感受的视紫红质（Rhodopsin）才属于七次跨膜的 GPCR。",
+        "options": {
+          "A": "视黄类受体为细胞内（核）受体，不可与视杆细胞中感受光子的 GPCR 视紫红质混淆。",
+          "B": "正确判断，视黄类受体属于核受体家族，而非细胞表面的 G 蛋白偶联受体。"
+        }
+      }
+    },
+    {
+      "id": "obj-053",
+      "originalNumber": 53,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "true-false",
+      "prompt": "在 cAMP 信号通路中，Gαs 激活腺苷酸环化酶使胞内 cAMP 升高，而 Gαi 抑制该酶活性。",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年判断回忆考点联想补全题干",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "在 GPCR 介导的 cAMP 信号通路中，兴奋性 G 蛋白的 Gαs 亚基结合 GTP 后激活质膜腺苷酸环化酶（AC），催化 ATP 生成 cAMP 并激活蛋白激酶 A；抑制性 G 蛋白的 Gαi 亚基则抑制 AC 活性，从而下调胞内 cAMP 浓度。",
+        "options": {
+          "A": "正确判断，Gαs 与 Gαi 通过相反方向调控腺苷酸环化酶来精确维持胞内 cAMP 水平。",
+          "B": "题干准确阐述了 Gαs 激活与 Gαi 抑制腺苷酸环化酶的经典双向调节机制。"
+        }
+      }
+    },
+    {
+      "id": "obj-054",
+      "originalNumber": 54,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "true-false",
+      "prompt": "cGAS 识别胞质异常 DNA 后催化合成 2'3'-cGAMP，进而激活内质网上的 STING 触发固有免疫反应。",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年判断回忆考点联想补全题干",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "A"
+      ],
+      "explanation": {
+        "summary": "胞质 DNA 感受器 cGAS 结合病原体或核/线粒体泄漏至胞质的异常双链 DNA 后，催化 ATP 与 GTP 生成第二信使 2'3'-cGAMP，随后结合并激活内质网膜上的接头蛋白 STING，启动 I 型干扰素等固有免疫应答。",
+        "options": {
+          "A": "正确判断，cGAS 催化生成 2'3'-cGAMP 并激活内质网 STING 是胞质 DNA 免疫识别的核心通路。",
+          "B": "该信号通路表述完全符合现代细胞固有免疫机制，不应判错。"
+        }
+      }
+    },
+    {
+      "id": "obj-055",
+      "originalNumber": 55,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "true-false",
+      "prompt": "COPⅠ 和 COPⅡ 膜泡外被均可在体外自组装，无需小 G 蛋白（ARF 或 Sar1）调控。",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": true,
+      "adaptNote": "由历年判断回忆考点联想补全题干",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answerKeys": [
+        "B"
+      ],
+      "explanation": {
+        "summary": "不同于体外可自发形成笼状结构的网格蛋白或可自组装的磷脂双分子层，COPⅠ 和 COPⅡ 膜泡外被均不能自主组装，必须分别由小 G 蛋白 Arf1 和 Sar1 结合 GTP 激活后才能依次募集外被蛋白完成组装。",
+        "options": {
+          "A": "COPⅠ 与 COPⅡ 的组装严格依赖于小 G 蛋白（Arf1 或 Sar1）及鸟苷酸交换因子调控，不能脱离它们自发组装。",
+          "B": "正确判断，COPⅠ 与 COPⅡ 均属于受小 G 蛋白调控组装的膜泡外被，而非自主自组装外被。"
+        }
+      }
+    },
+    {
+      "id": "essay-001",
+      "originalNumber": 1,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "essay",
+      "prompt": "内源性线粒体凋亡途径的基本过程、信号转导机制及 Bcl-2 家族在其中的作用原理与分子机制",
+      "examYears": [
+        "17-18",
+        "18夏",
+        "21-22",
+        "22-23",
+        "23-24"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、线粒体过程**：DNA损伤、辐射、缺氧、ROS或生存因子撤离致线粒体跨膜电位（ΔΨm）下降，经**MOMP**与**PT孔**（己糖激酶、外膜PBR/**VDAC**、肌酸激酶、内膜**ANT**、基质**Cyclophilin D**）开放，释放**细胞色素c（Cyt c）**、**AIF**、**EndoG**、**Smac/DIABLO**（拮抗cIAP）及Ca²⁺。\n- **二、信号转导**：\n  - **Caspase依赖途径**：**Cyt c**与**dATP**激活**Apaf-1**（暴露**CARD**成七聚体），招募**procaspase-9**组**700–1400 kDa凋亡小体**；**Caspase-9**二聚活化后激活**Caspase-3/7**，切**iCAD**释**CAD**（产**180–200 bp DNA ladder**）、切**PARP**失活修复、裂解**Lamins**与**Actin/FAK**形成凋亡小体。\n  - **非依赖与串扰**：**AIF**、**EndoG**直接入核切DNA；外源**Caspase-8**切**Bid**为**tBid**转位线粒体放大Cyt c释放。\n- **三、Bcl-2家族机制**：\n  - **三亚族**：**抗凋亡**（BH1–4：**Bcl-2、Bcl-xL、Mcl-1**）、**促凋亡效应**（BH1–3：**Bax、Bak**）、**BH3-only感受器**（**Bad、Bid、Bim、Puma、Noxa**）。\n  - **调控原理**：凋亡信号激活**BH3-only蛋白**，竞争结合**Bcl-2/Bcl-xL**结合槽解放**Bax/Bak**；活化**Bax/Bak**寡聚化并在外膜打孔、促**VDAC/PT孔**开放诱发MOMP。**Bcl-2/Bcl-xL**除抑Bax/Bak外，**Bcl-2**还可结合**Apaf-1**阻断Caspase-9活化。\n  - **上游调控**：生存因子上调**Bcl-2/Bcl-xL**并经**PI3K-Akt**磷酸化失活**Bad**；DNA损伤时**p53**上调**Bax/Puma/Noxa**并拮抗Bcl-2/Bcl-xL。"
+    },
+    {
+      "id": "essay-002",
+      "originalNumber": 2,
+      "chapterId": 7,
+      "chapterTitle": "细胞骨架",
+      "type": "essay",
+      "prompt": "细胞骨架（微管、微丝、中间纤维）的分子组成、结构特征、生物学功能及三者如何构建完整的细胞骨架系统",
+      "examYears": [
+        "17-18",
+        "18夏",
+        "20-21",
+        "22-23平行班"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、三大细胞质骨架比较**：\n\n|维度|微丝（MF）|微管（MT）|中间纤维（IF）|\n|:---|:---|:---|:---|\n|**组成**|**G-actin**（肌α，非肌β/γ）|**α/β-微管蛋白二聚体**；成核含**γ-TuRC**|**6类组织特异蛋白**（角蛋白、波形蛋白、结蛋白、神经丝、**Lamin**、巢蛋白）|\n|**结构**|**7 nm**实心双股螺旋（F-actin）|**24–25 nm**中空管（**13条原纤维**）|**10 nm**绳索（单体→二聚→**反向平行四聚体**→8四聚体成丝）|\n|**极性动态**|**有极性**；耗**ATP**/Mg²⁺（Arp2/3成核，踏车）|**有极性**（`-`连**MTOC**）；耗**GTP**呈**动态不稳定（GTP帽）**|**无极性**；不耗ATP/GTP，最稳定，受**磷酸化/去磷酸化**调控|\n|**马达药物**|**Myosin**；**细胞松弛素**（阻聚）、**鬼笔环肽**（稳）|**Kinesin（+）**、**Dynein（-）**；**秋水仙素**（阻聚）、**紫杉醇**（稳）|**无马达**；借**IFAP（Plectin）**交联|\n|**功能**|皮层、微绒毛、应力纤维；**肌收缩**；**分裂收缩环**；迁移、**黏着带/斑**|定位细胞器；**双向运输轨道**；**纺锤体**；**纤毛鞭毛（9+2）**、**中心粒（9+0）**|抗拉分散张力；**桥粒/半桥粒**；**核纤层**护核；肿瘤鉴定|\n\n- **二、构建完整骨架系统**：\n  - **空间互补**：**微丝**分布质膜下皮层、微绒毛与应力纤维；**微管**自核周**中心体**放射伸向胞周；**中间纤维**围核成笼延伸至质膜。\n  - **物理贯通**：**核纤层**经跨核膜**SUN-KASH（LINC）复合体**连**微丝**、经**Plectin**连**中间纤维**、经**马达蛋白**连**微管**；Plectin交联三类骨架，再借质膜**黏着带/斑**（微丝）与**桥粒/半桥粒**（中间纤维）连至邻胞或ECM。\n  - **功能协同**：膜泡沿**微管**长程运输至皮层后交**微丝**短程释放；分裂期**微管**组纺锤体、**核纤层**磷酸化解聚、末期**微丝**成**收缩环**。"
+    },
+    {
+      "id": "essay-003",
+      "originalNumber": 3,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "DNA 包装/组装成染色体的过程、生物学意义，以及维持遗传信息稳定性与基因有序表达的机制（含核小体组成/结构/功能、中期染色体 3 个功能元件及作用）",
+      "examYears": [
+        "17-18",
+        "20-21",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、核小体结构与功能**：染色质基本单位，由**组蛋白八聚体**（1个**(H3-H4)₂四聚体**+2个**H2A-H2B二聚体**，富Arg/Lys、pI>10带正电，具外伸**N端尾巴**）、外绕**1.75圈（146 bp）**DNA、**50–60 bp连接DNA**（总重复~200 bp）及**1分子H1**（锁合进出口）构成。压缩DNA 7倍、防核酸酶降解，借尾巴修饰调控转录。\n- **二、四级螺旋包装（总压缩7×6×40×5=8400倍）与意义**：\n  - **过程**：① **2 nm DNA**与核心组蛋白经**CAF-1/NAP-1**协助及ATP驱动成**10–11 nm核小体串珠**（7倍）；② 借**H1**盘绕成每圈6核小体的**30 nm螺线管**（6倍）；③ 折叠或依放射环模型附非组蛋白骨架成**400 nm超螺线管/袢环**（40倍）；④ 凝缩为**2–10 μm中期染色体**（5倍）。\n  - **意义**：将~2 m基因组压缩近万倍入核；防分裂牵拉断裂保均等分配；建分层表达调控平台。\n- **三、中期染色体3个功能元件**：**自主复制序列（ARS）**作复制起点保S期双向复制；**着丝粒序列（CEN）**含**CENP-A**核小体装配**动粒**附微管保姐妹染色单体均分；**端粒序列（TEL，TTAGGG）**防末端缩短降解或融合。\n- **四、稳定性与有序表达**：\n  - **稳定性**：三元件护航复制分配；着丝粒/端粒呈**H3K9me/HP1**凝缩**异染色质**抑有害重组；偶联损伤修复与周期检验点。\n  - **有序表达**：**常染色质**（疏松、DNase I敏感）与**异染色质**互转；**组蛋白密码**（**H3K4me、H3K9ac、H3K14ac、H3S10P**激活，**H3K9me、H3K27me、HDAC**抑制）；**SWI/SNF、NuRD、FACT**重塑核小体；**非组蛋白转录因子**组合调控启动子与增强子。"
+    },
+    {
+      "id": "essay-004",
+      "originalNumber": 4,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "essay",
+      "prompt": "iPSC（诱导多能干细胞）的诱导方法/实验设计，以及验证其多能性/全能性的分子与功能实验",
+      "examYears": [
+        "17-18",
+        "18-19",
+        "21-22"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、诱导方法与设计**：\n  - **经典病毒筛选法**：取在***Fbx15***（或***Nanog/Oct4***）启动子下游敲入**G418抗性基因**的**MEF**，逆转录病毒导入**Oct4、Sox2、Klf4、c-Myc（OSKM）**（人源慢病毒导入Oct4、Sox2、Nanog、LIN28）；设**空载体MEF阴性对照**与**ESCs阳性对照**。**c-Myc**疏松染色质，**OSK**触发**MET转化**并激活内源**Oct4/Nanog**与端粒酶建自维持环路；**G418**筛选获ES样克隆。\n  - **改良策略**：去*c-Myc*用**OSK三因子**降致瘤性；可切除**piggyBac转座子**或**穿膜肽蛋白+VPA**免插入突变；纯化学小分子（小鼠**VC6TF/VC6TFZ**、人**hCiPSCs**）重编程。\n- **二、多能性与全能性验证**：\n  - **形态传代**：紧凑、高核质比、边界清的**ES样克隆**，可长期传代且保持二倍体核型。\n  - **分子表观**：**AP染色**强阳性；**免疫荧光**测小鼠**SSEA-1**（人**SSEA-3/4、TRA-1-60**）及**Oct4、Sox2、Nanog**阳性；**RT-PCR/qPCR**证内源多能基因激活且体细胞基因沉默；*Oct4/Nanog*启动子**DNA去甲基化**与端粒酶激活。\n  - **体外拟胚体（EB）**：撤LIF悬浮成**拟胚体**，分化出**外（神经）、中（心肌）、内（肝样）三胚层**细胞。\n  - **体内畸胎瘤**：注射至**免疫缺陷裸鼠**成**畸胎瘤**，HE染色含三胚层组织。\n  - **嵌合与生殖系传递**：注二倍体囊胚获**嵌合体小鼠**，交配证实**生殖系传递**。\n  - **金标准（四倍体补偿）**：电融合**2-细胞期**胚胎制**四倍体囊胚**（仅发育胚外胎盘），注iPSCs移植代孕鼠，诞下**全由iPSCs发育且具生育力的完整小鼠**即证最高潜能。"
+    },
+    {
+      "id": "essay-005",
+      "originalNumber": 5,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "essay",
+      "prompt": "细胞连接的三种类型、结构特征与功能比较（含桥粒/半桥粒与黏着斑/黏着带的比较）",
+      "examYears": [
+        "19-20",
+        "24-25",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、三大细胞连接比较**：\n\n|类型|代表|核心分子与结构|核心功能|\n|:---|:---|:---|:---|\n|**封闭连接**|**紧密连接**|无间隙；**Occludin、Claudin**织成**密封嵴**，经**ZO**连微丝|**渗透屏障**防旁路渗漏（血脑屏障）；**维持上皮极性**阻膜组分扩散|\n|**通讯连接**|**间隙连接**、**胞间连丝**|2–4 nm间隙；**6个Connexin**成**连接子**（Φ≈1.5 nm），**高Ca²⁺/低pH关闭**；胞间连丝含**连丝小管**|通透离子与<1000–1500 Da小分子行**代谢/电偶联**；高Ca²⁺关闭隔离损伤|\n|**锚定连接**|黏着带/斑、桥粒/半桥粒|**胞内骨架+胞内附着蛋白（IAP）+跨膜蛋白（CAMs）**|串联骨架成跨组织力学网络，分散张力并转导信号|\n\n- **二、四种锚定连接对照**：\n\n|类型|对象|骨架|胞内附着蛋白（IAP）|跨膜蛋白|胞外对象|\n|:---|:---|:---|:---|:---|:---|\n|**桥粒**|细胞间|**中间纤维**（角蛋白）|**桥粒斑蛋白**、**桥粒斑珠蛋白**|**非经典钙黏蛋白**|邻胞钙黏蛋白|\n|**半桥粒**|细胞-基质|**中间纤维**（角蛋白）|**网蛋白（Plectin）**|**整联蛋白**|基底膜（**层粘连蛋白**）|\n|**黏着带**|细胞间|**微丝**（收缩束）|**α/β/γ-连环蛋白**、**黏着斑蛋白**|**经典钙黏蛋白**|邻胞钙黏蛋白|\n|**黏着斑**|细胞-基质|**微丝**（应力纤维）|**踝蛋白Talin**、**黏着斑蛋白**|**整联蛋白**|ECM（**纤连蛋白、胶原**）|\n\n- **三、功能异同**：均由“骨架、附着蛋白、跨膜分子”串联，**细胞间**用Ca²⁺依赖**钙黏蛋白**、**细胞基质间**用**整联蛋白**。差异：**桥粒/半桥粒**锚定高抗拉**中间纤维**，专司抗拉铆接分散剪切力；**黏着带/斑**锚定可收缩**微丝**，黏着带驱动上皮折曲，黏着斑驱动迁移并偶联**FAK**激活**Ras-MAPK**促增殖。"
+    },
+    {
+      "id": "essay-006",
+      "originalNumber": 6,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "essay",
+      "prompt": "癌细胞的主要/基本特征（含任选特征阐述分子机制；肿瘤概念与良性/恶性肿瘤认识）",
+      "examYears": [
+        "18夏",
+        "18-19",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、肿瘤与良/恶性区别**：肿瘤是细胞周期失控导致的无限增殖细胞群（伴去分化与**AFP**等胚胎蛋白再表达）；**良性肿瘤**分化好、有包膜且不转移，**恶性肿瘤**分化差、无包膜且具**浸润与转移**能力（上皮源称**癌**，间叶源称**肉瘤**），内部含自我更新、耐药的**肿瘤干细胞**。\n- **二、癌细胞特征**：\n  - **经典特征**：突破**Hayflick界限（~50代）**获永生性（HeLa）；**失去接触抑制**多层堆积；贴壁依赖性降低（软琼脂成克隆）；骨架减少。\n  - **十大Hallmark**：① **生长信号自给自足**（自分泌PDGF/高EGFR）；② **对抑生长信号不敏感**（Rb/TGF-β失活）；③ **规避凋亡**；④ **无限复制潜力**；⑤ **持续血管生成**（高VEGF/低TSP-1）；⑥ **侵袭转移**（降**E-cadherin**促**EMT**，“种子与土壤”学说）；⑦ **免疫逃逸**（表达**PD-L1**、CTLA-4）；⑧ **能量代谢异常**；⑨ **基因组不稳定性**（累积**5–6个**以上突变）；⑩ **促肿瘤炎症**（炎性细胞释ROS）。\n- **三、任选3项机制**：\n  - **无限复制与基因突变**：激活**端粒酶**逆转录延长端粒避开衰老；**原癌基因**（*ras、myc、bcl-2*）显性**功能获得突变**与**抑癌基因**（*p53、Rb*）隐性**功能丧失突变**协同失控周期。\n  - **规避凋亡（p53失活）**：超50%癌症**p53**突变失活，DNA损伤后无法诱导*p21*阻滞或*Bax/Puma*凋亡，或过表达**Bcl-2**抑线粒体途径。\n  - **Warburg效应**：有氧下仍行**有氧糖酵解**（产~4 mol ATP/mol葡萄糖），摄糖增~**20倍**以提供合成前体及**NADPH**抗氧化（伴乳酸入TCA及蛋白乳酸化）。"
+    },
+    {
+      "id": "essay-007",
+      "originalNumber": 7,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "essay",
+      "prompt": "细胞凋亡的诱导与验证实验设计（用尽可能多的方法证明；含按细胞形态分类的细胞死亡方式与凋亡特征）",
+      "examYears": [
+        "18夏",
+        "20-21",
+        "25-26(结合FasL)"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、细胞死亡分类**：分被动失控**意外死亡（ACD，坏死）**与调控性**调节性死亡（RCD）**；含**凋亡**（皱缩、染色质半月边集、凋亡小体、无炎症，含**类凋亡**）、**自噬性死亡**（双层膜自噬体降解胞质）、**坏死/胀亡与程序性坏死**（膜破致炎**坏死**、GSDMD打孔**焦亡**、RIPK1/RIPK3/MLKL介导**坏死性凋亡**），及**铁死亡**、**Entosis**、**铜死亡**、**PANoptosis**。\n- **二、凋亡特征**：**形态**为微绒毛消失、染色质固缩呈**新月形/半月形**边集、**质膜完整**出芽成**凋亡小体**被吞噬、**无炎症**；**生化**为**Caspase级联活化**切**PARP/Lamins/iCAD**、**CAD**切DNA成**180–200 bp片段**、ΔΨm下降释**Cyt c**及内叶**PS外翻**。\n- **三、诱导与5项验证**：\n  - **分组**：HeLa或淋巴瘤细胞设**阴性对照**（溶剂）、**诱导组**（外源**FasL**/CTL或内源**顺铂/地塞米松/UV**）、**阻断组**（预加**Z-VAD-FMK**或抗FasL抗体）及**坏死组**（高温/冻融）。\n  - **5项验证**：① **透射电镜（TEM）**：观染色质新月边集、完整线粒体及膜包**凋亡小体**（坏死组膜破肿胀）。② **DNA Ladder电泳**：呈**180–200 bp整倍数梯带**（坏死组弥散smear，抑制剂组消失）。③ **Annexin V/PI流式**：区分活细胞（双阴）、**早期凋亡（Annexin V⁺/PI⁻）**、晚期凋亡（双阳）与坏死（Annexin V⁻/PI⁺）。④ **TUNEL原位标记**：**TdT酶**接标记dNTP至断裂DNA **3'-OH端**定量凋亡率。⑤ **WB测死亡蛋白与Cyt c**：测**Cleaved Caspase-3/8/9**、**PARP剪切（89 kDa）**、**iCAD**降解及线粒体**Cyt c**释放。"
+    },
+    {
+      "id": "essay-008",
+      "originalNumber": 8,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "essay",
+      "prompt": "细胞膜/质膜的结构与理化性质（从分子组成、结构特征、生物学功能三层次阐述质膜特点）",
+      "examYears": [
+        "18夏",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、分子组成**：由**膜脂**、**膜蛋白**和**膜糖（2–10%）**构成（质膜蛋白约**50%**，脂蛋白分子比**1:50**）。**膜脂**含**磷脂**（>50%，两性自组装**5 nm脂双层**，含ER甘油磷脂**PC/PE/PS/PI**与高尔基体**鞘磷脂SM**）、**糖脂**（~5%）及**胆固醇**（30–50%，**双向调节流动性**与稳定性）；**膜蛋白**分**整合蛋白**（去污剂可溶）、**脂锚定蛋白**与**外周蛋白**；**膜糖**（93%糖蛋白、7%糖脂）朝向**外表面（糖萼）**。\n- **二、结构与理化性质**：\n  - **模型**：**流动镶嵌模型**（脂双层为流体骨架，蛋白镶嵌附着且可动）与**脂筏模型**（胆固醇与SM富集有序微区搭载信号蛋白）。\n  - **流动性**：膜脂行**侧向扩散**（10⁷/s）、**旋转**、**摆动**和极少**翻转**，受温度、链长、顺式双键及胆固醇双向调节；膜蛋白流动性由**人鼠细胞融合**（37℃ 40 min混匀）、**FRAP**及**成斑成帽**证实。\n  - **不对称性**：**外单层**富**PC、SM**与全部**糖脂**，**内单层**富**PE**与带负电**PS**；所有**膜蛋白**具固定跨膜朝向。\n- **三、生物学功能**：① **选择通透性屏障**（维持稳态与**pH ~7.2**，跨膜运输）；② 锚定**细胞壁/ECM**；③ 形成**细胞连接**；④ **信号接收转导**；⑤ 介导**内吞、胞吐与膜流**；⑥ 原核质膜行**能量转换**。"
+    },
+    {
+      "id": "essay-009",
+      "originalNumber": 9,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "膜泡运输机制：囊泡的种类、来源、作用，以及膜泡形成、转运与靶膜结合的分子机制与特点",
+      "examYears": [
+        "18夏",
+        "23-24"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、囊泡种类、来源与作用**：\n  - **COP II小泡**（Sec23/24+Sec13/31）：源自**ER**运往**高尔基体CGN**，介导**顺行运输**。\n  - **COP I小泡**（coatomer）：源自**高尔基体**运回**ER**或前膜囊，介导**逆行运输**及回收**KDEL**蛋白。\n  - **Clathrin小泡**（**36个三脚蛋白**+**Adaptin**）：**AP1**从**TGN**运**溶酶体**（分选**M6P**水解酶）；**AP2**从**质膜**内吞至**早期胞内体**（识别**LDL受体** Phe-Arg-X-Tyr）。\n- **二、形成、转运与融合**：\n  - **出芽脱包被**：ER膜**Sec12（GEF）**激活**Sar1-GTP**促**COP II**出芽；**ARF-GTP**促**COP I**出芽；网格蛋白借Adaptin富集货物，**Dynamin**水解GTP切离囊泡，随后GTP水解**脱包被**复用。\n  - **定向转运**：耗**ATP**由**Kinesin（+）**与**Dynein（-）**沿**微管**运输。\n  - **锚定融合**：囊泡**Rab-GTP**识别靶膜**Rab效应器**锚定（Rab1/5/7）；**v-SNARE**（VAMP）与靶膜**t-SNARE**（Syntaxin/SNAP-25）成四螺旋**trans-SNARE**融合膜脂；融合后**α-SNAP**招募**NSF**耗ATP解聚**cis-SNARE**回收。\n- **三、核心特点**：**高度特异与方向性**（信号肽、Rab、SNARE校验）；**GTP开关与ATP供能**；**组件循环复用且膜拓扑守恒**。"
+    },
+    {
+      "id": "essay-010",
+      "originalNumber": 10,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "溶酶体的分子组成、结构特征、生物学功能（及矽肺的形成机制）",
+      "examYears": [
+        "19-20",
+        "23-24"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、分子组成**：腔内含~**60种**最适**pH ~5.0**的**酸性水解酶**（蛋白酶、核酸酶、糖苷酶、脂酶、磷脂酶、磷酸酶、硫酸酯酶；标志酶**酸性磷酸酶**）。膜上具**V型H⁺-ATPase**耗ATP泵H⁺维持酸性、**载体蛋白**输出消化产物及**高糖基化膜蛋白（LAMP）**防自消化。\n- **二、结构与分选**：单层膜囊泡（0.05–0.5 μm，植物/酵母为液泡），具**高度异质性**，分**初级溶酶体**（TGN源、无底物）、**次级溶酶体**（融合自噬/吞噬泡）与**残质体**。水解酶在高尔基体经**GlcNAc磷酸转移酶**与磷酸糖苷酶修饰带**M6P标志**，在TGN结合**M6P受体**经**Clathrin/AP1**运往晚期胞内体，酸性下解离回收受体。\n- **三、生物学功能**：核心为**细胞内消化**，行**内吞**（降解LDL）、**吞噬**（清病原体行**免疫防御**）与**自噬**（更新细胞器与应激供能）；另参与发育退化重塑与**顶体反应**。\n- **四、矽肺机制**：肺泡**巨噬细胞**吞噬游离二氧化硅（石英）粉尘入溶酶体，不能降解反而破坏溶酶体膜，致**酸性水解酶外溢、巨噬细胞自溶死亡**。死亡细胞反复释放粉尘与炎症因子，刺激成纤维细胞胶原沉积引发**肺纤维化**。"
+    },
+    {
+      "id": "essay-011",
+      "originalNumber": 11,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "Notch 信号通路的组成/作用机制，以及如何理解其活化是有序/可调节的蛋白酶解过程",
+      "examYears": [
+        "18-19",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、分子组成**：属**细胞间直接接触依赖**短程通路（调控**旁侧抑制**），含：① 信号细胞**膜配体Delta/Jagged**；② 靶细胞单次跨膜异二聚体**Notch受体（Notch1–4）**（胞内段**NICD**直接入核激活转录，无第二信使）；③ **蛋白酶系统**（高尔基体转化酶、靶膜**ADAM10**与含**Presenilin 1/Nicastrin**的**γ-分泌酶**）；④ 核内转录因子**CSL（Rbpsuh）**。\n- **二、作用机制（三次酶切）**：\n  - **S1剪切**：Notch前体在**高尔基体**切割成异二聚体成熟受体锚定靶膜。\n  - **S2剪切**：**Delta/Jagged**结合Notch后，信号细胞**内吞**产生机械拉力暴露**S2位点**；**ADAM10**切下胞外段随配体入信号细胞溶酶体降解。\n  - **S3剪切与转录**：跨膜段被**γ-分泌酶**在**S3位点**切割释**NICD**；NICD入核结合**CSL**激活靶基因转录，抑制神经元分化。\n- **三、理解“有序、可调节蛋白酶解”**：\n  - **时空有序**：S1（高尔基体成熟）→ S2（质膜脱屏蔽）→ S3（跨膜释NICD）因果递进，**S2是S3的必需前提**。\n  - **物理门控与定量**：S2静态受蔽，须配体结合与**信号细胞内吞拉力**开启；水解**化学不可逆**且**1受体仅释1分子NICD**（无级联放大），胞外段降解即时终止信号，实现精准调控。"
+    },
+    {
+      "id": "essay-012",
+      "originalNumber": 12,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "非受体酪氨酸蛋白激酶的 JAK-STAT 信号转导通路机制",
+      "examYears": [
+        "20-21",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、定位与组成**：属**非受体酪氨酸蛋白激酶关联受体**通路（介导**IL、IFN、EPO、TPO、GH、PRL**等信号）。核心含：① **细胞因子受体**（胞内无激酶域）；② **JAK家族（JAK1–3、TYK2）**（具催化域与假激酶域）；③ **STAT家族（STAT1–6）**（含**NLS**、DNA结合域、SH3、**SH2结构域**及C端保守**酪氨酸位点**）。\n- **二、转导步骤**：\n  1. **二聚化与交叉激活**：细胞因子交联受体二聚化，偶联的两个**JAK**靠近**交叉磷酸化**激活。\n  2. **受体与STAT磷酸化**：JAK磷酸化受体胞内段酪氨酸成锚定位点；**STAT**经**SH2**停靠受体并被JAK磷酸化C端**保守酪氨酸**。\n  3. **解离、二聚与入核**：磷酸化STAT解离，借**SH2**互认磷酸酪氨酸成**同/异源二聚体**，暴露**NLS**入核。\n  4. **激活转录**：直接结合靶基因元件，如**IFN-γ**经JAK1/2激活**STAT1同源二聚体**结合**GAS/IRE**；**IFN-α**经JAK1/TYK2激活**STAT1-STAT2异二聚体**联**p48（IRF9）**结合**ISRE**。\n- **三、特点与负调控**：步骤极简无第二信使，**STAT直接从膜受体入核**；如EPO信号借磷酸酪氨酸招募磷酸酶**SHP1**使**JAK2去磷酸化**终止信号。"
+    },
+    {
+      "id": "essay-013",
+      "originalNumber": 13,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "essay",
+      "prompt": "有丝分裂原（Mitogen）如何调控细胞增殖/分裂（含刺激激活 G1-CDK 和 G1/S-CDK 活性的分子机制）",
+      "examYears": [
+        "19-20",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、调控前提**：**Mitogen（EGF、PDGF等）**刺激**G0期**或受阻**G1检查点（限制点）**的细胞进入分裂周期；静息态下**G1-CDK**与**G1/S-CDK**无活性，关键转录因子**E2F**被低磷酸化**Rb**结合封闭。\n- **二、上游级联与Myc三分支激活CDK**：\n  - **激活即刻早期基因`myc`**：Mitogen结合质膜受体（RTK）激活**Ras**与**MAPK级联（Raf→MEK→MAPK）**，入核诱导**`myc`**转录生成**Myc**。\n  - **Myc驱动三分支**：① 上调**`cyclin D`**转录，**Cyclin D**激活**Cdk4/6（G1-CDK）**；② 上调泛素连接酶**SCF**催化**p27**泛素化降解，解除对**Cyclin E-Cdk2（G1/S-CDK）**的钳制（协同Cdc25A激活）；③ 上调**`E2F`**转录增加E2F储备。\n- **三、Rb磷酸化与“双正反馈环”锁定S期**：\n  - **G1-CDK**初磷酸化**Rb**，**G1/S-CDK**使其**高磷酸化失活**并释放**E2F**，启动**`cyclin E`、`cyclin A`**与**DNA合成基因**转录；E2F促**Cyclin E**生成激活更多**G1/S-CDK**且**正反馈自激活**，越过G1限制点后脱离Mitogen依赖不可逆进入**S期**。"
+    },
+    {
+      "id": "essay-014",
+      "originalNumber": 14,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "essay",
+      "prompt": "Fas / FasL 介导外源性细胞凋亡的活化机制与基本过程（含杀伤性 T 细胞介导及实验验证靶细胞凋亡）",
+      "examYears": [
+        "24-25",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、分子组成**：杀伤性T细胞（CTL）表面**同源三聚体II型跨膜配体FasL**、靶细胞含胞内**死亡结构域（DD）**的**三聚体I型跨膜受体Fas**、桥梁**接头蛋白FADD**（C端**DD**、N端**DED**）及含**2个串联DED**的**Procaspase-8**。\n- **二、活化与过程**：\n  1. **聚集与DISC组装**：CTL识别靶细胞后，至少**2个三聚体FasL**聚集**2个三聚体Fas**暴露**DD**；DD招募**FADD**暴露**DED**，链式招募**2–8个Procaspase-8**成螺旋丝，组装**死亡诱导信号复合物（DISC）**。\n  2. **Caspase-8活化与双分支执行**：DISC内**Procaspase-8**二聚交叉自切割产生活性**Caspase-8**。① **直接通路**：激活**Caspase-3/7**，裂解**iCAD**释**CAD**（切DNA成**180–200 bp片段**）并切**PARP/Lamins/Actin**；② **线粒体放大**：切**Bid**为**tBid**转位线粒体，解除Bcl-2/Bcl-xL抑制，诱发**MOMP/Cyt c释放**并组**Apaf-1/Caspase-9**凋亡小体。\n- **三、诱导与验证**：CTL与靶细胞共培养（或加FasL），设空白、**抗FasL中和抗体**（或*Fas*敲除）及**Z-IETD-FMK/Z-VAD-FMK**阻断组；分选靶细胞后联用**Annexin V/PI流式**、**WB测Caspase-8/3剪切体、tBid与PARP剪切**（及Co-IP测DISC）、**DNA ladder/TUNEL**与**TEM（凋亡小体）**验证。"
+    },
+    {
+      "id": "essay-015",
+      "originalNumber": 15,
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "type": "essay",
+      "prompt": "设计关于细胞自噬的实验，并用尽可能多的方法进行证明",
+      "examYears": [
+        "18-19",
+        "19-20"
+      ],
+      "isHighFreq": true,
+      "isAdapted": false,
+      "referenceAnswer": "- **一、机制与转化**：营养匮乏激活**AMPK**、抑制**mTORC1**，经**ULK1复合体**起始、**PIK3C3（VPS34）-Beclin-1**产**PI3P**成核、**ATG12-ATG5-ATG16L**与**LC3-PE**延伸闭合为**双层膜自噬体**，与溶酶体融合为**单层膜自噬溶酶体**降解底物。胞质**LC3-I**经ATG7/ATG3结合PE转为定位自噬体膜的**LC3-II**（迁移更快）。\n- **二、诱导与阻断分组**（HeLa或GFP-LC3/mRFP-GFP-LC3细胞）：\n  1. **正常对照**：完全培养基+等体积溶剂。\n  2. **自噬诱导**：**EBSS无血清饥饿**或**mTORC1抑制剂雷帕霉素（Rapamycin）**。\n  3. **早期抑制**：加VPS34抑制剂**3-MA/Wortmannin**（或敲除***ATG5/ATG7/Beclin-1***）阻断自噬体生成。\n  4. **晚期阻断/测自噬流**：单用或联用溶酶体抑制剂**巴弗洛霉素A1（BafA1）**或**氯喹（CQ）**阻断融合降解，区分“生成增多”与“降解受阻”。\n- **三、4项金标准检测**：\n  1. **透射电镜（TEM）**：观察计数**双层膜包受损细胞器**的**自噬体**与**单层膜降解残物**的**自噬溶酶体**（3-MA或*ATG5*敲除显著减少）。\n  2. **WB测LC3-II/I与p62**：测**LC3-II（14 kDa）/LC3-I（16 kDa）**比值上升及**p62（SQSTM1）**降解下降；对比`诱导+BafA1/CQ`与`单加BafA1/CQ`组，前者LC3-II进一步累积且p62回升确证**自噬流增强**。\n  3. **GFP-LC3单荧光斑点**：对照组胞质弥散；诱导后转位自噬体膜呈明亮**绿色斑点（GFP puncta）**，结合BafA1统计。\n  4. **mRFP-GFP-LC3双荧光自噬流**：**GFP**遇酸淬灭而**mRFP**稳定；**黄色斑点（Red⁺Green⁺）**示未融合**自噬体**或阻断（BafA1组增多），**纯红斑点（Red⁺Green⁻）**示酸性**自噬溶酶体**，纯红斑点剧增证实完整自噬流活化。"
+    },
+    {
+      "id": "essay-016",
+      "originalNumber": 16,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "essay",
+      "prompt": "胆固醇的结构特性及其在生物膜中的作用",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **结构特性**：占动物膜脂 30%–50%，属**固醇类两亲性刚性分子**，含极小**羟基（-OH）**、**刚性类固醇四环**与短**非极性烃尾**。\n- **膜内排布**：不能独立成双层，插入磷脂间；羟基近磷脂头，固醇环成**胆固醇硬化区**，烃链末端呈流动区。\n- **双向调流动性**：高于相变温度限制烃链运动、**降低流动性**；低于相变温度隔开脂肪酸链防结晶、**维持流动性**。\n- **稳膜降通透**：填充间隙增强**机械稳定性**，**降低水溶性小分子和离子通透性**。\n- **脂筏与前体**：与**鞘磷脂**富集成**脂筏**承载信号/膜蛋白，亦为**类固醇激素**、维生素 D 与胆汁盐前体。"
+    },
+    {
+      "id": "essay-017",
+      "originalNumber": 17,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "essay",
+      "prompt": "小肠上皮细胞吸收葡萄糖时涉及的转运方式及其特点",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **顶面吸收（继发性主动运输）**：微绒毛膜 **SGLT1** 利用向内 **Na⁺ 电化学梯度**，**逆浓度梯度**将 1 葡萄糖与 2 Na⁺ 同向转运入胞，间接耗能。\n- **基侧面供能（原发性主动运输）**：基底侧面 **Na⁺-K⁺ ATP 酶**每水解 1 ATP 泵出 **3 Na⁺**、泵入 **2 K⁺**，维持胞内低 Na⁺ 与跨膜梯度。\n- **基侧面输出（载体协助扩散）**：基底侧面 **GLUT2** 靠构象变化**顺浓度梯度**释放葡萄糖入血，**不耗能**，具**底物特异性**与**饱和动力学**。\n- **极性保障**：顶端**紧密连接（occludin/claudin）**阻断蛋白侧向扩散混杂并防葡萄糖漏回肠腔。"
+    },
+    {
+      "id": "essay-018",
+      "originalNumber": 18,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "essay",
+      "prompt": "血液中低密度脂蛋白（LDL）胞吞作用的关键分子和主要过程",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **关键分子**：**LDL**（胆固醇酯核、单层磷脂及 **apoB**）、**LDLR**（认 apoB，胞质尾含内吞信号）、**AP2**、**网格蛋白（Clathrin）**（三脚蛋白体成笼）、**发动蛋白（Dynamin）**（GTP 酶）、**V 型 H⁺-ATP 酶**及**溶酶体水解酶**。\n- **过程**：① LDL 结合 LDLR，经 **AP2** 招网格蛋白成**包被小窝**；② 网格蛋白驱动内陷，**Dynamin 水解 GTP** 切离成**包被小泡**；③ 脱衣后与**早期胞内体**融合；④ **V 型质子泵**酸化（pH 5.5–6.0）使配体受体解离，**LDLR 回质膜循环**；⑤ 融合**溶酶体**，酸性水解酶释放**游离胆固醇**。"
+    },
+    {
+      "id": "essay-019",
+      "originalNumber": 19,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "高尔基体为什么是蛋白质加工中心 / 枢纽作用",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **极性流水线**：分**顺面网（CGN，接收）**、**顺/中/反面膜囊（修饰）**与**反面网（TGN，分选出口）**，各区酶系特异按序加工。\n- **深度加工中心**：① **N-糖链修饰**（甘露糖苷酶修剪并加 **GlcNAc、半乳糖、唾液酸**）；② **O-糖基化**（**GalNAc** 连至 Ser/Thr 羟基）；③ **M6P 标记**（CGN 中 **GlcNAc 磷酸转移酶**与**磷酸糖苷酶**在溶酶体酶加 **M6P 标签**）；④ **前体酶解**、GAG 硫酸化及**鞘脂**合成。\n- **膜流与分选枢纽**：CGN 接收 **COPⅡ 膜泡**并借 **KDEL 受体/COPⅠ** 逆向回收 ER 蛋白；TGN 分三条去路：**M6P 受体/网格蛋白小泡至溶酶体**、**组成型分泌**、**调节型分泌**。"
+    },
+    {
+      "id": "essay-020",
+      "originalNumber": 20,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "以内质网为例阐述细胞结构与功能的统一性",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **膜网架构**：占总膜面积 **>50%**、体积 **>10%**，构成单一连通氧化性腔室，大膜面积容纳酶系，封闭腔室利于蛋白折叠与二硫键形成。\n- **rER 片层与蛋白合成**：表面附**核糖体**、嵌 **SRP 受体**和 **Sec61 移位子**且与**核外膜连续**；片层利于 mRNA 出核就近**共翻译转运**，腔内 **BiP、PDI** 及寡糖基转移酶完成**折叠、二硫键、N-糖基化与 GPI 锚定**。\n- **sER 管网与脂/解毒/钙库**：高表面积/体积比**分支管网**合成**磷脂**并经**易位子/PEP** 分发；在类固醇细胞、肝细胞（**P450 解毒**）及肌细胞**肌质网**（Ca²⁺-ATP 酶泵/通道储放 Ca²⁺）中特化，并具 **UPR（IRE1/PERK/ATF6）**质控。"
+    },
+    {
+      "id": "essay-021",
+      "originalNumber": 21,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "如何理解膜细胞器是一个完整的内膜系统",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **成员与同源**：含**核被膜、内质网、高尔基体、溶酶体、胞内体及转运囊泡**（线粒体、叶绿体、过氧化物酶体除外）；依**细胞膜内陷假说**同源于原始质膜内陷分化。\n- **结构连续与拓扑等价**：**核外膜与 rER 连续**、核周腔通 ER 腔，rER 与 sER 互通；各细胞器借**囊泡出芽融合**连通，且**细胞器内腔与细胞外空间拓扑等价**。\n- **双向动态膜流**：顺向流（ER → **COPⅡ** → 高尔基体 → **分泌泡/网格蛋白小泡** → 质膜/溶酶体）与胞吞流及逆向回收（高尔基体 → **COPⅠ** → ER）平衡膜面积与组分。\n- **功能协同**：各区室特异酶系协作完成蛋白修饰分选、脂质更新与胞吞降解。"
+    },
+    {
+      "id": "essay-022",
+      "originalNumber": 22,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "以胶原为例，阐述分泌蛋白的合成、修饰与装配场所",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **胶原特征**：分泌型 ECM 蛋白，3 条 α 链盘绕成右手**三股螺旋**，含 `(-Gly-X-Y-)n` 重复序列。\n- **1. 细胞质基质（游离核糖体）**：起始合成 N 端**信号肽**，**SRP** 识别并暂停翻译，引导停泊至 rER。\n- **2. 糙面内质网（rER）**：边翻译边入腔，**信号肽酶**切除信号肽；**Pro/Lys 羟基化**（需维生素 C）及羟赖氨酸 **O-糖基化**；3 条前 α 链借 C 端前肽二硫键对齐组装成三股螺旋**前胶原**（前肽防胞内聚集）。\n- **3. 高尔基体与分泌小泡**：经大尺寸 **COPⅡ 囊泡**入**高尔基体**修饰分选，装入**分泌小泡**经**胞吐**释放。\n- **4. 细胞外基质**：胞外**前胶原 N-/C-蛋白酶**切前肽成**胶原分子**，1/4 错位自装配为**胶原原纤维**与**胶原纤维**，并经**赖氨酰氧化酶**共价交联。"
+    },
+    {
+      "id": "essay-023",
+      "originalNumber": 23,
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "type": "essay",
+      "prompt": "指导分泌蛋白在糙面内质网上合成的关键分子及作用机制",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **关键分子**：**信号肽**（N 端 15–60 aa 疏水区）、**SRP**（6 蛋白 + 7S RNA，含信号肽结合/暂停/受体结合域）、**SRP 受体（DP）**、**Sec61 移位子**与核糖体受体、**信号肽酶**及 **BiP**。\n- **共翻译转运（信号假说）**：① **游离核糖体**合成 N 端**信号肽**；② **SRP** 结合信号肽并**暂停翻译**；③ 复合物结合 rER 膜 **DP**，将核糖体锚定于**移位子**；④ **GTP 水解**释放 **SRP** 循环，翻译恢复，信号肽开启通道引导新生肽**边合成边穿膜入腔**；⑤ 无停止转移信号，全链入腔并被**信号肽酶**切除信号肽，在 **BiP** 协助下折叠，终止后通道关闭。"
+    },
+    {
+      "id": "essay-024",
+      "originalNumber": 24,
+      "chapterId": 5,
+      "chapterTitle": "能量转换系统",
+      "type": "essay",
+      "prompt": "什么是氧化磷酸化？能量转换形式？分子机制和基础？",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **概念**：在**线粒体内膜**，**NADH、FADH₂** 经**电子传递链**传电子给 **O₂** 成水，偶联 **ADP + Pi 合成 ATP**。\n- **能量转换**：化学能 → **NADH/FADH₂ 高能电子势能** → **跨内膜质子动力势（PMF = ΔV + ΔpH）** → **ATP 合酶旋转能** → **ATP 高能磷酸键**。\n- **基础与机制**：① **结构基础**：富含心磷脂、对 H⁺ 不透且折成**嵴**的**线粒体内膜**（FCCP/DNP 解偶联产热）；② **电子传递链**：CoQ、Cyt c 与 4 复合物：**Ⅰ**（氧化 NADH，泵 4 H⁺）、**Ⅱ**（琥珀酸，不泵 H⁺）、**Ⅲ**（传 Cyt c，泵 4 H⁺）、**Ⅳ**（传 O₂，泵 2 H⁺）；③ **化学渗透与结合变构**：H⁺ 经 **F₀F₁-ATP 合酶**的 **F₀（ab₂c₈₋₁₅）**回流推 **c 环与 γ 转子**旋转，驱动 **F₁（α₃β₃）**的 β 亚基按 **L→T→O** 循环，每 3–4 H⁺ 产 1 ATP。"
+    },
+    {
+      "id": "essay-025",
+      "originalNumber": 25,
+      "chapterId": 5,
+      "chapterTitle": "能量转换系统",
+      "type": "essay",
+      "prompt": "分析题：某线粒体蛋白突变不影响锚定，但可能影响进入线粒体以后的功能",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **不影响锚定**：核编码蛋白经胞质**翻译后转运**，靠 N 端正电**两亲性 α-螺旋导肽（MTS）**被外膜 **TOM 受体**识别；突变未破坏识别区，故正常锚定。\n- **进入后受损机制**：\n  1. **跨膜与二次分选受阻**：需穿 **TOM** 并依赖**内膜电位（ΔΨ）**经 **TIM23/TIM22** 入内膜或基质（靠 **mtHsp70** 耗 ATP 拉动）；破坏**次级分选信号**或去折叠能力则定位失败。\n  2. **导肽切除障碍**：影响 **MPP** 或 IMP 切割位点致导肽滞留形成位阻。\n  3. **折叠与装配失败**：需 **mtHsp70、Hsp60/Hsp10** 折叠并与 **mtDNA 编码亚基共装配**，核心或界面突变致降解或装配失败。\n  4. **催化或辅基受损**：破坏活性中心或 Fe-S 簇、血红素位点，致 **ATP 下降、ROS 堆积与凋亡**。"
+    },
+    {
+      "id": "essay-026",
+      "originalNumber": 26,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "核糖体上与蛋白质合成相关的特殊位点及其作用",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **界面位点**（原核 70S / 真核 80S）：\n  1. **mRNA 结合位点**：在**小亚基**，对齐阅读框（原核认 SD 序列，真核扫描 5' 帽后 AUG）。\n  2. **A 位点（受位）**：跨大小亚基，结合配对**氨酰-tRNA** 或终止**释放因子**。\n  3. **P 位点（给位）**：跨大小亚基，结合**起始 tRNA** 或**肽酰-tRNA** 并传递肽酰基。\n  4. **E 位点（出口）**：位于大亚基，供**空载 tRNA 离开**。\n  5. **肽酰转移酶中心（PTC）**：在**大亚基**，属 **23S/28S rRNA 核酶**，催化**肽键形成**与终止水解。\n  6. **延伸因子位点**：在**大亚基**，结合 **EF-G（eEF2）** 水解 **GTP** 驱动转位（另有大亚基**肽链出口通道**）。"
+    },
+    {
+      "id": "essay-027",
+      "originalNumber": 27,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "为什么说核糖体的本质是一种核酶",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **核酶定义**：具有生物催化活性的 RNA 分子。\n- **催化中心由 rRNA 构成**：核糖体中 **rRNA 占约 60%**；晶体与电镜结构证实大亚基**肽酰转移酶中心（PTC）完全由 23S/28S rRNA 构成**，周围 1.8 nm 内无任何蛋白氨基酸侧链，催化肽键形成的是 rRNA。\n- **功能位点以 rRNA 为主**：小亚基 **解码中心**及 **A、P、E 位点**均主要由 rRNA 搭建并校验密码子配对。\n- **蛋白仅作支架**：核糖体蛋白分布于表面并插入缝隙，协助 **rRNA 折叠与稳态微调**，不直接催化。\n- **生化与进化证据**：去蛋白 >95% 后 **23S rRNA** 仍具肽酰转移酶活性；抗生素耐药突变多在 **rRNA 基因**；rRNA 高度保守，是 **RNA 世界**留存的催化活化石。"
+    },
+    {
+      "id": "essay-028",
+      "originalNumber": 28,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "讲述体细胞和生殖细胞端粒 DNA 复制的不同",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **末端复制问题**：端粒为富 G 串联重复（人类 `5'-TTAGGG-3'`）及 **Shelterin 复合物**；因 DNA 聚合酶仅 5'→3' 延伸且需引物，**滞后链**末端引物切除后无法填补，致子链 5' 端缩短。\n- **体细胞（无端粒酶 → 缩短与衰老）**：**端粒酶关闭**，每次分裂缩短 **50–200 bp**；达**临界长度（Hayflick 极限）**后激活 **ATM/ATR–p53–p21** 引发**复制性衰老**或凋亡（癌细胞常重激活端粒酶永生化）。\n- **生殖细胞（端粒酶高活性 → 反转录维持恒定）**：高表达**端粒酶**（**TERT** + 自带 C 模板 **TERC RNA**）；结合亲代富 G 链 **3' 端**逆转录延长并**移位循环**，再由引物酶和 **DNA 聚合酶**补齐滞后链，维持端粒全长稳定。"
+    },
+    {
+      "id": "essay-029",
+      "originalNumber": 29,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "TGF-β / Smad 信号通路的主要成分及其工作/信号转导机制",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **成分**：配体 **TGF-β、Activin、BMP** 等二聚体；Ser/Thr 激酶受体 **TβRI（含 GS 区，静息结合 FKBP12）、TβRII（组成型激酶）及 TβRIII**；胞内 **R-Smad（Smad2/3、Smad1/5/8，含 SSXS）**、**Co-Smad（Smad4）**与 **I-Smad（Smad6/7）**。\n- **机制**：① 配体先结合 **TβRII** 招募 **TβRI** 成四聚体；② TβRII 磷酸化 TβRI **GS 区**使 **FKBP12 解离**激活 TβRI；③ TβRI（借 SARA）磷酸化 **R-Smad** 的 **SSXS** 使其解离；④ R-Smad 与 **Smad4** **入核**联合 p300/CBP 调控转录（诱导 p15/p21 阻滞 G1 期、促 ECM 与 EMT）；⑤ 负反馈诱导 **Smad7** 竞争 TβRI 并招募 **Smurf1/2** 降解受体。"
+    },
+    {
+      "id": "essay-030",
+      "originalNumber": 30,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "癌基因 K-Ras 突变导致癌症发生 / 无法对细胞周期进行调控的信号转导机制",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **正常开关**：**Ras** 为质膜**单体小 G 蛋白**（GDP 失活、GTP 活化）。生长因子激活 **RTK** → **Grb2–Sos（GEF）**促 Ras 结合 GTP 开启；**GAP** 将 GTP 水解放大 $10^5$ 倍关闭。\n- **周期驱动**：**Ras-GTP** 激活 **MAPK（Raf → MEK → ERK）**，ERK 入核激活 Elk-1、AP-1、c-Myc，上调 Cyclin D、SCF 亚基（降解 p27）与 E2F，使 **Cyclin D-CDK4/6** 和 **Cyclin E-CDK2** 磷酸化 **Rb** 释放 **E2F** 进 S 期（并激活 **PI3K-Akt** 抗凋亡）。\n- **K-Ras 突变致癌**：*K-ras* 第 12/13/61 位**功能获得性突变**破坏 GTP 水解或阻碍 **GAP**，使 K-Ras **永久锁定 Ras-GTP 活化态**；无需生长因子持续激活 MAPK/PI3K、维持 Rb 失活，致无限增殖癌变。"
+    },
+    {
+      "id": "essay-031",
+      "originalNumber": 31,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "PI3K-PKB/Akt 信号转导通路机制",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **PI3K 活化**：生长因子激活 **RTK** 自磷酸化 → **PI3K（p85+p110）**借 p85 **SH2 域**招募至质膜活化 → 磷酸化膜内 **PIP₂** 3'-OH 生成 **PIP₃**。\n- **Akt 激活**：**PKB/Akt** 与 **PDK1** 借 **PH 域**结合 PIP₃ 停靠质膜；**PDK1** 磷酸化 **Thr308**，**mTORC2** 磷酸化 **Ser473** 使 Akt 完全活化。\n- **下游效应**：① 磷酸化 **Bad** 与 **14-3-3** 滞留胞质，释放 **Bcl-2/Bcl-xL** 抗凋亡；② 抑制 **TSC1/2** → **Rheb-GTP** 激活 **mTORC1** 促合成、抑自噬；③ 抑制 **GSK3** 促糖原合成与 GLUT4 上膜；④ 磷酸化 **FOXO** 滞留胞质抑凋亡及 p27 表达。\n- **终止**：**PTEN** 将 **PIP₃ 去磷酸化为 PIP₂**。"
+    },
+    {
+      "id": "essay-032",
+      "originalNumber": 32,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "胰高血糖素调节血糖的分子机制",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **激素与级联**：低血糖（<80 mg/100 mL）时**胰岛 A 细胞**分泌**胰高血糖素**作用于**肝脏**；结合 **GPCR** → 激活 **Gs（Gsα-GTP 与 Gβγ 解离）** → **AC** 产 **cAMP** → 4 cAMP 结合 **PKA（R₂C₂）**释放 **2 活性催化亚基**。\n- **胞质调控**：PKA 激活 **GPK** → 激活**糖原磷酸化酶（GPb→GPa）**分解肝糖原为 G-1-P → G-6-P，经 G6Pase 释放**葡萄糖入血**；同时**失活糖原合酶（GS）**并激活 **IP** 抑 PP。\n- **核内与终止**：PKA 入核磷酸化 **CREB** 协同 **CBP** 结合 **CRE** 诱导糖异生酶转录；血糖回升后 Gsα 水解 GTP、**PDE** 降解 cAMP、PP 复原，与**胰岛素**维持稳态。"
+    },
+    {
+      "id": "essay-033",
+      "originalNumber": 33,
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "type": "essay",
+      "prompt": "细胞通过哪些方式产生社会联系，及其生物学意义",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **四大方式**：① **细胞通讯**：化学信号（**内分泌、旁分泌、自分泌、化学突触**）、膜配体接触（Delta–Notch）及**胞外囊泡/外泌体**；② **细胞连接**：**封闭连接**（紧密连接屏障与极性）、**锚定连接**（连微丝的黏着带/斑、连中间丝的桥粒/半桥粒抗张力）与**通讯连接**（**间隙连接** connexon 偶联、植物**胞间连丝**、化学突触）；③ **非连接黏着**：**钙黏素**（Ca²⁺ 同亲）、**选择素**（Ca²⁺ 认糖链）、**IgSF** 及**整联蛋白**；④ **细胞与 ECM 互作**：**整联蛋白**结合胶原、纤连蛋白等经 **FAK–PI3K/MAPK** 传信。\n- **意义**：指导**组织构建与形态发生**，调控**增殖、分化与凋亡**，维持机体**分工与稳态**（E-钙黏素丢失可致癌转移）。"
+    },
+    {
+      "id": "essay-034",
+      "originalNumber": 34,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "信号转导的基本特征，以及调节这一过程的主要途径和机制",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **基本特征**：① 配体-受体具**特异性、高亲和力、可逆性、可饱和性**及**级联放大**；② 网络具**收敛性、发散性**与**交叉对话**；③ 借支架蛋白与 SH2/SH3/PTB/PH 域组装复合体；④ 精确适应性。\n- **调节途径**：① **受体数量**：**没收**（内吞再循环）与**下调**（溶酶体降解）；② **受体脱敏**：**PKA/PKC/GRK** 磷酸化 GPCR 尾招 **Arrestin** 阻偶联；③ **分子开关修饰**：激酶/磷酸酶拮抗，G 蛋白受 **GEF**（开）、**GAP/RGS**（关）与 **GDI** 调控；④ **第二信使与 Ca²⁺ 平衡**：AC/PDE 调 cAMP、PI3K/PTEN 调 PIP₃、**Ca²⁺-ATP 酶泵**回收 Ca²⁺；⑤ **下游降解与负反馈蛋白**（Smad7、SOCS）。"
+    },
+    {
+      "id": "essay-035",
+      "originalNumber": 35,
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "type": "essay",
+      "prompt": "磷脂酰肌醇信号通路机制",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **双信使生成**：配体结合 **GPCR** 激活 **Gq**（或结合 **RTK**）→ 激活 **PLC-β**（或 **PLC-γ**）→ 水解 **PIP₂** 生成水溶性 **IP₃**（入胞质）和脂溶性 **DAG**（留质膜）。\n- **IP₃–Ca²⁺–CaM 分支**：**IP₃** 打开内质网 **IP₃ 门控 Ca²⁺ 通道**使胞质 Ca²⁺ 骤升；结合**钙调蛋白（CaM）**成 **Ca²⁺/CaM**，激活 **MLCK**、**CaMKⅡ** 与 **NOS**。\n- **DAG–PKC 分支**：Ca²⁺ 促 **PKC** 转位质膜，协同 **DAG** 与 PS 激活 PKC（佛波酯可模拟 DAG）；PKC 除磷酸化胞质蛋白外，经 **MAPK–Elk-1/SRF** 结合 SRE，或降解 **IκB** 释放 **NF-κB** 入核调控转录。\n- **终止**：IP₃ 去磷酸化、DAG 清除及 **Ca²⁺-ATP 酶泵**回收 Ca²⁺。"
+    },
+    {
+      "id": "essay-036",
+      "originalNumber": 36,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "essay",
+      "prompt": "DNA 损伤使得细胞周期停滞在 G1 期的原因及机制",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **原因与意义**：**G1/S 检验点**核查 DNA 完整性，停滞 G1 期阻止受损 DNA 复制固化为**永久突变或畸变**，争取 **DNA 修复**时间（不可修复则凋亡）。\n- **分子机制（ATM/ATR–Chk1/2–p53–p21–CDK–Rb）**：① 损伤激活 **ATM/ATR** 并磷酸化激活 **Chk1/Chk2**；② 正常时 **Mdm2** 泛素化 p53 送 **26S 蛋白酶体**降解，损伤后激酶**磷酸化 p53** 减弱 **Mdm2** 结合使其稳定积累；③ 活化 p53 激活 ***p21*** 转录；④ **p21（CKI）**失活 **Cyclin E-CDK2** 与 **Cyclin A-CDK2** → **Rb 保持低磷酸化**封锁 **E2F** → **停滞于 G1 期**（Chk1/2 亦可降解 **Cdc25A** 快速阻滞）。"
+    },
+    {
+      "id": "essay-037",
+      "originalNumber": 37,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "essay",
+      "prompt": "APC 复合物在细胞周期中的结构、活性与生物学功能",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **结构本质**：**APC/C** 为多亚基 **E3 泛素连接酶**，标记底物送 **26S 蛋白酶体**降解；结合 **Cdc20** 或 **Cdh1** 成 **APC^Cdc20** 与 **APC^Cdh1**。\n- **周期活性**：主要在 **M 期中后期至 G1 期**活跃。M-Cdk 磷酸化 APC 促 Cdc20 结合，受 **SAC（Mad1/2、Bub1）**抑制，染色体双向附着后 **APC^Cdc20** 达峰；M-Cdk 失活后 **APC^Cdh1** 接替至 G1 末期被 CDK 磷酸化失活。\n- **核心功能**：① **中→后期转换**：**APC^Cdc20** 降解 **Securin** → 释放**分离酶**切割 **Cohesin** → **姐妹染色单体分离**；② **退出 M 期**：降解 **Cyclin B** 失活 **M-Cdk**，促染色体解凝缩与核膜重建；③ **维持 G1 低 CDK** 组装 **pre-RC**，保 DNA 仅复制一次。"
+    },
+    {
+      "id": "essay-038",
+      "originalNumber": 38,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "essay",
+      "prompt": "原癌基因的基本类型，以及 Myc 蛋白调控 G1/S 周期的分子机制",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **原癌基因六类**：① 生长因子（*sis* / PDGF）；② 受体（*erbB* / EGFR、*fms*）；③ 胞内信号分子（*src*、*raf/mos*、*ras*）；④ 核内转录因子（*myc*、*fos/jun* / AP-1）；⑤ 周期调控蛋白（*bcl-1/CCND1* / Cyclin D）；⑥ 凋亡调控蛋白（*bcl-2*）。\n- **Myc 调控 G1/S**：有丝分裂原经 **Ras–MAPK** 诱导 *myc*，**Myc** 经三支推进周期：① 激活 *cyclin D* 活化 **Cyclin D-CDK4/6** 初磷酸化 **Rb**；② 激活 *SCF* 亚基降解 **p27**，活化 **Cyclin E-CDK2** 使 **Rb 高度磷酸化失活**释放 **E2F**；③ 直接激活 *E2F* 转录。游离 **E2F** 诱导 *cyclin E/A* 成正反馈环，推过 R 点进入 **S 期**。"
+    },
+    {
+      "id": "essay-039",
+      "originalNumber": 39,
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "type": "essay",
+      "prompt": "p53 影响/调节细胞周期的作用原理和分子机制",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **属性与原理**：**p53** 为**抑癌基因**编码的核内**转录因子**（>50% 肿瘤失活），整合 **DNA 损伤、过度增殖刺激、端粒缩短、缺氧**等胁迫，阻滞周期修复或诱发衰老凋亡。\n- **稳态与活化**：静息时 **Mdm2** 泛素化 p53 经 **26S 蛋白酶体**降解；损伤激活 **ATM/ATR–Chk1/2** 磷酸化 p53（或原癌信号诱导 **ARF** 抑 Mdm2），减弱 Mdm2 结合使 p53 稳定积累。\n- **阻滞 G1/S**：p53 激活 ***p21*** → **p21（CKI）**抑 **Cyclin E/A-CDK2** → **Rb 低磷酸化**封锁 **E2F** → **停滞 G1 期**（亦结合 PCNA 抑复制）。\n- **G2/M 与命运**：G2 期损伤诱导 **p21、14-3-3σ、GADD45** 抑 **Cyclin B-CDK1**；修复后 *Mdm2* 负反馈降解 p53；端粒极短致**复制衰老**；不可修复激活 **Bax、PUMA、Noxa** 促**凋亡**。"
+    },
+    {
+      "id": "essay-040",
+      "originalNumber": 40,
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "type": "essay",
+      "prompt": "小鼠作为模式生物的优势（列举三个）",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **接近人类**：小型哺乳动物，基因组高度同源，发育、免疫与代谢生理相近，适合建**疾病模型**。\n- **遗传操作成熟**：**ESC 培养、基因打靶/条件敲除、CRISPR/Cas9 及转基因**成熟，近交系清晰。\n- **繁殖快成本低**：体型小、性成熟快（6–8 周）、孕期短（约 21 天）、产仔多且易规模饲养。"
+    },
+    {
+      "id": "essay-041",
+      "originalNumber": 41,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "核糖体合成（翻译）的四个步骤",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- ① **氨基酸活化**：**氨酰-tRNA 合成酶**耗 ATP 生成氨酰-tRNA；② **翻译起始**：小亚基定位 **AUG**，起始 tRNA 入 **P 位**并合大亚基；③ **肽链延伸**：依**进位（A 位）→ 成肽（PTC）→ 转位（EF-G 耗 GTP）→ 释放（离 E 位）**循环；④ **翻译终止**：**释放因子**认 **UAA/UAG/UGA**，水解释放多肽并解离。"
+    },
+    {
+      "id": "essay-042",
+      "originalNumber": 42,
+      "chapterId": 2,
+      "chapterTitle": "细胞生物学研究技术",
+      "type": "essay",
+      "prompt": "红、黄、蓝、绿四种荧光颜色按波长由短到长排列",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **由短到长**：**蓝光 < 绿光 < 黄光 < 红光**。\n- **波长参考**：蓝光 450–495 nm（DAPI 461 nm）< 绿光 495–570 nm（GFP 509 nm）< 黄光 570–590 nm < 红光 620–750 nm（罗丹明 B 625 nm）。"
+    },
+    {
+      "id": "essay-043",
+      "originalNumber": 43,
+      "chapterId": 5,
+      "chapterTitle": "能量转换系统",
+      "type": "essay",
+      "prompt": "线粒体的融合和分裂对细胞代谢情况的调节",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **调控分子**：外膜 **Mfn1/Mfn2**、内膜 **OPA1** 介导**融合**；胞质 **Drp1** 水解 GTP 介导**分裂**。\n- **营养缺失 → 融合**：成网状共享基质与 mtDNA 互补损伤，抑过度自噬，**提高氧化磷酸化产能**。\n- **营养过剩/损伤 → 分裂**：成颗粒状短线粒体降产能、减 **ROS**，隔离受损片段经**线粒体自噬**清除。"
+    },
+    {
+      "id": "essay-044",
+      "originalNumber": 44,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "活性染色质和非活性染色质各自的特点",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **活性染色质**：**转录活跃**（常染色质），**疏松伸展**，少 H1；**DNase Ⅰ 超敏感**；**高乙酰化（HAT）**，富 H3K4Me/K9Ac/S10P/K14Ac、H3.3 及 HMG14/17，DNA 甲基化低。\n- **非活性染色质**：**无转录活性**（异染色质），**致密凝缩**，富 H1；**DNase Ⅰ 敏感低**；**低乙酰化（HDAC）**，富 H3K9Me/K27Me，DNA 甲基化高。"
+    },
+    {
+      "id": "essay-045",
+      "originalNumber": 45,
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "type": "essay",
+      "prompt": "核仁的结构组分及核仁的功能",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "isAdapted": false,
+      "referenceAnswer": "- **三大组分**：① **纤维中心（FC）**：低电子密度，含 **NOR rDNA** 与 PolⅠ；② **致密纤维组分（DFC）**：环绕 FC，行 **rDNA 转录及 pre-rRNA 加工**；③ **颗粒组分（GC）**：外周主区，含**核糖体前体**。\n- **功能**：**核糖体工厂**，转录 **45S pre-rRNA** 加工为 **18S/5.8S/28S rRNA**，与 **5S rRNA** 及蛋白**装配 40S/60S 亚基**输出。"
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "generatedAt": "2026-12-19T14:24:54.392491+00:00",
+  "title": "细胞生物学名词解释库",
+  "description": "收录历年高频及常考名词解释，纯背诵记忆模式（不判对错），支持闪卡翻转、速览自测与收藏。",
+  "totalTerms": 83,
+  "highFreqCount": 18,
+  "items": [
+    {
+      "id": "term-001",
+      "number": 1,
+      "term": "周期蛋白（Cyclin）",
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "examYears": [
+        "17-18",
+        "18-19",
+        "22-23"
+      ],
+      "isHighFreq": true,
+      "definition": "随周期**周期性消长**的调节亚基，借周期蛋白框激活 **CDK**，经 SCF 与 APC/C 泛素化降解驱动周期运行。"
+    },
+    {
+      "id": "term-002",
+      "number": 2,
+      "term": "Warburg 效应",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "17-18",
+        "19-20",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "definition": "癌细胞在**氧充足**时仍优先经**糖酵解**将葡萄糖转为乳酸（仅产约 4 ATP），产 NADPH 抗压并分流原料增殖。"
+    },
+    {
+      "id": "term-003",
+      "number": 3,
+      "term": "电子传递链（ETC）",
+      "chapterId": 5,
+      "chapterTitle": "能量转换系统",
+      "examYears": [
+        "21-22",
+        "22-23平行班",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "definition": "**线粒体内膜**上复合物 Ⅰ–Ⅳ 及 CoQ、Cyt c 构成的电子链，将 NADH/FADH₂ 电子传给 O₂ 并泵 **H⁺** 建质子梯度。"
+    },
+    {
+      "id": "term-004",
+      "number": 4,
+      "term": "膜泡运输",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "17-18",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "definition": "内膜系统间及与质膜间定向转运货物的方式，经**包被蛋白**出芽、沿骨架运输，脱包被后借 **v/t-SNARE** 融合。"
+    },
+    {
+      "id": "term-005",
+      "number": 5,
+      "term": "Notch 通路",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "17-18",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "definition": "细胞间**接触依赖性**通路，配体结合 Notch 经内吞牵拉触发 **γ-分泌酶**等酶解，释放 NICD 入核结合 CSL 激活转录。"
+    },
+    {
+      "id": "term-006",
+      "number": 6,
+      "term": "胚胎干细胞（ES 细胞）",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "18夏",
+        "23-24"
+      ],
+      "isHighFreq": true,
+      "definition": "源于早期**囊胚内细胞团**的未分化细胞，兼具**体外无限自我更新**与三胚层分化多潜能性，可成拟胚体、畸胎瘤与嵌合体。"
+    },
+    {
+      "id": "term-007",
+      "number": 7,
+      "term": "G 蛋白偶联受体（GPCR）",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "18夏(英文)",
+        "22-23平行班"
+      ],
+      "isHighFreq": true,
+      "definition": "最大的 **7 次跨膜**受体家族，胞内偶联异三聚体 G 蛋白；配体激活后调控通道或产生 **cAMP、IP₃/DAG** 等信使。"
+    },
+    {
+      "id": "term-008",
+      "number": 8,
+      "term": "受体酪氨酸激酶（RTK）",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "18夏(英文)",
+        "20-21"
+      ],
+      "isHighFreq": true,
+      "definition": "具**酪氨酸激酶活性**的单次跨膜受体；配体诱导二聚化与交叉磷酸化，招募 SH2 蛋白激活 **Ras-MAPK** 等通路。"
+    },
+    {
+      "id": "term-009",
+      "number": 9,
+      "term": "信号肽",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "18夏",
+        "22-23平行班"
+      ],
+      "isHighFreq": true,
+      "definition": "新生肽 **N 端**约 15–60 氨基酸的分选短肽；分泌蛋白信号肽被 **SRP** 识别至粗面内质网共翻译转运并切除。"
+    },
+    {
+      "id": "term-010",
+      "number": 10,
+      "term": "细胞周期检验点",
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "examYears": [
+        "18夏",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "definition": "监控周期转换的关卡（G₁/S、S、G₂/M 及纺锤体检验点），调控 **Cyclin-CDK** 与 **APC/C** 决定运转或阻滞。"
+    },
+    {
+      "id": "term-011",
+      "number": 11,
+      "term": "长链非编码 RNA（lncRNA）",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "18-19",
+        "19-20"
+      ],
+      "isHighFreq": true,
+      "definition": "长度 **>200 nt**、不编码蛋白的功能性 RNA，折叠成二级结构并组装复合体，在**表观、转录及转录后**调控表达。"
+    },
+    {
+      "id": "term-012",
+      "number": 12,
+      "term": "核小体",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "19-20",
+        "21-22"
+      ],
+      "isHighFreq": true,
+      "definition": "染色质基本单位，含约 200 bp DNA（146 bp 缠绕 **H2A/H2B/H3/H4** 八聚体 1.75 圈）及 **H1**，实现压缩与调控。"
+    },
+    {
+      "id": "term-013",
+      "number": 13,
+      "term": "端粒酶",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "19-20",
+        "20-21"
+      ],
+      "isHighFreq": true,
+      "definition": "由**反转录酶亚基**和内在 RNA 模板组成的核糖核蛋白，在 3′ 端延长端粒解决**末端复制缩短**，在生殖与癌细胞活跃。"
+    },
+    {
+      "id": "term-014",
+      "number": 14,
+      "term": "细胞外基质（ECM）",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "19-20",
+        "23-24"
+      ],
+      "isHighFreq": true,
+      "definition": "胞外蛋白与多糖三维网络，含胶原/弹性蛋白、蛋白聚糖和黏连糖蛋白；提供力学支撑并经**整联蛋白**调控细胞分化迁移。"
+    },
+    {
+      "id": "term-015",
+      "number": 15,
+      "term": "诱导的多能干细胞（iPSC）",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "20-21",
+        "25-26"
+      ],
+      "isHighFreq": true,
+      "definition": "导入 **OSKM** 等因子使**体细胞重编程**获得的类 ES 多潜能干细胞，具三胚层分化力且避开伦理与免疫排斥。"
+    },
+    {
+      "id": "term-016",
+      "number": 16,
+      "term": "脂筏模型",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "21-22",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "definition": "脂双层中富含**胆固醇和鞘磷脂**的紧密微区，形成**有序低流动性脂相结构域**，富集受体与 GPI 蛋白作信号平台。"
+    },
+    {
+      "id": "term-017",
+      "number": 17,
+      "term": "核纤层",
+      "chapterId": 7,
+      "chapterTitle": "细胞骨架",
+      "examYears": [
+        "21-22",
+        "23-24"
+      ],
+      "isHighFreq": true,
+      "definition": "**核内膜内侧**由 Ⅴ 型中间丝（lamins）构成的正交网架，支撑核膜并锚定染色质；前期**磷酸化**解体、末期重建。"
+    },
+    {
+      "id": "term-018",
+      "number": 18,
+      "term": "细胞周期",
+      "chapterId": 1,
+      "chapterTitle": "绪论与细胞简介",
+      "examYears": [
+        "22-23平行班",
+        "24-25"
+      ],
+      "isHighFreq": true,
+      "definition": "细胞从**上次分裂结束到下次分裂结束**的过程，分**间期（G₁/S/G₂）**与 M 期（或入 G₀），受 Cyclin-CDK 调控。"
+    },
+    {
+      "id": "term-019",
+      "number": 19,
+      "term": "密度梯度离心",
+      "chapterId": 2,
+      "chapterTitle": "细胞生物学研究技术",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "将样品铺于**蔗糖或 CsCl 梯度液**超速离心，分按大小分离的**速度离心**与按密度停泊的等密度离心，纯化细胞器。"
+    },
+    {
+      "id": "term-020",
+      "number": 20,
+      "term": "细胞核移植",
+      "chapterId": 2,
+      "chapterTitle": "细胞生物学研究技术",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "definition": "将供体核移入**去核卵母细胞**构建重组胚，经卵胞质**表观重编程**发育为胚胎或个体（如 SCNT），证体细胞核全能性。"
+    },
+    {
+      "id": "term-021",
+      "number": 21,
+      "term": "核型分析",
+      "chapterId": 2,
+      "chapterTitle": "细胞生物学研究技术",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "definition": "以**有丝分裂中期**染色体为对象，经显带按**数目、大小、着丝粒位置与带纹**配对分析，用于染色体遗传病及肿瘤诊断。"
+    },
+    {
+      "id": "term-022",
+      "number": 22,
+      "term": "质谱检测",
+      "chapterId": 2,
+      "chapterTitle": "细胞生物学研究技术",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "**蛋白质组学**核心技术，将样品离子化后按**质荷比（m/z）**分离精确测定分子量，用于蛋白鉴定、测序与修饰分析。"
+    },
+    {
+      "id": "term-023",
+      "number": 23,
+      "term": "纤连蛋白",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "definition": "ECM 大分子**黏连糖蛋白**，二聚体含胶原结合域及整联蛋白识别的 **RGD 三肽**；分血浆型与细胞型，介导黏附迁移。"
+    },
+    {
+      "id": "term-024",
+      "number": 24,
+      "term": "基膜",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "definition": "上皮基底面等处的薄层特化 **ECM**，由 **Ⅳ 型胶原、层粘连蛋白、巢蛋白和蛋白聚糖**交联而成，具支撑与滤过功能。"
+    },
+    {
+      "id": "term-025",
+      "number": 25,
+      "term": "整联蛋白",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "definition": "**Ca²⁺/Mg²⁺ 依赖性**的 α/β 异二聚体跨膜糖蛋白；胞外识别 **RGD 序列**，胞内连微丝或中间丝介导双向信号转导。"
+    },
+    {
+      "id": "term-026",
+      "number": 26,
+      "term": "配体门通道",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "definition": "兼具配体位点与离子孔道的**离子通道偶联受体**；递质等配体结合改变构象启闭通道，使离子**顺电化学梯度**流动传信。"
+    },
+    {
+      "id": "term-027",
+      "number": 27,
+      "term": "间隙连接",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "definition": "动物细胞间**通讯连接**，两膜各 6 个**连接蛋白**围成连接子对接成孔，通透 <1,000 Da 分子实现电与代谢偶联。"
+    },
+    {
+      "id": "term-028",
+      "number": 28,
+      "term": "桥粒",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "承受机械应力的纽扣状**锚定连接**，由钙黏蛋白、桥粒斑蛋白致密斑及**中间丝**（角蛋白丝）组成，铆接骨架抗撕裂。"
+    },
+    {
+      "id": "term-029",
+      "number": 29,
+      "term": "黏着带",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "位于紧密连接下方的连续带状**锚定连接**；钙黏蛋白经连环蛋白连至**微丝收缩束**，稳固细胞黏合并驱动胚胎上皮内陷。"
+    },
+    {
+      "id": "term-030",
+      "number": 30,
+      "term": "锚定连接",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "借**胞内附着斑**和跨膜黏着分子将骨架连至邻细胞或 ECM，含连**微丝**的黏着带/斑和连中间丝的桥粒/半桥粒。"
+    },
+    {
+      "id": "term-031",
+      "number": 31,
+      "term": "光驱动泵",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "**主动运输**基本类型之一，膜蛋白吸收**光能**驱动离子逆梯度转运；见于嗜盐菌等，如泵 H⁺ 的 BR 和泵 Cl⁻ 的 HR。"
+    },
+    {
+      "id": "term-032",
+      "number": 32,
+      "term": "P 型泵",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "**ATP 驱动泵**之一，水解 ATP 使自身**天冬氨酸残基磷酸化**驱动构象转变逆梯度泵离子，如 Na⁺-K⁺ 泵。"
+    },
+    {
+      "id": "term-033",
+      "number": 33,
+      "term": "水孔蛋白",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "definition": "介导**水分子快速选择性协助扩散**的四聚体膜通道蛋白，中央保守**天冬酰胺**促水单列通过并严格阻断 H⁺ 渗漏。"
+    },
+    {
+      "id": "term-034",
+      "number": 34,
+      "term": "协助扩散",
+      "chapterId": 3,
+      "chapterTitle": "生物膜、跨膜运输与细胞连接",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "definition": "极性小分子或离子在**通道或载体蛋白**协助下，**顺电化学梯度**跨膜且不耗 ATP 的被动运输，具载体饱和动力学。"
+    },
+    {
+      "id": "term-035",
+      "number": 35,
+      "term": "停泊蛋白",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "definition": "即**信号识别颗粒受体（DP）**，粗面内质网 α/β 异二聚体；结合 **SRP** 使核糖体停泊于移位子，水解 GTP 启动转运。"
+    },
+    {
+      "id": "term-036",
+      "number": 36,
+      "term": "内膜系统",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "definition": "胞质中功能关联的**单层膜细胞器**总称（含内质网、高尔基体、溶酶体、胞内体等，不含线粒体），经**膜泡运输**协作。"
+    },
+    {
+      "id": "term-037",
+      "number": 37,
+      "term": "蛋白质分选",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "definition": "新合成蛋白依靠**信号肽**或信号斑被定向运至目标区室或胞外的过程，主要经**门控、跨膜和膜泡运输**三条途径完成。"
+    },
+    {
+      "id": "term-038",
+      "number": 38,
+      "term": "分子伴侣",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "保守辅助蛋白（如 **Hsp70、BiP、Hsp60**），结合未折叠肽链屏蔽疏水区防聚集，**协助折叠、装配与转运**而不入终产物。"
+    },
+    {
+      "id": "term-039",
+      "number": 39,
+      "term": "网格蛋白",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "由 3 重链 3 轻链组成**三脚复合体**并自组装成笼状的外被蛋白，协同接头蛋白与 **dynamin** 介导 TGN 分选与胞吞。"
+    },
+    {
+      "id": "term-040",
+      "number": 40,
+      "term": "磷脂交换蛋白",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "胞质水溶性脂质载体，从内质网提取单个磷脂包裹疏水尾，**不耗 ATP** 扩散转运至**线粒体外膜**或过氧化物酶体膜。"
+    },
+    {
+      "id": "term-041",
+      "number": 41,
+      "term": "溶酶体",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "单层膜包被、含约 60 种**酸性水解酶**（标志酶酸性磷酸酶）的细胞器，靠 **V 型质子泵**维持 pH 4.5–5.0 消化底物。"
+    },
+    {
+      "id": "term-042",
+      "number": 42,
+      "term": "蛋白质泛素化",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "耗 ATP 经 **E1、E2、E3** 将 76 氨基酸泛素连至靶蛋白赖氨酸形成异肽键的修饰；**K48 多聚链**主要导向 26S 蛋白酶体降解。"
+    },
+    {
+      "id": "term-043",
+      "number": 43,
+      "term": "COPⅡ 包被膜泡",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "definition": "由 **Sec23/24** 与 Sec13/31 包裹的膜泡，受 **Sar1-GTP/GDP** 调控于 ER 出芽浓缩货物并脱包被，专司 ER 至高尔基体顺面运输。"
+    },
+    {
+      "id": "term-044",
+      "number": 44,
+      "term": "细胞质基质",
+      "chapterId": 4,
+      "chapterTitle": "细胞质基质与内膜系统",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "definition": "质膜内、核外除去膜性细胞器的均质胶状液相，富含酶系与**细胞骨架**，行**糖酵解**、蛋白合成修饰与蛋白酶体降解。"
+    },
+    {
+      "id": "term-045",
+      "number": 45,
+      "term": "氧化磷酸化",
+      "chapterId": 5,
+      "chapterTitle": "能量转换系统",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "definition": "**线粒体内膜**上的能量偶联过程；NADH/FADH₂ 经电子传递链传电子给 O₂ 泵 H⁺ 建质子梯度，驱动 **F₀F₁-ATP 合酶**合成 ATP。"
+    },
+    {
+      "id": "term-046",
+      "number": 46,
+      "term": "核质互作",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "definition": "真核**核基因组**与半自主性**线粒体/叶绿体基因组**的分子协作；细胞器多数蛋白由核基因编码并输入，共同维持功能。"
+    },
+    {
+      "id": "term-047",
+      "number": 47,
+      "term": "异染色质",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "**间期**核内高度凝聚、着色深且通常无转录活性的染色质，分始终凝聚的**结构异染色质**和特定阶段失活的兼性异染色质。"
+    },
+    {
+      "id": "term-048",
+      "number": 48,
+      "term": "着丝粒",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "中期连接**姐妹染色单体**的浅染缢缩区（主缢痕），含卫星 DNA 与特异 H3，是**动粒**组装与微管附着的核心元件。"
+    },
+    {
+      "id": "term-049",
+      "number": 49,
+      "term": "核糖体",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "由约 60% **rRNA** 和 40% 蛋白组成的无膜颗粒（70S/80S），具 A/P/E 位点及 **肽酰转移酶**中心，催化 mRNA 翻译。"
+    },
+    {
+      "id": "term-050",
+      "number": 50,
+      "term": "端粒（Telomere）",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "线性染色体两端的特化结构，由**富 G 重复序列**（人类 TTAGGG）及蛋白构成；防末端降解融合，可被**端粒酶**延长。"
+    },
+    {
+      "id": "term-051",
+      "number": 51,
+      "term": "组蛋白",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "definition": "核内富含 **Arg/Lys** 的保守碱性蛋白，含核心组蛋白 **H2A/H2B/H3/H4** 与连接组蛋白 H1，其 N 端表观修饰调控转录。"
+    },
+    {
+      "id": "term-052",
+      "number": 52,
+      "term": "动粒",
+      "chapterId": 6,
+      "chapterTitle": "遗传信息表达系统",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "definition": "中期染色体**着丝粒**外表面的圆盘状蛋白复合物，是**纺锤体微管附着位点**并富集 SAC 蛋白，介导染色体分离。"
+    },
+    {
+      "id": "term-053",
+      "number": 53,
+      "term": "微管组织中心（MTOC）",
+      "chapterId": 7,
+      "chapterTitle": "细胞骨架",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "definition": "起始**微管成核**与组装的特化区域（如中心体、基体、动粒），富含 **γ-TuRC** 模板并锚定负极，决定微管极性。"
+    },
+    {
+      "id": "term-054",
+      "number": 54,
+      "term": "中心体",
+      "chapterId": 7,
+      "chapterTitle": "细胞骨架",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "动物细胞主要的 **MTOC**，由一对垂直中心粒（9+0 三联体）和富含 γ-TuRC 的 **PCM** 构成，S 期复制并组织有星纺锤体。"
+    },
+    {
+      "id": "term-055",
+      "number": 55,
+      "term": "秋水仙碱",
+      "chapterId": 7,
+      "chapterTitle": "细胞骨架",
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "definition": "结合**游离 α/β-微管蛋白二聚体**的生物碱，**阻碍聚合而不影响解聚**，诱发微管净解聚破坏纺锤体，阻断细胞于中期。"
+    },
+    {
+      "id": "term-056",
+      "number": 56,
+      "term": "模式识别受体（PRR）",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "质膜或胞内的免疫受体（如 TLR、NLR、RLR 及 cGAS），识别病原 **PAMP** 与损伤 DAMP，激活 NF-κB 等触发**固有免疫**。"
+    },
+    {
+      "id": "term-057",
+      "number": 57,
+      "term": "Grb2",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "definition": "**RTK-Ras-MAPK 通路**中无酶活性的接头蛋白，含 1 个 **SH2** 与 2 个 SH3 域，结合磷酸化 RTK 并招募 Sos 激活 Ras。"
+    },
+    {
+      "id": "term-058",
+      "number": 58,
+      "term": "非受体酪氨酸激酶（非 RTK）",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "definition": "无跨膜域、具**酪氨酸激酶活性**的胞内蛋白（主分 **Src 与 JAK** 家族），偶联细胞因子受体激活 STAT 调控表达。"
+    },
+    {
+      "id": "term-059",
+      "number": 59,
+      "term": "胞内受体",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "胞质或核内识别**脂溶性小分子**（如甾体激素）的**核受体**超家族；结合配体后与 Hsp90 解离，入核调控转录。"
+    },
+    {
+      "id": "term-060",
+      "number": 60,
+      "term": "哺乳动物雷帕霉素靶蛋白（mTOR）",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "保守的非典型 **Ser/Thr 激酶**，以 **mTORC1** 和 mTORC2 存在；整合营养与能量信号，促生长并抑自噬。"
+    },
+    {
+      "id": "term-061",
+      "number": 61,
+      "term": "酶偶联受体",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "胞内区**自身具酶活性**或偶联胞内酶的单次跨膜受体（含 **RTK** 等五类），经二聚化与磷酸化调控细胞生长分化。"
+    },
+    {
+      "id": "term-062",
+      "number": 62,
+      "term": "支架蛋白",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "definition": "无催化活性、具多结合位点的信号组织蛋白（如 **Axin**）；将同通路分子预装成复合体，提高**转导效率**并防串扰。"
+    },
+    {
+      "id": "term-063",
+      "number": 63,
+      "term": "G 蛋白",
+      "chapterId": 8,
+      "chapterTitle": "信号转导与代谢调节",
+      "examYears": [
+        "25-26"
+      ],
+      "isHighFreq": false,
+      "definition": "结合 GTP/GDP 并具 **GTPase 活性**的分子开关（经典为 **α、β、γ 异三聚体**）；α 换上 GTP 后分离并调控下游效应器。"
+    },
+    {
+      "id": "term-064",
+      "number": 64,
+      "term": "CKI 抑制因子",
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "definition": "负调控 **CDK** 的蛋白，分 **Cip/Kip**（p21、p27）和 INK4（p16）家族；结合并重构 CDK 活性位点使其失活，阻滞周期。"
+    },
+    {
+      "id": "term-065",
+      "number": 65,
+      "term": "CDK（周期蛋白依赖性蛋白激酶）",
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "周期调控核心 **Ser/Thr 激酶**，单体因 T 环封闭失活；结合周期蛋白并经 **CAK 磷酸化**与 Cdc25 去磷酸化激活。"
+    },
+    {
+      "id": "term-066",
+      "number": 66,
+      "term": "MPF",
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "definition": "又称成熟/M 期促进因子，本质为 **CDK1-cyclin B** 异二聚体；于 **G₂/M** 激活并磷酸化凝缩蛋白与核纤层蛋白驱动入 M 期。"
+    },
+    {
+      "id": "term-067",
+      "number": 67,
+      "term": "联会复合体（SC）",
+      "chapterId": 9,
+      "chapterTitle": "细胞周期与减数分裂",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "**减数分裂前期Ⅰ**配对同源染色体间的梯状蛋白结构，含侧生/中央组分、横纤维及重组结，稳定联会促**交叉互换**。"
+    },
+    {
+      "id": "term-068",
+      "number": 68,
+      "term": "同源异形框基因",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "18夏"
+      ],
+      "isHighFreq": false,
+      "definition": "发育主控基因（如 **Hox 基因簇**），含 180 bp 同源异形框，编码**同源异形结构域**转录因子，决定胚胎前后轴与体节命运。"
+    },
+    {
+      "id": "term-069",
+      "number": 69,
+      "term": "细胞分化",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "同源细胞产生**稳定性形态、结构与功能差异**的过程；实质为转录因子**组合调控**下的基因选择性表达，重编程下可逆。"
+    },
+    {
+      "id": "term-070",
+      "number": 70,
+      "term": "组织特异性基因",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "definition": "又称奢侈基因，仅在**特定分化细胞或阶段选择性表达**的基因（如血红蛋白基因），编码**赋予细胞特异功能**的蛋白。"
+    },
+    {
+      "id": "term-071",
+      "number": 71,
+      "term": "干细胞",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "19-20"
+      ],
+      "isHighFreq": false,
+      "definition": "同时具备**自我更新**与**分化潜能**、呈慢周期且行不对称分裂的未/低分化细胞，是发育、组织稳态与再生的种子细胞。"
+    },
+    {
+      "id": "term-072",
+      "number": 72,
+      "term": "成体干细胞",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "存在于成体**干细胞巢**中具**自我更新**与谱系分化潜能的细胞（如 HSCs、NSCs），多处 G₀ 期，经分裂修复组织。"
+    },
+    {
+      "id": "term-073",
+      "number": 73,
+      "term": "全能干细胞和多能干细胞",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "**全能（totipotent）**如受精卵发育为含胚外组织的完整个体；**多能（pluripotent）**如 ES/iPSC 分化三胚层（区别 multipotent）。"
+    },
+    {
+      "id": "term-074",
+      "number": 74,
+      "term": "细胞衰老",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "正常体细胞经有限分裂（**Hayflick 界限**）后不可逆退出周期并丧失增殖力；主因 **ROS 损伤**与端粒缩短，既抑癌又致衰老。"
+    },
+    {
+      "id": "term-075",
+      "number": 75,
+      "term": "细胞程序性死亡（PCD）",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "22-23平行班"
+      ],
+      "isHighFreq": false,
+      "definition": "由**内在基因编码并受严格信号程序调控的细胞主动死亡**（功能概念），涵盖凋亡、**坏死性凋亡、焦亡、铁死亡**等。"
+    },
+    {
+      "id": "term-076",
+      "number": 76,
+      "term": "自噬内涵体",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "17-18"
+      ],
+      "isHighFreq": false,
+      "definition": "**巨自噬**流中的中间过渡膜泡；双层膜自噬体包裹底物封闭后，先与**内涵体融合**成自噬内涵体，再与溶酶体融合降解。"
+    },
+    {
+      "id": "term-077",
+      "number": 77,
+      "term": "细胞自噬流",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "18-19"
+      ],
+      "isHighFreq": false,
+      "definition": "自噬从起始至降解再利用的动态通量，含**自噬体形成、溶酶体融合及释放**；常用 **mRFP-GFP-LC3 双荧光**判定。"
+    },
+    {
+      "id": "term-078",
+      "number": 78,
+      "term": "自噬体",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "definition": "**巨自噬**时主要源于内质网的双层膜泡；由 mTORC1 失活与 ULK1 成核，经 **LC3-II** 等闭合后与溶酶体融合。"
+    },
+    {
+      "id": "term-079",
+      "number": 79,
+      "term": "微管相关蛋白轻链 3（LC3）",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "24-25"
+      ],
+      "isHighFreq": false,
+      "definition": "酵母 Atg8 同源蛋白，**自噬小体标记分子**；经 ATG4 切为 LC3-I 并结合 PE 转为膜型 **LC3-II**，测其比值评估自噬。"
+    },
+    {
+      "id": "term-080",
+      "number": 80,
+      "term": "细胞焦亡",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "20-21"
+      ],
+      "isHighFreq": false,
+      "definition": "依赖**炎症性 Caspase** 伴炎症的程序性坏死；炎性小体激活 Caspase-1，切 IL-1β 及 **GSDMD** 在质膜打孔致胀裂。"
+    },
+    {
+      "id": "term-081",
+      "number": 81,
+      "term": "坏死性凋亡",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "21-22"
+      ],
+      "isHighFreq": false,
+      "definition": "信号通路调控的程序性坏死；**Caspase-8 受阻**时，RIPK1/RIPK3 激活并磷酸化 **MLKL** 在质膜成孔致胀裂。"
+    },
+    {
+      "id": "term-082",
+      "number": 82,
+      "term": "铁死亡",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "22-23"
+      ],
+      "isHighFreq": false,
+      "definition": "**二价铁（Fe²⁺）累积**和**脂质过氧化**驱动的调节性坏死；不饱和脂肪酸过氧化生 ROS，伴 GPX4 活性下降致膜破裂。"
+    },
+    {
+      "id": "term-083",
+      "number": 83,
+      "term": "Caspase 蛋白酶",
+      "chapterId": 10,
+      "chapterTitle": "分化、癌变、衰老、死亡与干细胞",
+      "examYears": [
+        "23-24"
+      ],
+      "isHighFreq": false,
+      "definition": "**天冬氨酸特异性半胱氨酸蛋白酶**，级联激活并在 Asp 后切肽键；分**起始型**、执行型（-3/-6/-7）和炎症型（-1/-4/-5）。"
+    }
+  ]
+}

@@ -1,0 +1,1100 @@
+import {
+  AlertCircle,
+  CheckCircle2,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+  Clock,
+  Eye,
+  FileText,
+  Grid,
+  HelpCircle,
+  RotateCw,
+  Send,
+  Star,
+  Trash2,
+  XCircle,
+} from 'lucide-react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import { useQuiz } from '../context/QuizContext'
+import { isTypingTarget, shouldIgnoreGlobalKey } from '../lib/keyboard'
+import { renderMarkdown } from '../lib/markdown'
+import {
+  computeSessionSummary,
+  formatDuration,
+  formatOptionLabel,
+  getOptionJudgment,
+  getOrderedOptions,
+  getQuestionTypeLabel,
+  isObjectiveQuestion,
+  type OptionJudgment,
+} from '../lib/quizEngine'
+import type { OptionKey } from '../types'
+
+const JUDGMENT_LABELS: Partial<Record<OptionJudgment, string>> = {
+  correct: '正确',
+  missed: '正确答案',
+  wrong: '错选',
+}
+
+export function PracticePage() {
+  const {
+    session,
+    questionMap,
+    notes,
+    goToIndex,
+    toggleDraftOption,
+    setDraftSingleOption,
+    setEssayDraft,
+    submitPracticeAnswer,
+    submitEssayJudgment,
+    submitExamSession,
+    tickSessionElapsed,
+    restartSession,
+    hasMistake,
+    keepMistake,
+    removeMistake,
+    isBookmarked,
+    toggleBookmark,
+    setNote,
+  } = useQuiz()
+  const navigate = useNavigate()
+
+  const [focusedOption, setFocusedOption] = useState(0)
+  const [sheetOpen, setSheetOpen] = useState(true)
+  const [explanationOpen, setExplanationOpen] = useState(true)
+  const [essayRevealed, setEssayRevealed] = useState(false)
+  const [noteOpen, setNoteOpen] = useState(false)
+  const [confirmSubmitExam, setConfirmSubmitExam] = useState(false)
+  const noteInputRef = useRef<HTMLTextAreaElement | null>(null)
+  const notesRef = useRef(notes)
+  notesRef.current = notes
+
+  const currentQuestionId = session ? session.questionOrder[session.currentIndex] : null
+  const question = currentQuestionId ? questionMap[currentQuestionId] : null
+
+  const isExamMode = session?.mode === 'exam'
+  const isExamSubmitted = Boolean(isExamMode && session?.submittedAt)
+  const answer = session && question ? session.answers[question.id] : undefined
+  const isObj = question ? isObjectiveQuestion(question) : false
+  const isEssay = question?.type === 'essay'
+  const isRevealed = Boolean(answer)
+  const draftKeys = (session && question ? session.draftSelections[question.id] : undefined) ?? []
+  const displaySelectedKeys = answer ? answer.selectedKeys : draftKeys
+  const currentEssayDraft =
+    (session && question ? session.essayDrafts[question.id] : undefined) ?? ''
+
+  const orderedOptions = useMemo(() => {
+    if (!question || !session || !isObjectiveQuestion(question)) {
+      return []
+    }
+    return getOrderedOptions(question, session.optionOrders[question.id])
+  }, [question, session])
+
+  const essayAnswerHtml = useMemo(() => {
+    if (!question || question.type !== 'essay' || !question.referenceAnswer) {
+      return ''
+    }
+    return renderMarkdown(question.referenceAnswer)
+  }, [question])
+
+  const summary = useMemo(() => {
+    if (!session) {
+      return null
+    }
+    return computeSessionSummary(session, questionMap)
+  }, [session, questionMap])
+
+  const examDraftAnsweredCount = useMemo(() => {
+    if (!session || !isExamMode) {
+      return 0
+    }
+    return session.questionOrder.filter((id) => (session.draftSelections[id]?.length ?? 0) > 0)
+      .length
+  }, [session, isExamMode])
+
+  useEffect(() => {
+    setFocusedOption(0)
+    setConfirmSubmitExam(false)
+    setEssayRevealed(false)
+    setNoteOpen(Boolean(currentQuestionId && notesRef.current[currentQuestionId]))
+  }, [currentQuestionId])
+
+  useEffect(() => {
+    if (isRevealed) {
+      setExplanationOpen(true)
+    }
+  }, [isRevealed, currentQuestionId])
+
+  useEffect(() => {
+    if (!session || !isExamMode || isExamSubmitted) {
+      return
+    }
+    const timer = window.setInterval(() => {
+      tickSessionElapsed()
+    }, 1000)
+    return () => window.clearInterval(timer)
+  }, [session, isExamMode, isExamSubmitted, tickSessionElapsed])
+
+  useEffect(() => {
+    if (
+      session &&
+      isExamMode &&
+      !isExamSubmitted &&
+      session.timeLimitSec &&
+      session.elapsedSec >= session.timeLimitSec
+    ) {
+      submitExamSession()
+    }
+  }, [session, isExamMode, isExamSubmitted, submitExamSession])
+
+  const inMistakes = question ? hasMistake(question.id) : false
+  const bookmarked = question ? isBookmarked(question.id) : false
+  const isMistakeDrill = session?.mode === 'mistakes'
+
+  function handleOptionAction(optionKey: OptionKey) {
+    if (!question || !session || !isObj) {
+      return
+    }
+    if (isRevealed) {
+      return
+    }
+    if (isExamMode) {
+      if (question.type === 'multiple') {
+        toggleDraftOption(question.id, optionKey)
+      } else {
+        setDraftSingleOption(question.id, optionKey)
+      }
+      return
+    }
+    if (question.type === 'multiple') {
+      toggleDraftOption(question.id, optionKey)
+    } else {
+      submitPracticeAnswer(question.id, [optionKey], false)
+    }
+  }
+
+  function handleSubmitMulti() {
+    if (!question || isRevealed || isExamMode || draftKeys.length === 0) {
+      return
+    }
+    submitPracticeAnswer(question.id, draftKeys, false)
+  }
+
+  function handleUnknown() {
+    if (!question || !isObj || isRevealed || isExamMode) {
+      return
+    }
+    submitPracticeAnswer(question.id, [], true)
+  }
+
+  function handleNext() {
+    if (!session) {
+      return
+    }
+    if (session.currentIndex >= session.questionOrder.length - 1) {
+      if (!isExamMode || isExamSubmitted) {
+        navigate('/results')
+      }
+      return
+    }
+    goToIndex(session.currentIndex + 1)
+  }
+
+  function handlePrevious() {
+    if (!session || session.currentIndex <= 0) {
+      return
+    }
+    goToIndex(session.currentIndex - 1)
+  }
+
+  function handleToggleMistakeKeep() {
+    if (!question) {
+      return
+    }
+    if (inMistakes) {
+      removeMistake(question.id)
+    } else {
+      keepMistake(question.id, answer?.selectedKeys ?? [], answer?.isUnknown ?? false)
+    }
+  }
+
+  function handleExamSubmitClick() {
+    if (!confirmSubmitExam) {
+      setConfirmSubmitExam(true)
+      return
+    }
+    submitExamSession()
+    setConfirmSubmitExam(false)
+  }
+
+  // Keyboard-first workflow
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && isTypingTarget(event.target)) {
+        ;(event.target as HTMLElement).blur()
+        return
+      }
+      if (shouldIgnoreGlobalKey(event) || !session || !question) {
+        return
+      }
+
+      const key = event.key
+      const upper = key.toUpperCase()
+
+      if (key === 'ArrowLeft' || upper === 'H') {
+        event.preventDefault()
+        handlePrevious()
+        return
+      }
+      if (key === 'ArrowRight' || upper === 'L') {
+        event.preventDefault()
+        handleNext()
+        return
+      }
+      if (upper === 'F') {
+        event.preventDefault()
+        toggleBookmark(question.id)
+        return
+      }
+      if (upper === 'G') {
+        event.preventDefault()
+        setSheetOpen((v) => !v)
+        return
+      }
+      if (upper === 'N') {
+        event.preventDefault()
+        setNoteOpen(true)
+        window.setTimeout(() => noteInputRef.current?.focus(), 0)
+        return
+      }
+      if (upper === 'M' && (isRevealed || inMistakes)) {
+        event.preventDefault()
+        handleToggleMistakeKeep()
+        return
+      }
+
+      // Essay keyboard bindings
+      if (isEssay) {
+        if ((key === ' ' || key === 'Enter') && !isRevealed && !essayRevealed) {
+          event.preventDefault()
+          setEssayRevealed(true)
+          return
+        }
+        if (essayRevealed && !isRevealed) {
+          if (key === '1') {
+            event.preventDefault()
+            submitEssayJudgment(question.id, true, currentEssayDraft)
+            return
+          }
+          if (key === '2') {
+            event.preventDefault()
+            submitEssayJudgment(question.id, false, currentEssayDraft)
+            return
+          }
+        }
+        if (isRevealed && (key === 'Enter' || key === ' ')) {
+          event.preventDefault()
+          handleNext()
+          return
+        }
+        return
+      }
+
+      // Objective keyboard bindings
+      if (upper === 'E' && isRevealed) {
+        event.preventDefault()
+        setExplanationOpen((v) => !v)
+        return
+      }
+      if ((upper === 'U' || key === '0') && !isRevealed && !isExamMode) {
+        event.preventDefault()
+        handleUnknown()
+        return
+      }
+
+      const optCount = orderedOptions.length
+      if (key === 'ArrowDown' || upper === 'S') {
+        event.preventDefault()
+        setFocusedOption((idx) => (idx + 1) % Math.max(optCount, 1))
+        return
+      }
+      if (key === 'ArrowUp' || upper === 'W') {
+        event.preventDefault()
+        setFocusedOption((idx) => (idx - 1 + Math.max(optCount, 1)) % Math.max(optCount, 1))
+        return
+      }
+
+      // Number keys 1..4
+      if (['1', '2', '3', '4'].includes(key)) {
+        const idx = Number(key) - 1
+        const opt = orderedOptions[idx]
+        if (opt && !isRevealed) {
+          event.preventDefault()
+          setFocusedOption(idx)
+          handleOptionAction(opt.key)
+        }
+        return
+      }
+
+      // Letter keys A..D
+      if (['A', 'B', 'C', 'D'].includes(upper)) {
+        const idx = orderedOptions.findIndex((o) => o.key === upper)
+        if (idx >= 0 && !isRevealed) {
+          event.preventDefault()
+          setFocusedOption(idx)
+          handleOptionAction(upper as OptionKey)
+        }
+        return
+      }
+
+      if (key === ' ') {
+        event.preventDefault()
+        if (isRevealed) {
+          handleNext()
+          return
+        }
+        const opt = orderedOptions[focusedOption]
+        if (opt) {
+          handleOptionAction(opt.key)
+        }
+        return
+      }
+
+      if (key === 'Enter') {
+        event.preventDefault()
+        if (isRevealed) {
+          handleNext()
+          return
+        }
+        if (question.type === 'multiple') {
+          if (draftKeys.length > 0 && !isExamMode) {
+            handleSubmitMulti()
+          } else {
+            const opt = orderedOptions[focusedOption]
+            if (opt) {
+              handleOptionAction(opt.key)
+            }
+          }
+        } else {
+          const opt = orderedOptions[focusedOption]
+          if (opt) {
+            handleOptionAction(opt.key)
+          }
+        }
+      }
+    }
+
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  })
+
+  if (!session || !question || !summary) {
+    return (
+      <div className="center-screen">
+        <div className="surface state-box">
+          <h1>尚未开始刷题会话</h1>
+          <p>请前往控制台选择课程模块与题型，或发起客观题模拟考。</p>
+          <div className="state-actions">
+            <Link className="btn btn-primary" to="/">
+              返回控制台
+            </Link>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  const remainingSec =
+    isExamMode && session.timeLimitSec
+      ? Math.max(0, session.timeLimitSec - session.elapsedSec)
+      : null
+  const progressPct = ((session.currentIndex + 1) / session.questionOrder.length) * 100
+
+  return (
+    <div className="stack-md">
+      <section className="surface" style={{ overflow: 'hidden' }}>
+        <div className="practice-topbar">
+          <div className="practice-title-group">
+            <h1>{session.title}</h1>
+            <span className="tag mono">
+              {session.currentIndex + 1} / {session.questionOrder.length}
+            </span>
+            {isExamMode ? (
+              <span
+                className={
+                  remainingSec !== null && remainingSec < 180
+                    ? 'tag tag-wrong mono'
+                    : 'tag tag-accent mono'
+                }
+              >
+                <Clock size={12} />
+                {isExamSubmitted
+                  ? `用时 ${formatDuration(session.elapsedSec)}`
+                  : remainingSec !== null
+                    ? `剩余 ${formatDuration(remainingSec)}`
+                    : formatDuration(session.elapsedSec)}
+              </span>
+            ) : null}
+          </div>
+
+          <div className="practice-stats">
+            {isExamMode && !isExamSubmitted ? (
+              <span>
+                已填 <strong className="mono">{examDraftAnsweredCount}</strong>/{summary.total}
+              </span>
+            ) : (
+              <>
+                <span>
+                  已答 <strong className="mono">{summary.answered}</strong>
+                </span>
+                <span>
+                  正确 <strong className="mono">{summary.correct}</strong>
+                </span>
+                <span>
+                  正确率 <strong className="mono">{summary.accuracy}%</strong>
+                </span>
+              </>
+            )}
+
+            <button
+              className={
+                sheetOpen ? 'btn btn-secondary btn-sm is-active' : 'btn btn-secondary btn-sm'
+              }
+              onClick={() => setSheetOpen((v) => !v)}
+              type="button"
+            >
+              <Grid size={13} />
+              <span>答题卡</span>
+              <kbd>G</kbd>
+            </button>
+
+            {isExamMode && !isExamSubmitted ? (
+              <button
+                className={
+                  confirmSubmitExam ? 'btn btn-danger btn-sm' : 'btn btn-primary btn-sm'
+                }
+                onClick={handleExamSubmitClick}
+                type="button"
+              >
+                <Send size={13} />
+                <span>{confirmSubmitExam ? '确认交卷判分' : '交卷'}</span>
+              </button>
+            ) : (
+              <Link className="btn btn-secondary btn-sm" to="/results">
+                结算
+              </Link>
+            )}
+          </div>
+        </div>
+
+        <div className="thin-progress" aria-hidden="true">
+          <div className="thin-progress-bar" style={{ width: `${progressPct}%` }} />
+        </div>
+      </section>
+
+      <div className={sheetOpen ? 'practice-shell with-sheet' : 'practice-shell'}>
+        <div className="stack-md">
+          <section className="surface question-card">
+            <div className="question-meta-row">
+              <div className="question-tags">
+                <span
+                  className={
+                    question.type === 'multiple' || question.type === 'essay'
+                      ? 'tag tag-accent'
+                      : 'tag'
+                  }
+                >
+                  {getQuestionTypeLabel(question.type)}
+                </span>
+                <span className="tag">
+                  {String(question.chapterId).padStart(2, '0')} · {question.chapterTitle}
+                </span>
+                {question.isHighFreq ? <span className="tag tag-accent">高频</span> : null}
+                {question.isAdapted ? (
+                  <span className="tag tag-missed" title={question.adaptNote ?? '根据真题考点补全'}>
+                    联想题目
+                  </span>
+                ) : null}
+                {question.examYears.map((yr) => (
+                  <span className="tag mono" key={yr}>
+                    {yr}
+                  </span>
+                ))}
+                {inMistakes ? <span className="tag tag-wrong">错题本</span> : null}
+              </div>
+
+              <div className="question-tools">
+                <button
+                  aria-label={bookmarked ? '取消收藏' : '收藏本题'}
+                  className={bookmarked ? 'icon-btn is-active' : 'icon-btn'}
+                  onClick={() => toggleBookmark(question.id)}
+                  title="收藏本题 (F)"
+                  type="button"
+                >
+                  <Star size={15} fill={bookmarked ? 'currentColor' : 'none'} />
+                </button>
+                <button
+                  aria-label="单题笔记"
+                  className={noteOpen || notes[question.id] ? 'icon-btn is-active' : 'icon-btn'}
+                  onClick={() => {
+                    setNoteOpen((v) => !v)
+                    if (!noteOpen) {
+                      window.setTimeout(() => noteInputRef.current?.focus(), 0)
+                    }
+                  }}
+                  title="单题笔记 (N)"
+                  type="button"
+                >
+                  <FileText size={15} />
+                </button>
+              </div>
+            </div>
+
+            <h2 className="question-prompt">{question.prompt}</h2>
+
+            {question.isAdapted && question.adaptNote ? (
+              <p className="adapted-hint">{question.adaptNote}</p>
+            ) : null}
+
+            {/* OBJECTIVE QUESTION BODY */}
+            {isObj ? (
+              <>
+                <div
+                  className="option-stack"
+                  role={question.type === 'multiple' ? 'group' : 'radiogroup'}
+                >
+                  {orderedOptions.map((opt, idx) => {
+                    const judgment = getOptionJudgment(
+                      opt.key,
+                      question.answerKeys ?? [],
+                      displaySelectedKeys,
+                      isRevealed,
+                      answer?.isUnknown ?? false,
+                    )
+                    const isFocused = focusedOption === idx && !isRevealed
+                    const statusLabel =
+                      question.type === 'multiple' && judgment === 'missed' && !answer?.isUnknown
+                        ? '漏选'
+                        : JUDGMENT_LABELS[judgment]
+                    const badgeLabel =
+                      question.type === 'true-false' ? (opt.key === 'A' ? '对' : '错') : opt.key
+
+                    return (
+                      <button
+                        className={[
+                          'option-row',
+                          judgment !== 'idle' ? `is-${judgment}` : '',
+                          isFocused ? 'is-focused' : '',
+                        ]
+                          .filter(Boolean)
+                          .join(' ')}
+                        disabled={isRevealed}
+                        key={opt.key}
+                        onClick={() => {
+                          setFocusedOption(idx)
+                          handleOptionAction(opt.key)
+                        }}
+                        type="button"
+                      >
+                        <span className="option-badge">{badgeLabel}</span>
+                        <span className="option-text">{opt.text}</span>
+                        {statusLabel ? (
+                          <span className="option-status-label">{statusLabel}</span>
+                        ) : !isRevealed ? (
+                          <kbd>{idx + 1}</kbd>
+                        ) : null}
+                      </button>
+                    )
+                  })}
+                </div>
+
+                <div className="action-bar">
+                  <div className="action-group">
+                    {!isRevealed && !isExamMode && question.type === 'multiple' ? (
+                      <button
+                        className="btn btn-primary"
+                        disabled={draftKeys.length === 0}
+                        onClick={handleSubmitMulti}
+                        type="button"
+                      >
+                        <span>提交多选（已选 {draftKeys.length} 项）</span>
+                        <kbd>Enter</kbd>
+                      </button>
+                    ) : null}
+
+                    {!isRevealed && !isExamMode ? (
+                      <button className="btn btn-ghost" onClick={handleUnknown} type="button">
+                        <HelpCircle size={14} />
+                        <span>不知道</span>
+                        <kbd>U</kbd>
+                      </button>
+                    ) : null}
+
+                    {isRevealed ? (
+                      <button
+                        className="btn btn-ghost"
+                        onClick={() => setExplanationOpen((v) => !v)}
+                        type="button"
+                      >
+                        {explanationOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                        <span>{explanationOpen ? '收起解析' : '展开解析'}</span>
+                        <kbd>E</kbd>
+                      </button>
+                    ) : null}
+                  </div>
+
+                  <div className="action-group">
+                    <button
+                      className="btn btn-secondary"
+                      disabled={session.currentIndex === 0}
+                      onClick={handlePrevious}
+                      type="button"
+                    >
+                      <ChevronLeft size={14} />
+                      <span>上一题</span>
+                    </button>
+
+                    <button
+                      className={isRevealed ? 'btn btn-primary' : 'btn btn-secondary'}
+                      disabled={
+                        isExamMode &&
+                        !isExamSubmitted &&
+                        session.currentIndex === session.questionOrder.length - 1
+                      }
+                      onClick={handleNext}
+                      type="button"
+                    >
+                      <span>
+                        {session.currentIndex === session.questionOrder.length - 1
+                          ? isExamMode && !isExamSubmitted
+                            ? '已是末题'
+                            : '查看结果'
+                          : '下一题'}
+                      </span>
+                      <ChevronRight size={14} />
+                    </button>
+                  </div>
+                </div>
+
+                {isRevealed && answer ? (
+                  <div className="verdict-box">
+                    <div className="verdict-header">
+                      <div
+                        className={[
+                          'verdict-status',
+                          answer.isUnknown
+                            ? 'is-unknown'
+                            : answer.isCorrect
+                              ? 'is-correct'
+                              : 'is-wrong',
+                        ].join(' ')}
+                      >
+                        {answer.isUnknown ? (
+                          <>
+                            <AlertCircle size={16} />
+                            <span>已标记为不知道（已加入错题本）</span>
+                          </>
+                        ) : answer.isCorrect ? (
+                          <>
+                            <CheckCircle2 size={16} />
+                            <span>回答正确</span>
+                          </>
+                        ) : (
+                          <>
+                            <XCircle size={16} />
+                            <span>回答错误（已加入错题本）</span>
+                          </>
+                        )}
+                      </div>
+
+                      <div className="verdict-answers">
+                        标准答案{' '}
+                        <strong className="mono">
+                          {(question.answerKeys ?? [])
+                            .map((k) => formatOptionLabel(question, k))
+                            .join(' ')}
+                        </strong>
+                        {' · '}你的选择{' '}
+                        <strong className="mono">
+                          {answer.isUnknown
+                            ? '未作答'
+                            : answer.selectedKeys
+                                .map((k) => formatOptionLabel(question, k))
+                                .join(' ')}
+                        </strong>
+                      </div>
+                    </div>
+
+                    {explanationOpen && question.explanation ? (
+                      <div className="explanation-box">
+                        <p className="explanation-summary">{question.explanation.summary}</p>
+                        {question.options && question.options.length > 0 ? (
+                          <div className="explanation-options">
+                            {question.options.map((opt) => {
+                              const optExp = question.explanation?.options[opt.key]
+                              if (!optExp) {
+                                return null
+                              }
+                              const label =
+                                question.type === 'true-false'
+                                  ? opt.key === 'A'
+                                    ? '正确'
+                                    : '错误'
+                                  : opt.key
+                              return (
+                                <div
+                                  className={
+                                    (question.answerKeys ?? []).includes(opt.key)
+                                      ? 'explanation-option-item is-answer'
+                                      : 'explanation-option-item'
+                                  }
+                                  key={opt.key}
+                                >
+                                  <span className="explanation-option-key">{label}.</span>
+                                  <span>{optExp}</span>
+                                </div>
+                              )
+                            })}
+                          </div>
+                        ) : null}
+                      </div>
+                    ) : null}
+
+                    {isMistakeDrill || inMistakes ? (
+                      <div className="mistake-control-bar">
+                        <span>
+                          {isMistakeDrill
+                            ? '错题重练模式：由你决定是否移出错题本。'
+                            : '此题当前在错题本中，掌握后可随时移出。'}
+                        </span>
+                        <button
+                          className={
+                            inMistakes ? 'btn btn-secondary btn-sm' : 'btn btn-ghost btn-sm'
+                          }
+                          onClick={handleToggleMistakeKeep}
+                          type="button"
+                        >
+                          <Trash2 size={12} />
+                          <span>{inMistakes ? '移出错题本' : '重新放回错题本'}</span>
+                          <kbd>M</kbd>
+                        </button>
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
+              </>
+            ) : null}
+
+            {/* ESSAY QUESTION BODY (Reference MolecularBiology EssayInput + Linear style) */}
+            {isEssay ? (
+              <div className="essay-workspace">
+                {!isRevealed ? (
+                  <textarea
+                    className="essay-draft-input"
+                    onChange={(e) => setEssayDraft(question.id, e.target.value)}
+                    placeholder="可选：在此默写答题要点框架，写完后点击下方查看参考答案并对照自评（按 Esc 退出编辑）..."
+                    rows={5}
+                    value={currentEssayDraft}
+                  />
+                ) : currentEssayDraft.trim() ? (
+                  <div className="essay-user-draft">
+                    <span className="essay-sub-label">你的默写草稿</span>
+                    <p>{currentEssayDraft}</p>
+                  </div>
+                ) : null}
+
+                {!essayRevealed && !isRevealed ? (
+                  <div className="action-bar">
+                    <div className="action-group">
+                      <button
+                        className="btn btn-primary"
+                        onClick={() => setEssayRevealed(true)}
+                        type="button"
+                      >
+                        <Eye size={14} />
+                        <span>显示参考答案</span>
+                        <kbd>Space</kbd>
+                      </button>
+                    </div>
+                    <div className="action-group">
+                      <button
+                        className="btn btn-secondary"
+                        disabled={session.currentIndex === 0}
+                        onClick={handlePrevious}
+                        type="button"
+                      >
+                        <ChevronLeft size={14} />
+                        <span>上一题</span>
+                      </button>
+                      <button className="btn btn-secondary" onClick={handleNext} type="button">
+                        <span>
+                          {session.currentIndex === session.questionOrder.length - 1
+                            ? '查看结果'
+                            : '跳过下一题'}
+                        </span>
+                        <ChevronRight size={14} />
+                      </button>
+                    </div>
+                  </div>
+                ) : null}
+
+                {essayRevealed || isRevealed ? (
+                  <div className="verdict-box">
+                    {isRevealed && answer ? (
+                      <div className="verdict-header">
+                        <div
+                          className={
+                            answer.isCorrect
+                              ? 'verdict-status is-correct'
+                              : 'verdict-status is-wrong'
+                          }
+                        >
+                          {answer.isCorrect ? (
+                            <>
+                              <CheckCircle2 size={16} />
+                              <span>自评：已掌握核心采分点</span>
+                            </>
+                          ) : (
+                            <>
+                              <XCircle size={16} />
+                              <span>自评：没答全（已加入错题本）</span>
+                            </>
+                          )}
+                        </div>
+                      </div>
+                    ) : null}
+
+                    <div className="explanation-box">
+                      <div className="essay-ref-header">参考答案（采分点）</div>
+                      <div
+                        className="md-body"
+                        dangerouslySetInnerHTML={{ __html: essayAnswerHtml }}
+                      />
+                    </div>
+
+                    {!isRevealed ? (
+                      <div className="self-judge-grid">
+                        <button
+                          className="self-judge-btn is-pass"
+                          onClick={() => submitEssayJudgment(question.id, true, currentEssayDraft)}
+                          type="button"
+                        >
+                          <CheckCircle2 size={16} />
+                          <span>答对了 / 已掌握</span>
+                          <kbd>1</kbd>
+                        </button>
+                        <button
+                          className="self-judge-btn is-fail"
+                          onClick={() => submitEssayJudgment(question.id, false, currentEssayDraft)}
+                          type="button"
+                        >
+                          <XCircle size={16} />
+                          <span>没答全 / 记入错题</span>
+                          <kbd>2</kbd>
+                        </button>
+                      </div>
+                    ) : (
+                      <>
+                        {isMistakeDrill || inMistakes ? (
+                          <div className="mistake-control-bar">
+                            <span>
+                              {isMistakeDrill
+                                ? '错题重练模式：由你决定是否移出错题本。'
+                                : '此题当前在错题本中，掌握后可随时移出。'}
+                            </span>
+                            <button
+                              className={
+                                inMistakes ? 'btn btn-secondary btn-sm' : 'btn btn-ghost btn-sm'
+                              }
+                              onClick={handleToggleMistakeKeep}
+                              type="button"
+                            >
+                              <Trash2 size={12} />
+                              <span>{inMistakes ? '移出错题本' : '重新放回错题本'}</span>
+                              <kbd>M</kbd>
+                            </button>
+                          </div>
+                        ) : null}
+
+                        <div className="action-bar" style={{ paddingTop: 4 }}>
+                          <div className="action-group" />
+                          <div className="action-group">
+                            <button
+                              className="btn btn-secondary"
+                              disabled={session.currentIndex === 0}
+                              onClick={handlePrevious}
+                              type="button"
+                            >
+                              <ChevronLeft size={14} />
+                              <span>上一题</span>
+                            </button>
+                            <button
+                              className="btn btn-primary"
+                              onClick={handleNext}
+                              type="button"
+                            >
+                              <span>
+                                {session.currentIndex === session.questionOrder.length - 1
+                                  ? '查看结果'
+                                  : '下一题'}
+                              </span>
+                              <ChevronRight size={14} />
+                            </button>
+                          </div>
+                        </div>
+                      </>
+                    )}
+                  </div>
+                ) : null}
+              </div>
+            ) : null}
+
+            {noteOpen ? (
+              <div className="note-box">
+                <label htmlFor="question-note-input">
+                  <span>单题笔记（自动保存，按 Esc 退出编辑）</span>
+                  {notes[question.id] ? (
+                    <button
+                      className="btn btn-ghost btn-sm"
+                      onClick={() => setNote(question.id, '')}
+                      type="button"
+                    >
+                      清空
+                    </button>
+                  ) : null}
+                </label>
+                <textarea
+                  className="note-textarea"
+                  id="question-note-input"
+                  onChange={(e) => setNote(question.id, e.target.value)}
+                  placeholder="记一句易混点、通路口诀或补充..."
+                  ref={noteInputRef}
+                  value={notes[question.id] ?? ''}
+                />
+              </div>
+            ) : null}
+          </section>
+
+          <section className="surface kbd-hint-strip">
+            <div className="kbd-hint-list">
+              {isEssay ? (
+                <>
+                  <span className="kbd-hint-item">
+                    <kbd>Space</kbd> 展开答案
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>1</kbd> 已掌握 / <kbd>2</kbd> 没答全
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>←</kbd>
+                    <kbd>→</kbd> 切题
+                  </span>
+                </>
+              ) : (
+                <>
+                  <span className="kbd-hint-item">
+                    <kbd>1</kbd>–<kbd>{orderedOptions.length}</kbd> 直选
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>Space</kbd> {question.type === 'multiple' ? '勾选' : '确认/下题'}
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>Enter</kbd> {isRevealed ? '下一题' : '提交'}
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>U</kbd> 不知道
+                  </span>
+                </>
+              )}
+              <span className="kbd-hint-item">
+                <kbd>F</kbd> 收藏
+              </span>
+              <span className="kbd-hint-item">
+                <kbd>N</kbd> 笔记
+              </span>
+            </div>
+
+            <button
+              className="btn btn-ghost btn-sm"
+              onClick={() => {
+                restartSession()
+              }}
+              type="button"
+            >
+              <RotateCw size={12} />
+              <span>重新洗牌</span>
+            </button>
+          </section>
+        </div>
+
+        {sheetOpen ? (
+          <aside className="surface sheet-panel" aria-label="答题卡">
+            <div className="sheet-header">
+              <span>答题卡</span>
+              <span className="mono" style={{ fontSize: 12, color: 'var(--ink-secondary)' }}>
+                {isExamMode && !isExamSubmitted
+                  ? `${examDraftAnsweredCount}/${session.questionOrder.length}`
+                  : `${summary.answered}/${session.questionOrder.length}`}
+              </span>
+            </div>
+
+            <div className="sheet-grid">
+              {session.questionOrder.map((qid, idx) => {
+                const ans = session.answers[qid]
+                const hasDraft = (session.draftSelections[qid]?.length ?? 0) > 0
+                const starred = isBookmarked(qid)
+                let stateClass = ''
+                if (ans) {
+                  stateClass = ans.isCorrect ? 'is-correct' : 'is-wrong'
+                } else if (hasDraft) {
+                  stateClass = 'is-draft'
+                }
+                return (
+                  <button
+                    className={[
+                      'sheet-cell',
+                      stateClass,
+                      idx === session.currentIndex ? 'is-current' : '',
+                    ]
+                      .filter(Boolean)
+                      .join(' ')}
+                    key={qid}
+                    onClick={() => goToIndex(idx)}
+                    type="button"
+                  >
+                    {idx + 1}
+                    {starred ? <span className="sheet-star-dot" /> : null}
+                  </button>
+                )
+              })}
+            </div>
+
+            <div className="sheet-legend">
+              <span>
+                <i className="legend-dot" style={{ background: 'var(--correct)' }} />
+                正确/掌握
+              </span>
+              <span>
+                <i className="legend-dot" style={{ background: 'var(--wrong)' }} />
+                错误/待背
+              </span>
+              {isExamMode && !isExamSubmitted ? (
+                <span>
+                  <i className="legend-dot" style={{ background: 'var(--accent)' }} />
+                  已填
+                </span>
+              ) : null}
+              <span>
+                <i className="legend-dot" style={{ background: 'var(--star)' }} />
+                收藏
+              </span>
+            </div>
+          </aside>
+        ) : null}
+      </div>
+    </div>
+  )
+}
