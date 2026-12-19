@@ -1,4 +1,13 @@
-import { BookOpen, ExternalLink, Github, Info, Layers, ShieldCheck } from 'lucide-react'
+import {
+  BookOpen,
+  ExternalLink,
+  Github,
+  Info,
+  Layers,
+  MessageSquare,
+  Send,
+  ShieldCheck,
+} from 'lucide-react'
 import { useQuiz } from '../context/QuizContext'
 
 const STUDY_NOTES_REFS = [
@@ -170,11 +179,69 @@ export function AboutPage() {
       <section className="surface about-section">
         <div className="about-section-head">
           <ShieldCheck size={15} />
-          <h2>免责与纠错说明</h2>
+          <h2>免责声明、版权与侵权处理</h2>
         </div>
-        <p className="about-lead" style={{ marginBottom: 0 }}>
-          题库内容基于历年学生回忆帖与公开笔记凝练整理，参考答案仅供复习自测，具体口径请以任课教师当学期要求及标准教材为准。如发现错别字、答案偏差或补充新卷，欢迎在 GitHub 仓库提交 Issue 或 PR。
+
+        <ul className="disclaimer-list">
+          <li>
+            <strong>非盈利与学习用途：</strong>
+            本项目为个人开源整理的非盈利学习辅助工具，仅限在校师生学习交流与复习自测使用，严禁用于任何形式的商业盈利、付费分发或二次售卖。
+          </li>
+          <li>
+            <strong>内容免责：</strong>
+            题库内容与参考解析基于历年学生回忆帖、公开笔记与教材资料人工凝练整理，难免存在疏漏或口径差异，具体要求请以任课教师当学期授课内容及正版教材为准。
+          </li>
+          <li>
+            <strong>版权与侵权处理：</strong>
+            本站不存储、不分发受版权保护的教材电子书、课程课件或试卷原件，所引用的回忆帖与笔记资料版权归原作者及对应平台所有。如本站任何内容存在无意侵权，或原作者不希望作品被引用与收录，请通过下方联系方式或
+            GitHub Issue 告知，核实后将在第一时间修改或删除。
+          </li>
+        </ul>
+      </section>
+
+      <section className="surface about-section">
+        <div className="about-section-head">
+          <MessageSquare size={15} />
+          <h2>联系作者与反馈纠错</h2>
+        </div>
+
+        <p className="about-lead">
+          如发现错别字、答案偏差、新卷补充需求，或涉及版权与下架事宜，欢迎通过以下方式联系：
         </p>
+
+        <div className="contact-grid">
+          <div className="contact-card">
+            <span className="contact-card-label">
+              <MessageSquare size={13} />
+              <span>微信</span>
+            </span>
+            <span className="contact-card-value mono">DeeJ6126</span>
+          </div>
+
+          <div className="contact-card">
+            <span className="contact-card-label">
+              <Send size={13} />
+              <span>钉钉号</span>
+            </span>
+            <span className="contact-card-value mono">1kw_1kjaz7e9rd</span>
+          </div>
+
+          <a
+            className="contact-card"
+            href="https://github.com/DeeJ6126/ZJU_Cellular_Tests/issues"
+            rel="noreferrer"
+            target="_blank"
+          >
+            <span className="contact-card-label">
+              <Github size={13} />
+              <span>GitHub Issues</span>
+            </span>
+            <span className="contact-card-value mono">
+              <span>DeeJ6126/ZJU_Cellular_Tests</span>
+              <ExternalLink size={12} />
+            </span>
+          </a>
+        </div>
       </section>
     </div>
   )
