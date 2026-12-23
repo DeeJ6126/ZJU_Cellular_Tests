@@ -11,6 +11,12 @@ export interface QuestionExplanation {
   options: Partial<Record<OptionKey, string>>
 }
 
+export interface SourceReference {
+  textbook: string
+  topic: string
+  notes?: string
+}
+
 export interface Question {
   id: string
   originalNumber: number
@@ -26,6 +32,7 @@ export interface Question {
   answerKeys?: OptionKey[]
   explanation?: QuestionExplanation
   referenceAnswer?: string
+  source?: SourceReference
 }
 
 export interface ChapterMeta {
@@ -60,6 +67,7 @@ export interface TermEntry {
   examYears: string[]
   isHighFreq: boolean
   definition: string
+  source?: SourceReference
 }
 
 export interface TermsBank {

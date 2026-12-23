@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useQuiz } from '../context/QuizContext'
+import { SourceAttribution } from '../components/SourceAttribution'
 import { shouldIgnoreGlobalKey } from '../lib/keyboard'
 import { renderMarkdown } from '../lib/markdown'
 import { shuffleArray } from '../lib/quizEngine'
@@ -69,7 +70,7 @@ export function TermsPage() {
         return false
       }
       if (qLower) {
-        const hay = `${item.term} ${item.chapterTitle} ${item.definition}`.toLowerCase()
+        const hay = `${item.term} ${item.chapterTitle} ${item.definition} ${item.source?.textbook ?? ''} ${item.source?.topic ?? ''}`.toLowerCase()
         if (!hay.includes(qLower)) {
           return false
         }
@@ -396,10 +397,13 @@ export function TermsPage() {
                     先在脑中复述“本质定位 + 核心机制/功能”，点击卡片或按 <kbd>Space</kbd> 核对释义
                   </p>
                 ) : (
-                  <div
-                    className="term-card-answer md-body"
-                    dangerouslySetInnerHTML={{ __html: currentDefHtml }}
-                  />
+                  <div className="term-card-answer">
+                    <div
+                      className="md-body"
+                      dangerouslySetInnerHTML={{ __html: currentDefHtml }}
+                    />
+                    <SourceAttribution examYears={current.examYears} source={current.source} />
+                  </div>
                 )}
               </div>
 
@@ -545,10 +549,13 @@ export function TermsPage() {
                     </div>
                   </div>
                   {showDef ? (
-                    <div
-                      className="md-body term-list-def"
-                      dangerouslySetInnerHTML={{ __html: renderMarkdown(item.definition) }}
-                    />
+                    <div className="term-list-def">
+                      <div
+                        className="md-body"
+                        dangerouslySetInnerHTML={{ __html: renderMarkdown(item.definition) }}
+                      />
+                      <SourceAttribution examYears={item.examYears} source={item.source} />
+                    </div>
                   ) : null}
                 </article>
               )

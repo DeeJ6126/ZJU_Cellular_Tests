@@ -2,6 +2,7 @@ import { Eye, EyeOff, Play, Search, Star } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useQuiz } from '../context/QuizContext'
+import { SourceAttribution } from '../components/SourceAttribution'
 import { shouldIgnoreGlobalKey } from '../lib/keyboard'
 import { renderMarkdown } from '../lib/markdown'
 import { formatOptionLabel, getQuestionTypeLabel, isObjectiveQuestion } from '../lib/quizEngine'
@@ -46,6 +47,9 @@ export function BankPage() {
         ...(item.options ?? []).map((o) => o.text),
         item.explanation?.summary ?? '',
         item.referenceAnswer ?? '',
+        item.source?.textbook ?? '',
+        item.source?.topic ?? '',
+        item.source?.notes ?? '',
         ...item.examYears,
       ]
         .join(' ')
@@ -66,7 +70,7 @@ export function BankPage() {
       if (!qLower) {
         return true
       }
-      const hay = `${item.term} ${item.chapterTitle} ${item.definition} ${item.examYears.join(' ')}`.toLowerCase()
+      const hay = `${item.term} ${item.chapterTitle} ${item.definition} ${item.source?.textbook ?? ''} ${item.source?.topic ?? ''} ${item.source?.notes ?? ''} ${item.examYears.join(' ')}`.toLowerCase()
       return hay.includes(qLower)
     })
   }, [termsBank.items, query, chapterId, typeFilter])
@@ -262,6 +266,7 @@ export function BankPage() {
                           dangerouslySetInnerHTML={{ __html: renderMarkdown(item.referenceAnswer) }}
                         />
                       ) : null}
+                      <SourceAttribution examYears={item.examYears} source={item.source} />
                     </div>
                   ) : null}
                 </article>
@@ -294,10 +299,13 @@ export function BankPage() {
                   </div>
                   <p className="item-prompt">{term.term}</p>
                   {showAnswers ? (
-                    <div
-                      className="explanation-box md-body"
-                      dangerouslySetInnerHTML={{ __html: renderMarkdown(term.definition) }}
-                    />
+                    <div className="explanation-box">
+                      <div
+                        className="md-body"
+                        dangerouslySetInnerHTML={{ __html: renderMarkdown(term.definition) }}
+                      />
+                      <SourceAttribution examYears={term.examYears} source={term.source} />
+                    </div>
                   ) : null}
                 </article>
               )

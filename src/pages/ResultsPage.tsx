@@ -2,6 +2,7 @@ import { AlertCircle, CheckCircle2, Play, RotateCw, XCircle } from 'lucide-react
 import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useQuiz } from '../context/QuizContext'
+import { SourceAttribution } from '../components/SourceAttribution'
 import { renderMarkdown } from '../lib/markdown'
 import {
   computeSessionSummary,
@@ -256,12 +257,16 @@ export function ResultsPage() {
                     {question.explanation ? (
                       <p className="explanation-summary">{question.explanation.summary}</p>
                     ) : null}
+                    <SourceAttribution examYears={question.examYears} source={question.source} />
                   </div>
                 ) : question.referenceAnswer ? (
-                  <div
-                    className="explanation-box md-body"
-                    dangerouslySetInnerHTML={{ __html: renderMarkdown(question.referenceAnswer) }}
-                  />
+                  <div className="explanation-box">
+                    <div
+                      className="md-body"
+                      dangerouslySetInnerHTML={{ __html: renderMarkdown(question.referenceAnswer) }}
+                    />
+                    <SourceAttribution examYears={question.examYears} source={question.source} />
+                  </div>
                 ) : null}
               </article>
             )

@@ -9,45 +9,7 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import { useQuiz } from '../context/QuizContext'
-
-const STUDY_NOTES_REFS = [
-  {
-    title: '【考研经验帖】从专业倒数到跨考上岸（附 727 细胞生物学幕布笔记及名词解释）',
-    author: 'dudududu',
-    note: '参考其整理的 727 细胞生物学幕布笔记及名词解释（vol.2）进行考点核对与采分点补全。',
-    url: 'https://www.cc98.org/topic/5850633',
-  },
-  {
-    title: '23 生科院遗传学上岸经验（727 细胞生物学与 830 生物化学备考分享）',
-    author: '大麦Barley',
-    note: '727 细胞生物学备考脉络与真题规律参考。',
-    url: 'https://www.cc98.org/topic/5569927',
-  },
-  {
-    title: '《细胞生物学》考研脉络大纲（2018 浙大 727 重点整理）',
-    author: '鲍志炜',
-    note: '基于《细胞生物学》第四版整理的章节脉络与 727 重点大纲。',
-    url: 'https://www.cc98.org/topic/5067022',
-  },
-]
-
-const PAST_EXAM_REFS = [
-  { term: '2025-2026 秋冬', author: '小山野原葵等', url: 'https://www.cc98.org/topic/6404993' },
-  { term: '2024-2025 秋冬', author: 'Exon', url: 'https://www.cc98.org/topic/6083503' },
-  { term: '2024-2025 秋冬', author: '西瓜番茄熊', url: 'https://www.cc98.org/topic/6083572' },
-  { term: '2023-2024 秋冬', author: '＿错误', url: 'https://www.cc98.org/topic/5800956' },
-  { term: '2023-2024 秋冬', author: 'Qimuzzz', url: 'https://www.cc98.org/topic/5801212' },
-  { term: '2022-2023 秋冬', author: 'n_account', url: 'https://www.cc98.org/topic/5533565' },
-  { term: '2022-2023 秋冬', author: '弹簧振子', url: 'https://www.cc98.org/topic/5533627' },
-  { term: '2021-2022 秋冬', author: 'HansWang', url: 'https://www.cc98.org/topic/5233750' },
-  { term: '2020-2021 秋冬', author: '分子伴娘', url: 'https://www.cc98.org/topic/5027937' },
-  { term: '2020-2021 秋冬', author: 'fx0304', url: 'https://www.cc98.org/topic/5027920' },
-  { term: '2019-2020 秋冬', author: 'botu', url: 'https://www.cc98.org/topic/4900154' },
-  { term: '2018-2019 秋冬', author: 'nanvir', url: 'https://www.cc98.org/topic/4819890' },
-  { term: '2018 夏', author: '二源', url: 'https://www.cc98.org/topic/4778983' },
-  { term: '2018 夏', author: 'Enjay', url: 'https://www.cc98.org/topic/4778979' },
-  { term: '2017-2018 秋冬', author: '陶唐', url: 'https://www.cc98.org/topic/4749367' },
-]
+import { PAST_EXAM_REFS, STUDY_NOTES_REFS } from '../lib/references'
 
 export function AboutPage() {
   const { questionBank, termsBank } = useQuiz()
@@ -120,6 +82,10 @@ export function AboutPage() {
 
         <p className="about-lead">
           本项目所有参考答案与解析主要依据下列 CC98 论坛热心学长学姐公开分享的细胞生物学笔记与考研资料整理，并结合《细胞生物学》（丁明孝第五版 / 翟中和第四版）核校。感谢各位原作者的无私分享（仅供学习交流，严禁商用）：
+        </p>
+
+        <p className="about-lead">
+          因本课程无统一公开页码的官方课件，单题答案与解析底部统一标注正版教材第5版对应章节、知识专题关键词、公开笔记核校来源及历年真题原帖链接，方便对照教材与课程回放快速定位核查。
         </p>
 
         <div className="ref-list">

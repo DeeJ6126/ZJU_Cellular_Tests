@@ -19,6 +19,7 @@ import {
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useQuiz } from '../context/QuizContext'
+import { SourceAttribution } from '../components/SourceAttribution'
 import { isTypingTarget, shouldIgnoreGlobalKey } from '../lib/keyboard'
 import { renderMarkdown } from '../lib/markdown'
 import {
@@ -760,6 +761,10 @@ export function PracticePage() {
                             })}
                           </div>
                         ) : null}
+                        <SourceAttribution
+                          examYears={question.examYears}
+                          source={question.source}
+                        />
                       </div>
                     ) : null}
 
@@ -873,6 +878,7 @@ export function PracticePage() {
                         className="md-body"
                         dangerouslySetInnerHTML={{ __html: essayAnswerHtml }}
                       />
+                      <SourceAttribution examYears={question.examYears} source={question.source} />
                     </div>
 
                     {!isRevealed ? (

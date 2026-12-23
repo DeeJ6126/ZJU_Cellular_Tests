@@ -2,6 +2,7 @@ import { Eye, EyeOff, FileText, Play, Star, Trash2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useQuiz } from '../context/QuizContext'
+import { SourceAttribution } from '../components/SourceAttribution'
 import { renderMarkdown } from '../lib/markdown'
 import { formatOptionLabel, getQuestionTypeLabel, isObjectiveQuestion } from '../lib/quizEngine'
 
@@ -253,6 +254,7 @@ export function MistakesPage() {
                           }}
                         />
                       ) : null}
+                      <SourceAttribution examYears={question.examYears} source={question.source} />
                     </div>
                   ) : null}
 
@@ -337,6 +339,7 @@ export function MistakesPage() {
                         }}
                       />
                     ) : null}
+                    <SourceAttribution examYears={question.examYears} source={question.source} />
                   </div>
                 ) : null}
 
@@ -382,10 +385,13 @@ export function MistakesPage() {
                 </div>
                 <p className="item-prompt">{term.term}</p>
                 {revealed ? (
-                  <div
-                    className="explanation-box md-body"
-                    dangerouslySetInnerHTML={{ __html: renderMarkdown(term.definition) }}
-                  />
+                  <div className="explanation-box">
+                    <div
+                      className="md-body"
+                      dangerouslySetInnerHTML={{ __html: renderMarkdown(term.definition) }}
+                    />
+                    <SourceAttribution examYears={term.examYears} source={term.source} />
+                  </div>
                 ) : null}
                 {noteText ? (
                   <div className="saved-note-preview">
