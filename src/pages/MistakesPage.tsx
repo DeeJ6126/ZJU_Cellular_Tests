@@ -254,7 +254,11 @@ export function MistakesPage() {
                           }}
                         />
                       ) : null}
-                      <SourceAttribution examYears={question.examYears} source={question.source} />
+                      <SourceAttribution
+                        examYears={question.examYears}
+                        itemKind={isObj ? 'objective' : 'essay'}
+                        source={question.source}
+                      />
                     </div>
                   ) : null}
 
@@ -339,7 +343,11 @@ export function MistakesPage() {
                         }}
                       />
                     ) : null}
-                    <SourceAttribution examYears={question.examYears} source={question.source} />
+                    <SourceAttribution
+                      examYears={question.examYears}
+                      itemKind={isObj ? 'objective' : 'essay'}
+                      source={question.source}
+                    />
                   </div>
                 ) : null}
 
@@ -390,7 +398,11 @@ export function MistakesPage() {
                       className="md-body"
                       dangerouslySetInnerHTML={{ __html: renderMarkdown(term.definition) }}
                     />
-                    <SourceAttribution examYears={term.examYears} source={term.source} />
+                    <SourceAttribution
+                      examYears={term.examYears}
+                      itemKind="term"
+                      source={term.source}
+                    />
                   </div>
                 ) : null}
                 {noteText ? (

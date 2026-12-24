@@ -257,7 +257,11 @@ export function ResultsPage() {
                     {question.explanation ? (
                       <p className="explanation-summary">{question.explanation.summary}</p>
                     ) : null}
-                    <SourceAttribution examYears={question.examYears} source={question.source} />
+                    <SourceAttribution
+                      examYears={question.examYears}
+                      itemKind="objective"
+                      source={question.source}
+                    />
                   </div>
                 ) : question.referenceAnswer ? (
                   <div className="explanation-box">
@@ -265,7 +269,11 @@ export function ResultsPage() {
                       className="md-body"
                       dangerouslySetInnerHTML={{ __html: renderMarkdown(question.referenceAnswer) }}
                     />
-                    <SourceAttribution examYears={question.examYears} source={question.source} />
+                    <SourceAttribution
+                      examYears={question.examYears}
+                      itemKind="essay"
+                      source={question.source}
+                    />
                   </div>
                 ) : null}
               </article>

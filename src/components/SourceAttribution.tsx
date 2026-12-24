@@ -1,14 +1,15 @@
 import { BookOpen, ExternalLink } from 'lucide-react'
-import { getExamPostLinks } from '../lib/references'
+import { getExamPostLinks, type AttributionItemKind } from '../lib/references'
 import type { SourceReference } from '../types'
 
 interface SourceAttributionProps {
   source?: SourceReference
   examYears?: string[]
+  itemKind?: AttributionItemKind
 }
 
-export function SourceAttribution({ source, examYears }: SourceAttributionProps) {
-  const postLinks = getExamPostLinks(examYears)
+export function SourceAttribution({ source, examYears, itemKind }: SourceAttributionProps) {
+  const postLinks = getExamPostLinks(examYears, itemKind)
   if (!source && postLinks.length === 0) {
     return null
   }

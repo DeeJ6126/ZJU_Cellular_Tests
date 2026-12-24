@@ -94,6 +94,16 @@ export function PracticePage() {
     return getOrderedOptions(question, session.optionOrders[question.id])
   }, [question, session])
 
+  const canFocusMultiSubmit = Boolean(
+    question &&
+      question.type === 'multiple' &&
+      !isExamMode &&
+      !isRevealed &&
+      draftKeys.length > 0,
+  )
+  const focusSlotCount = canFocusMultiSubmit ? orderedOptions.length + 1 : orderedOptions.length
+  const isMultiSubmitFocused = canFocusMultiSubmit && focusedOption === orderedOptions.length
+
   const essayAnswerHtml = useMemo(() => {
     if (!question || question.type !== 'essay' || !question.referenceAnswer) {
       return ''
@@ -128,6 +138,12 @@ export function PracticePage() {
       setExplanationOpen(true)
     }
   }, [isRevealed, currentQuestionId])
+
+  useEffect(() => {
+    if (!canFocusMultiSubmit && orderedOptions.length > 0 && focusedOption >= orderedOptions.length) {
+      setFocusedOption(orderedOptions.length - 1)
+    }
+  }, [canFocusMultiSubmit, orderedOptions.length, focusedOption])
 
   useEffect(() => {
     if (!session || !isExamMode || isExamSubmitted) {
@@ -316,15 +332,19 @@ export function PracticePage() {
         return
       }
 
-      const optCount = orderedOptions.length
+      const slotCount = Math.max(focusSlotCount, 1)
       if (key === 'ArrowDown' || upper === 'S') {
         event.preventDefault()
-        setFocusedOption((idx) => (idx + 1) % Math.max(optCount, 1))
+        if (!isRevealed) {
+          setFocusedOption((idx) => (idx + 1) % slotCount)
+        }
         return
       }
       if (key === 'ArrowUp' || upper === 'W') {
         event.preventDefault()
-        setFocusedOption((idx) => (idx - 1 + Math.max(optCount, 1)) % Math.max(optCount, 1))
+        if (!isRevealed) {
+          setFocusedOption((idx) => (idx - 1 + slotCount) % slotCount)
+        }
         return
       }
 
@@ -351,39 +371,19 @@ export function PracticePage() {
         return
       }
 
-      if (key === ' ') {
+      if (key === ' ' || key === 'Enter') {
         event.preventDefault()
         if (isRevealed) {
           handleNext()
+          return
+        }
+        if (question.type === 'multiple' && isMultiSubmitFocused) {
+          handleSubmitMulti()
           return
         }
         const opt = orderedOptions[focusedOption]
         if (opt) {
           handleOptionAction(opt.key)
-        }
-        return
-      }
-
-      if (key === 'Enter') {
-        event.preventDefault()
-        if (isRevealed) {
-          handleNext()
-          return
-        }
-        if (question.type === 'multiple') {
-          if (draftKeys.length > 0 && !isExamMode) {
-            handleSubmitMulti()
-          } else {
-            const opt = orderedOptions[focusedOption]
-            if (opt) {
-              handleOptionAction(opt.key)
-            }
-          }
-        } else {
-          const opt = orderedOptions[focusedOption]
-          if (opt) {
-            handleOptionAction(opt.key)
-          }
         }
       }
     }
@@ -616,13 +616,15 @@ export function PracticePage() {
                   <div className="action-group">
                     {!isRevealed && !isExamMode && question.type === 'multiple' ? (
                       <button
-                        className="btn btn-primary"
+                        className={
+                          isMultiSubmitFocused ? 'btn btn-primary is-kbd-focused' : 'btn btn-primary'
+                        }
                         disabled={draftKeys.length === 0}
                         onClick={handleSubmitMulti}
                         type="button"
                       >
                         <span>提交多选（已选 {draftKeys.length} 项）</span>
-                        <kbd>Enter</kbd>
+                        {isMultiSubmitFocused ? <kbd>Enter</kbd> : null}
                       </button>
                     ) : null}
 
@@ -763,6 +765,7 @@ export function PracticePage() {
                         ) : null}
                         <SourceAttribution
                           examYears={question.examYears}
+                          itemKind="objective"
                           source={question.source}
                         />
                       </div>
@@ -878,7 +881,11 @@ export function PracticePage() {
                         className="md-body"
                         dangerouslySetInnerHTML={{ __html: essayAnswerHtml }}
                       />
-                      <SourceAttribution examYears={question.examYears} source={question.source} />
+                      <SourceAttribution
+                        examYears={question.examYears}
+                        itemKind="essay"
+                        source={question.source}
+                      />
                     </div>
 
                     {!isRevealed ? (
@@ -999,6 +1006,22 @@ export function PracticePage() {
                     <kbd>→</kbd> 切题
                   </span>
                 </>
+              ) : question.type === 'multiple' && !isRevealed && !isExamMode ? (
+                <>
+                  <span className="kbd-hint-item">
+                    <kbd>↑</kbd>
+                    <kbd>↓</kbd> 移至选项/提交
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>Enter</kbd>/<kbd>Space</kbd> 勾选或提交
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>1</kbd>–<kbd>{orderedOptions.length}</kbd> 直选
+                  </span>
+                  <span className="kbd-hint-item">
+                    <kbd>U</kbd> 不知道
+                  </span>
+                </>
               ) : (
                 <>
                   <span className="kbd-hint-item">
@@ -1008,7 +1031,7 @@ export function PracticePage() {
                     <kbd>Space</kbd> {question.type === 'multiple' ? '勾选' : '确认/下题'}
                   </span>
                   <span className="kbd-hint-item">
-                    <kbd>Enter</kbd> {isRevealed ? '下一题' : '提交'}
+                    <kbd>Enter</kbd> {isRevealed ? '下一题' : '确认'}
                   </span>
                   <span className="kbd-hint-item">
                     <kbd>U</kbd> 不知道

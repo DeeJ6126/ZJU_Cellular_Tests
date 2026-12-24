@@ -266,7 +266,11 @@ export function BankPage() {
                           dangerouslySetInnerHTML={{ __html: renderMarkdown(item.referenceAnswer) }}
                         />
                       ) : null}
-                      <SourceAttribution examYears={item.examYears} source={item.source} />
+                      <SourceAttribution
+                        examYears={item.examYears}
+                        itemKind={isObj ? 'objective' : 'essay'}
+                        source={item.source}
+                      />
                     </div>
                   ) : null}
                 </article>
@@ -304,7 +308,11 @@ export function BankPage() {
                         className="md-body"
                         dangerouslySetInnerHTML={{ __html: renderMarkdown(term.definition) }}
                       />
-                      <SourceAttribution examYears={term.examYears} source={term.source} />
+                      <SourceAttribution
+                        examYears={term.examYears}
+                        itemKind="term"
+                        source={term.source}
+                      />
                     </div>
                   ) : null}
                 </article>

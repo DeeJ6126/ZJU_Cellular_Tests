@@ -402,7 +402,11 @@ export function TermsPage() {
                       className="md-body"
                       dangerouslySetInnerHTML={{ __html: currentDefHtml }}
                     />
-                    <SourceAttribution examYears={current.examYears} source={current.source} />
+                    <SourceAttribution
+                      examYears={current.examYears}
+                      itemKind="term"
+                      source={current.source}
+                    />
                   </div>
                 )}
               </div>
@@ -554,7 +558,11 @@ export function TermsPage() {
                         className="md-body"
                         dangerouslySetInnerHTML={{ __html: renderMarkdown(item.definition) }}
                       />
-                      <SourceAttribution examYears={item.examYears} source={item.source} />
+                      <SourceAttribution
+                        examYears={item.examYears}
+                        itemKind="term"
+                        source={item.source}
+                      />
                     </div>
                   ) : null}
                 </article>
